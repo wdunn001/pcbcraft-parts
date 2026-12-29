@@ -1,0 +1,159 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "ADS1232",
+ "description": "24-bit ADC for bridge sensors, 2 differential channels, TSSOP-24",
+ "category": "sensing-analog",
+ "aliases": [
+  "ADS1232IPW",
+  "ADS1232IPWG4",
+  "ADS1232IPWR",
+  "ADS1232IPWRG4"
+ ],
+ "package": {
+  "name": "TSSOP-24 PW",
+  "distributor_strings": [
+   "TSSOP-24",
+   "PW0024A"
+  ],
+  "body": {
+   "length": 7.8,
+   "width": 4.4,
+   "height": 1.2
+  },
+  "pitch": 0.65,
+  "pins": 24,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 7.8,
+  "width": 4.4,
+  "height": 1.2
+ },
+ "class": "ic",
+ "characteristics": {
+  "supply_voltage_min": 2.7,
+  "supply_voltage_max": 5.3,
+  "temperature_min": -40,
+  "temperature_max": 105
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cbypass",
+    "role": "supply bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "AVDD",
+     "AGND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "supply decoupling",
+    "page": 31,
+    "candidates": []
+   },
+   {
+    "id": "cdvdd",
+    "role": "supply bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "DVDD",
+     "DGND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "supply decoupling",
+    "page": 31,
+    "candidates": []
+   },
+   {
+    "id": "ccap",
+    "role": "gain amplifier filter capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "CAP"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "between pins 9 and 10, PGA bypass",
+    "page": 3,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "AVDD",
+     "AGND"
+    ],
+    "text": "Place the bypass capacitor as close as possible to AVDD and AGND.",
+    "page": 31
+   },
+   {
+    "kind": "near",
+    "pins": [
+     "DVDD",
+     "DGND"
+    ],
+    "text": "Place the bypass capacitor as close as possible to DVDD and DGND.",
+    "page": 31
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/ads1232.pdf",
+  "revision": "SBAS350H, revised June 2025",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    40,
+    41
+   ],
+   "application": [
+    3,
+    31
+   ],
+   "characteristics": {
+    "supply_voltage_min": 1,
+    "supply_voltage_max": 1,
+    "temperature_min": 1,
+    "temperature_max": 1
+   }
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": []
+}

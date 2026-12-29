@@ -1,0 +1,112 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "DRV5055",
+ "description": "Ratiometric linear Hall sensor, SOT-23",
+ "category": "sensing-analog",
+ "aliases": [
+  "DRV5055A1QDBZR",
+  "DRV5055A2QDBZR",
+  "DRV5055A3QDBZR",
+  "DRV5055A4QDBZR",
+  "DRV5055A8QDBZR",
+  "DRV5055Z1QDBZR",
+  "DRV5055Z2QDBZR",
+  "DRV5055Z3QDBZR",
+  "DRV5055Z4QDBZR"
+ ],
+ "package": {
+  "name": "SOT-23-3 DBZ",
+  "distributor_strings": [
+   "SOT-23",
+   "SOT-23-3",
+   "SOT23-3",
+   "DBZ0003A"
+  ],
+  "body": {
+   "length": 2.92,
+   "width": 1.3,
+   "height": 1.12
+  },
+  "pitch": 0.95,
+  "pins": 3,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.92,
+  "width": 1.3,
+  "height": 1.12
+ },
+ "class": "ic.sensor",
+ "characteristics": {
+  "quantity_measured": "magnetic field",
+  "interface": "analog"
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cbypass",
+    "role": "supply bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-08
+      }
+     }
+    },
+    "pins": [
+     "VCC",
+     "GND"
+    ],
+    "value": "10 nF",
+    "rating": "ceramic",
+    "why": "supply decoupling",
+    "page": 19,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "VCC",
+     "GND"
+    ],
+    "text": "Place the bypass capacitor as close as possible to VCC and GND.",
+    "page": 19
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/drv5055.pdf",
+  "revision": "SBAS640C, revised June 2026",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    29,
+    30
+   ],
+   "application": [
+    19
+   ],
+   "characteristics": {
+    "quantity_measured": 1,
+    "interface": 1
+   }
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": [
+  "The TO-92 version is not covered."
+ ]
+}

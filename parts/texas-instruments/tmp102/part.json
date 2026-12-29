@@ -1,0 +1,164 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TMP102",
+ "description": "Digital temperature sensor with I2C, 1.4 to 3.6 V, SOT-563",
+ "category": "sensing-analog",
+ "aliases": [
+  "TMP102AIDRLR"
+ ],
+ "package": {
+  "name": "SOT-563 DRL",
+  "distributor_strings": [
+   "SOT-563",
+   "SOT563",
+   "DRL0006A"
+  ],
+  "body": {
+   "length": 1.6,
+   "width": 1.2,
+   "height": 0.6
+  },
+  "pitch": 0.5,
+  "pins": 6,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 1.6,
+  "width": 1.2,
+  "height": 0.6
+ },
+ "class": "ic.sensor",
+ "characteristics": {
+  "supply_voltage_min": 1.4,
+  "supply_voltage_max": 3.6,
+  "temperature_min": -40,
+  "temperature_max": 125,
+  "quantity_measured": "temperature",
+  "interface": "I2C"
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cbypass",
+    "role": "supply bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "V+",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "supply decoupling",
+    "page": 20,
+    "candidates": []
+   },
+   {
+    "id": "rpull_scl",
+    "role": "SCL pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "SCL"
+    ],
+    "value": "",
+    "rating": "",
+    "why": "open drain signal",
+    "page": 3,
+    "candidates": []
+   },
+   {
+    "id": "rpull_sda",
+    "role": "SDA pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "SDA"
+    ],
+    "value": "",
+    "rating": "",
+    "why": "open drain signal",
+    "page": 3,
+    "candidates": []
+   },
+   {
+    "id": "rpull_alert",
+    "role": "ALERT pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "ALERT"
+    ],
+    "value": "",
+    "rating": "",
+    "why": "open drain signal",
+    "page": 3,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "V+",
+     "GND"
+    ],
+    "text": "Place the bypass capacitor as close as possible to V+ and GND.",
+    "page": 20
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tmp102.pdf",
+  "revision": "SBOS397I, revised June 2024",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    30,
+    31
+   ],
+   "application": [
+    3,
+    20
+   ],
+   "characteristics": {
+    "supply_voltage_min": 1,
+    "supply_voltage_max": 1,
+    "temperature_min": 1,
+    "temperature_max": 1,
+    "quantity_measured": 1,
+    "interface": 1
+   }
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": []
+}

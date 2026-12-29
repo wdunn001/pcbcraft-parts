@@ -60,16 +60,16 @@ Package is the one wanted; the part folder states what the datasheet shows.
 | Allegro | ACS758 | CB | wanted |
 | Allegro | ACS770 | CB | wanted |
 | Texas Instruments | TMCS1108 | SOIC-8 | done |
-| Texas Instruments | AMC1301 | SOIC-8 wide | wanted |
-| Texas Instruments | AMC1311 | SOIC-8 wide | wanted |
+| Texas Instruments | AMC1301 | SOIC-8 wide | done |
+| Texas Instruments | AMC1311 | SOIC-8 wide | done |
 
 ## Hall and magnetic sensors
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Texas Instruments | DRV5053 | SOT-23, TO-92 | wanted |
-| Texas Instruments | DRV5055 | SOT-23, TO-92 | wanted |
-| Texas Instruments | DRV5032 | SOT-23 | wanted |
+| Texas Instruments | DRV5053 | SOT-23, TO-92 | done |
+| Texas Instruments | DRV5055 | SOT-23, TO-92 | done |
+| Texas Instruments | DRV5032 | SOT-23 | done |
 | Diodes Incorporated | AH3362 | SOT-23 | wanted |
 | ams OSRAM | AS5600 | SOIC-8 | wanted |
 | Melexis | MLX90393 | QFN-16 | wanted |
@@ -107,10 +107,10 @@ Package is the one wanted; the part folder states what the datasheet shows.
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Texas Instruments | TMP102 | SOT-563 | wanted |
-| Texas Instruments | TMP117 | WSON-6 | wanted |
+| Texas Instruments | TMP102 | SOT-563 | done |
+| Texas Instruments | TMP117 | WSON-6 | done |
 | Texas Instruments | LMT01 | TO-92 | wanted |
-| Texas Instruments | LM75B | SOIC-8 | wanted |
+| Texas Instruments | LM75B | SOIC-8 | done |
 | Analog Devices | TMP36 | SOT-23-5, SOIC-8 | wanted |
 | Analog Devices | MAX31855 | SOIC-8 | wanted |
 | Analog Devices | MAX31865 | SSOP-20 | wanted |
@@ -147,10 +147,10 @@ Package is the one wanted; the part folder states what the datasheet shows.
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Texas Instruments | ADS1115 | VSSOP-10 | wanted |
-| Texas Instruments | ADS1015 | VSSOP-10 | wanted |
-| Texas Instruments | ADS1220 | TSSOP-16 | wanted |
-| Texas Instruments | ADS1232 | TSSOP-24 | wanted |
+| Texas Instruments | ADS1115 | VSSOP-10 | done |
+| Texas Instruments | ADS1015 | VSSOP-10 | done |
+| Texas Instruments | ADS1220 | TSSOP-16 | done |
+| Texas Instruments | ADS1232 | TSSOP-24 | done |
 | Microchip | MCP3008 | SOIC-16 | wanted |
 | Microchip | MCP3208 | SOIC-16 | wanted |
 | Microchip | MCP3421 | SOT-23-6 | wanted |
@@ -162,7 +162,7 @@ Package is the one wanted; the part folder states what the datasheet shows.
 |---|---|---|---|
 | Microchip | MCP4725 | SOT-23-6 | wanted |
 | Microchip | MCP4728 | MSOP-10 | wanted |
-| Texas Instruments | DAC8571 | VSSOP-8 | wanted |
-| Texas Instruments | DAC60501 | WSON-10 | wanted |
-| Texas Instruments | TL431 | SOT-23 | wanted |
-| Texas Instruments | REF3033 | SOT-23 | wanted |
+| Texas Instruments | DAC8571 | VSSOP-8 | done |
+| Texas Instruments | DAC60501 | WSON-10 | done |
+| Texas Instruments | TL431 | SOT-23 | done |
+| Texas Instruments | REF3033 | SOT-23 | done |

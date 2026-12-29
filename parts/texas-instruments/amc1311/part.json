@@ -1,0 +1,141 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "AMC1311",
+ "description": "Isolated voltage-sense amplifier, gain 1 V/V, wide SOIC-8",
+ "category": "sensing-analog",
+ "aliases": [
+  "AMC1311BDWV",
+  "AMC1311BDWVR",
+  "AMC1311BDWVRG4",
+  "AMC1311DWV",
+  "AMC1311DWVR",
+  "AMC1311DWVRG4"
+ ],
+ "package": {
+  "name": "SOIC-8 wide DWV",
+  "distributor_strings": [
+   "SOIC-8 wide",
+   "SOIC-8 (DWV)",
+   "DWV0008A"
+  ],
+  "body": {
+   "length": 5.85,
+   "width": 7.5,
+   "height": 2.8
+  },
+  "pitch": 1.27,
+  "pins": 8,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 5.85,
+  "width": 7.5,
+  "height": 2.8
+ },
+ "class": "ic.amplifier",
+ "characteristics": {
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "divider",
+    "role": "input voltage divider",
+    "prefix": "R",
+    "quantity": 2,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "IN",
+     "GND1"
+    ],
+    "value": "scales the measured voltage to the input range",
+    "rating": "",
+    "why": "the input takes a scaled down voltage",
+    "page": 28,
+    "candidates": []
+   },
+   {
+    "id": "cvdd1",
+    "role": "high side bypass capacitors",
+    "prefix": "C",
+    "quantity": 2,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "VDD1",
+     "GND1"
+    ],
+    "value": "100 nF and 1 uF",
+    "rating": "low ESR",
+    "why": "supply decoupling",
+    "page": 28,
+    "candidates": []
+   },
+   {
+    "id": "cvdd2",
+    "role": "low side bypass capacitors",
+    "prefix": "C",
+    "quantity": 2,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "VDD2",
+     "GND2"
+    ],
+    "value": "100 nF and 1 uF",
+    "rating": "low ESR",
+    "why": "supply decoupling",
+    "page": 28,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "other",
+    "pins": [
+     "GND1",
+     "GND2"
+    ],
+    "text": "Keep the isolation barrier free of copper between the high side and the low side.",
+    "page": 28
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/amc1311.pdf",
+  "revision": "SBAS786C, revised June 2022",
+  "pages": {
+   "pinout": [
+    5
+   ],
+   "package": [
+    35,
+    36
+   ],
+   "application": [
+    28
+   ],
+   "characteristics": {
+    "temperature_min": 1,
+    "temperature_max": 1
+   }
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": [
+  "Capacitor values follow the sister part AMC1301; confirm in the power supply section."
+ ]
+}

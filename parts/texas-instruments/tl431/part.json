@@ -1,0 +1,136 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TL431",
+ "description": "Adjustable precision shunt reference, SOT-23-3",
+ "category": "sensing-analog",
+ "aliases": [
+  "TL431ACDBZR",
+  "TL431ACDBZRG4",
+  "TL431ACDBZT",
+  "TL431ACDBZTG4",
+  "TL431AIDBZR",
+  "TL431AIDBZRG4",
+  "TL431AIDBZT",
+  "TL431AIDBZTG4",
+  "TL431AQDBZR",
+  "TL431AQDBZRG4",
+  "TL431AQDBZT",
+  "TL431AQDBZTG4",
+  "TL431BCDBZR",
+  "TL431BCDBZRG4",
+  "TL431BCDBZT",
+  "TL431BCDBZTG4",
+  "TL431BIDBZR",
+  "TL431BIDBZRG4",
+  "TL431BIDBZT",
+  "TL431BIDBZTG4",
+  "TL431BQDBZR",
+  "TL431BQDBZRG4",
+  "TL431BQDBZT",
+  "TL431BQDBZTG4",
+  "TL431CDBZR",
+  "TL431CDBZRG4",
+  "TL431CDBZT",
+  "TL431CDBZTG4",
+  "TL431IDBZR",
+  "TL431IDBZRG4",
+  "TL431IDBZT",
+  "TL431IDBZTG4",
+  "TL431QDBZR",
+  "TL431QDBZRG4",
+  "TL431QDBZT",
+  "TL431QDBZTG4"
+ ],
+ "package": {
+  "name": "SOT-23-3 DBZ",
+  "distributor_strings": [
+   "SOT-23",
+   "SOT-23-3",
+   "SOT23-3",
+   "DBZ0003A"
+  ],
+  "body": {
+   "length": 2.92,
+   "width": 1.3,
+   "height": 1.12
+  },
+  "pitch": 0.95,
+  "pins": 3,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.92,
+  "width": 1.3,
+  "height": 1.12
+ },
+ "class": "ic",
+ "characteristics": {},
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "rbias",
+    "role": "cathode series resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "CATHODE"
+    ],
+    "value": "sets the cathode current",
+    "rating": "",
+    "why": "the shunt reference needs a current limit",
+    "page": 31,
+    "candidates": []
+   },
+   {
+    "id": "rdiv",
+    "role": "output divider",
+    "prefix": "R",
+    "quantity": 2,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "REF",
+     "ANODE"
+    ],
+    "value": "sets the output voltage above the reference",
+    "rating": "",
+    "why": "only for outputs above the reference voltage",
+    "page": 31,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tl431.pdf",
+  "revision": "SLVS543S, revised May 2024",
+  "pages": {
+   "pinout": [
+    4
+   ],
+   "package": [
+    68,
+    69
+   ],
+   "application": [
+    31
+   ],
+   "characteristics": {}
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": [
+  "TL432 has a different pinout and is not this part."
+ ]
+}
