@@ -127,19 +127,19 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | ti | SN74LVC1G14 | SOT-23-5 | done |
 | ti | SN74LVC1G17 | SOT-23-5 | done |
 | ti | SN74LVC1G32 | SOT-23-5 | done |
-| ti | SN74LVC1T45 | SOT-23-6 | wanted |
-| ti | SN74LVC2T45 | VSSOP-8 | wanted |
-| ti | SN74LVC245A | TSSOP-20 | wanted |
+| ti | SN74LVC1T45 | SOT-23-6 | done |
+| ti | SN74LVC2T45 | VSSOP-8 | done |
+| ti | SN74LVC245A | TSSOP-20 | done |
 | ti | SN74HC595 | SOIC-16 | done |
 | ti | SN74HC165 | SOIC-16 | done |
 | ti | SN74HC14 | SOIC-14 | done |
 | ti | SN74HC04 | SOIC-14 | done |
 | ti | SN74AHCT125 | SOIC-14 | done |
-| ti | SN74HCT245 | SOIC-20W | wanted |
+| ti | SN74HCT245 | SOIC-20W | done |
 | ti | CD4051B | SOIC-16 | done |
 | ti | CD74HC4067 | SOIC-24W | wanted |
-| ti | TXS0108E | TSSOP-20 | wanted |
-| ti | TXB0104 | TSSOP-14 | wanted |
+| ti | TXS0108E | TSSOP-20 | done |
+| ti | TXB0104 | TSSOP-14 | done |
 
 ## SPI flash
 

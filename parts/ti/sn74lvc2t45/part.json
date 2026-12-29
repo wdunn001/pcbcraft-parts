@@ -1,0 +1,129 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "SN74LVC2T45",
+  "description": "2-bit dual-supply level shifting bus transceiver",
+  "category": "logic",
+  "aliases": [
+    "SN74LVC2T45DCUR",
+    "SN74LVC2T45DCUT"
+  ],
+  "package": {
+    "name": "VSSOP-8 DCU",
+    "distributor_strings": [
+      "VSSOP-8",
+      "8-VFSOP (0.091\", 2.30mm Width)",
+      "US8",
+      "DCU0008A"
+    ],
+    "body": {
+      "length": 2.0,
+      "width": 2.3,
+      "height": 0.9
+    },
+    "pitch": 0.5,
+    "pins": 8,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 2.0,
+    "width": 2.3,
+    "height": 0.9
+  },
+  "class": "ic.logic",
+  "characteristics": {
+    "function": "2-bit level shifting transceiver",
+    "supply_voltage_min": 1.65,
+    "supply_voltage_max": 5.5,
+    "temperature_min": -40,
+    "temperature_max": 85
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "decoupling_vcca",
+        "role": "supply decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-07
+            }
+          }
+        },
+        "pins": [
+          "VCCA",
+          "GND"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "the datasheet asks for a bypass capacitor at the supply pin",
+        "page": 19,
+        "candidates": []
+      },
+      {
+        "id": "decoupling_vccb",
+        "role": "supply decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-07
+            }
+          }
+        },
+        "pins": [
+          "VCCB",
+          "GND"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "the datasheet asks for a bypass capacitor at the supply pin",
+        "page": 19,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "near",
+        "pins": [
+          "VCCA",
+          "VCCB"
+        ],
+        "text": "Place the bypass capacitor as close to the supply pin as possible.",
+        "page": 19
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/sn74lvc2t45.pdf",
+    "revision": "SCES516N, June 2024",
+    "pages": {
+      "pinout": [
+        3
+      ],
+      "package": [
+        31,
+        32
+      ],
+      "characteristics": [
+        4
+      ],
+      "application": [
+        19
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": []
+}
