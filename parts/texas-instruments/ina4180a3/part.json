@@ -4,8 +4,7 @@
  "description": "4-channel current-sense amplifier, gain 100 V/V, common mode -0.2 to 26 V",
  "category": "sensing-analog",
  "aliases": [
-  "INA4180A3IPWR",
-  "INA4180A3IPWR.B"
+  "INA4180A3IPWR"
  ],
  "package": {
   "name": "TSSOP-14 PW",

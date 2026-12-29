@@ -4,8 +4,7 @@
  "description": "Bidirectional current-sense amplifier with reference input, gain 200 V/V, SOT-23-6",
  "category": "sensing-analog",
  "aliases": [
-  "INA181A4IDBVR",
-  "INA181A4IDBVR.B"
+  "INA181A4IDBVR"
  ],
  "package": {
   "name": "SOT-23-6 DBV",

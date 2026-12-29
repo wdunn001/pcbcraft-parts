@@ -5,9 +5,7 @@
  "category": "sensing-analog",
  "aliases": [
   "INA181A3IDBVR",
-  "INA181A3IDBVR.B",
-  "INA181A3IDBVT",
-  "INA181A3IDBVT.B"
+  "INA181A3IDBVT"
  ],
  "package": {
   "name": "SOT-23-6 DBV",

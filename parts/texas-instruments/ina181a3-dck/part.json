@@ -4,8 +4,7 @@
  "description": "Bidirectional current-sense amplifier with reference input, gain 100 V/V, SC70-6",
  "category": "sensing-analog",
  "aliases": [
-  "INA181A3IDCKR",
-  "INA181A3IDCKR.B"
+  "INA181A3IDCKR"
  ],
  "package": {
   "name": "SC70-6 DCK",

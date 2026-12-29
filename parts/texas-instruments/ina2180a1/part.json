@@ -4,8 +4,7 @@
  "description": "2-channel current-sense amplifier, gain 20 V/V, common mode -0.2 to 26 V",
  "category": "sensing-analog",
  "aliases": [
-  "INA2180A1IDGKR",
-  "INA2180A1IDGKR.B"
+  "INA2180A1IDGKR"
  ],
  "package": {
   "name": "VSSOP-8 DGK",

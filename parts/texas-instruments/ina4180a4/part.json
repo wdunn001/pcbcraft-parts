@@ -5,9 +5,7 @@
  "category": "sensing-analog",
  "aliases": [
   "INA4180A4IPWR",
-  "INA4180A4IPWR.B",
-  "INA4180A4IPWRG4",
-  "INA4180A4IPWRG4.B"
+  "INA4180A4IPWRG4"
  ],
  "package": {
   "name": "TSSOP-14 PW",

@@ -4,8 +4,7 @@
  "description": "4-channel bidirectional current-sense amplifier, gain 100 V/V",
  "category": "sensing-analog",
  "aliases": [
-  "INA4181A3IPWR",
-  "INA4181A3IPWR.B"
+  "INA4181A3IPWR"
  ],
  "package": {
   "name": "TSSOP-20 PW",

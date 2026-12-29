@@ -5,9 +5,7 @@
  "category": "sensing-analog",
  "aliases": [
   "INA4181A2IPWR",
-  "INA4181A2IPWR.B",
-  "INA4181A2IPWRG4",
-  "INA4181A2IPWRG4.B"
+  "INA4181A2IPWRG4"
  ],
  "package": {
   "name": "TSSOP-20 PW",

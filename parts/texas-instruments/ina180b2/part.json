@@ -4,8 +4,7 @@
  "description": "Current-sense amplifier, gain 50 V/V, voltage output, common mode -0.2 to 26 V, pinout B",
  "category": "sensing-analog",
  "aliases": [
-  "INA180B2IDBVR",
-  "INA180B2IDBVR.B"
+  "INA180B2IDBVR"
  ],
  "package": {
   "name": "SOT-23-5 DBV",

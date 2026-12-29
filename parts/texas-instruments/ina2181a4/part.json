@@ -4,8 +4,7 @@
  "description": "2-channel bidirectional current-sense amplifier, gain 200 V/V",
  "category": "sensing-analog",
  "aliases": [
-  "INA2181A4IDGSR",
-  "INA2181A4IDGSR.B"
+  "INA2181A4IDGSR"
  ],
  "package": {
   "name": "VSSOP-10 DGS",
