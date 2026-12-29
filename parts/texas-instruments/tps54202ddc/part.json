@@ -1,0 +1,156 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TPS54202DDC",
+ "description": "Synchronous step-down regulator, up to 28 V in, 2 A, 500 kHz, adjustable 0.596 V reference",
+ "category": "power",
+ "aliases": [
+  "TPS54202DDCR",
+  "TPS54202DDCT"
+ ],
+ "package": {
+  "name": "SOT-23-6 DDC",
+  "distributor_strings": [
+   "SOT-23-6",
+   "TSOT-23-6",
+   "SOT23-6",
+   "SOT-23-THIN-6",
+   "DDC0006A"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 1.6,
+   "height": 1.1
+  },
+  "pitch": 0.95,
+  "pins": 6,
+  "exposed_pad": null
+ },
+ "model_3d": {
+  "type": "gullwing",
+  "body_length": 2.9,
+  "body_width": 1.6,
+  "body_height": 1.1,
+  "pitch": 0.95,
+  "standoff": 0.05,
+  "lead_span": 2.8,
+  "lead_width": 0.4,
+  "lead_length": 0.45,
+  "pins": 6
+ },
+ "design": {
+  "required_parts": [
+   {
+    "role": "inductor",
+    "value": "15 uH (5 V out, 2 A)",
+    "rating": "saturation above peak current",
+    "pins": [
+     2
+    ],
+    "why": "output filter",
+    "page": 15
+   },
+   {
+    "role": "bootstrap capacitor",
+    "value": "100 nF",
+    "rating": "ceramic",
+    "pins": [
+     6,
+     2
+    ],
+    "why": "high side gate drive supply",
+    "page": 14
+   },
+   {
+    "role": "input capacitor",
+    "value": "10 uF plus 100 nF",
+    "rating": "ceramic, 35 V in the reference design",
+    "pins": [
+     3,
+     1
+    ],
+    "why": "input decoupling",
+    "page": 14
+   },
+   {
+    "role": "output capacitor",
+    "value": "2 x 22 uF",
+    "rating": "ceramic",
+    "pins": [
+     1
+    ],
+    "why": "output filter",
+    "page": 13
+   },
+   {
+    "role": "feedback top resistor",
+    "value": "100 k",
+    "rating": "1 percent",
+    "pins": [
+     4
+    ],
+    "why": "output to FB (5 V out)",
+    "page": 14
+   },
+   {
+    "role": "feedback bottom resistor",
+    "value": "13.3 k",
+    "rating": "1 percent",
+    "pins": [
+     4,
+     1
+    ],
+    "why": "FB to ground",
+    "page": 14
+   },
+   {
+    "role": "feedforward capacitor",
+    "value": "75 pF",
+    "rating": "ceramic",
+    "pins": [
+     4
+    ],
+    "why": "across the top feedback resistor",
+    "page": 13
+   },
+   {
+    "role": "enable divider",
+    "value": "511 k from VIN, 105 k to ground; optional",
+    "rating": "1 percent",
+    "pins": [
+     5,
+     3,
+     1
+    ],
+    "why": "undervoltage lockout; leave EN floating to enable",
+    "page": 13
+   }
+  ],
+  "rules": [
+   "Place the input capacitor at VIN and GND with the shortest possible loop.",
+   "Keep the switch node copper small and away from the feedback trace.",
+   "Route feedback to the output capacitor and join divider ground to the ground pin at one point.",
+   "Use wide copper for VIN, SW and GND."
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps54202.pdf",
+  "revision": "SLVSD26C, revised February 2026",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    28,
+    29
+   ],
+   "application": [
+    13,
+    14,
+    15
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": []
+}

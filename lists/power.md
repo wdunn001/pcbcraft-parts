@@ -41,9 +41,9 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
 | Texas Instruments | TPS54331DR | SOIC-8 | wanted |
-| Texas Instruments | TPS563201DDC | SOT-23-6 | wanted |
-| Texas Instruments | TPS562201DDC | SOT-23-6 | wanted |
-| Texas Instruments | TPS54202DDC | SOT-23-6 | wanted |
+| Texas Instruments | TPS563201DDC | SOT-23-6 | done |
+| Texas Instruments | TPS562201DDC | SOT-23-6 | done |
+| Texas Instruments | TPS54202DDC | SOT-23-6 | done |
 | Texas Instruments | TPS54302DDC | SOT-23-6 | wanted |
 | Texas Instruments | TPS5430DDA | HSOIC-8 | wanted |
 | Texas Instruments | TPS62130RGT | VQFN-16 | wanted |

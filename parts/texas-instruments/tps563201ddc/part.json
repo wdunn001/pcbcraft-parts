@@ -1,0 +1,158 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TPS563201DDC",
+ "description": "Synchronous step-down regulator, 4.5 to 17 V in, 3 A, 580 kHz, adjustable 0.768 V reference",
+ "category": "power",
+ "aliases": [
+  "TPS563201DDCR",
+  "TPS563201DDCT"
+ ],
+ "package": {
+  "name": "SOT-23-6 DDC",
+  "distributor_strings": [
+   "SOT-23-6",
+   "TSOT-23-6",
+   "SOT23-6",
+   "SOT-23-THIN-6",
+   "DDC0006A"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 1.6,
+   "height": 1.1
+  },
+  "pitch": 0.95,
+  "pins": 6,
+  "exposed_pad": null
+ },
+ "model_3d": {
+  "type": "gullwing",
+  "body_length": 2.9,
+  "body_width": 1.6,
+  "body_height": 1.1,
+  "pitch": 0.95,
+  "standoff": 0.05,
+  "lead_span": 2.8,
+  "lead_width": 0.4,
+  "lead_length": 0.45,
+  "pins": 6
+ },
+ "design": {
+  "required_parts": [
+   {
+    "role": "inductor",
+    "value": "2.2 uH (3.3 V out)",
+    "rating": "saturation above 3.5 A",
+    "pins": [
+     2
+    ],
+    "why": "output filter",
+    "page": 15
+   },
+   {
+    "role": "bootstrap capacitor",
+    "value": "100 nF",
+    "rating": "ceramic",
+    "pins": [
+     6,
+     2
+    ],
+    "why": "high side gate drive supply",
+    "page": 16
+   },
+   {
+    "role": "input capacitor",
+    "value": "10 uF, two used in the reference design",
+    "rating": "ceramic, above maximum VIN",
+    "pins": [
+     3,
+     1
+    ],
+    "why": "input decoupling",
+    "page": 15
+   },
+   {
+    "role": "high frequency input capacitor",
+    "value": "100 nF, optional",
+    "rating": "ceramic",
+    "pins": [
+     3,
+     1
+    ],
+    "why": "high frequency filtering",
+    "page": 15
+   },
+   {
+    "role": "output capacitor",
+    "value": "2 x 22 uF",
+    "rating": "ceramic, 20 to 68 uF total",
+    "pins": [
+     1
+    ],
+    "why": "output filter",
+    "page": 15
+   },
+   {
+    "role": "feedback top resistor",
+    "value": "33.2 k (3.3 V), 54.9 k (5 V)",
+    "rating": "1 percent",
+    "pins": [
+     4
+    ],
+    "why": "output to VFB; VOUT = 0.768 x (1 + R1/R2)",
+    "page": 15
+   },
+   {
+    "role": "feedback bottom resistor",
+    "value": "10 k",
+    "rating": "1 percent",
+    "pins": [
+     4,
+     1
+    ],
+    "why": "VFB to ground",
+    "page": 15
+   },
+   {
+    "role": "enable resistor",
+    "value": "10 k",
+    "rating": "any",
+    "pins": [
+     5
+    ],
+    "why": "series resistor to the enable signal as drawn in the reference design",
+    "page": 13
+   }
+  ],
+  "rules": [
+   "Place the input capacitor at VIN and GND with the shortest possible loop.",
+   "Keep the switch node copper small and away from the feedback trace.",
+   "Route feedback to the output capacitor and join divider ground to the ground pin at one point.",
+   "Use wide copper for VIN, SW and GND."
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps563201.pdf",
+  "revision": "SLVSD90B, revised September 2024",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    25,
+    26
+   ],
+   "application": [
+    13,
+    14,
+    15,
+    16
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Values are for the 3.3 V case where stated; the reference design is 1.05 V."
+ ]
+}
