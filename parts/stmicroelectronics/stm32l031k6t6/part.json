@@ -1,0 +1,209 @@
+{
+ "manufacturer": "STMicroelectronics",
+ "part_number": "STM32L031K6T6",
+ "description": "Arm Cortex-M0+ microcontroller, 32 KB flash, 8 KB SRAM, LQFP-32",
+ "category": "mcu-wireless",
+ "aliases": [
+  "STM32L031K6T6TR"
+ ],
+ "package": {
+  "name": "LQFP-32 7x7 mm",
+  "distributor_strings": [
+   "LQFP-32",
+   "32-LQFP",
+   "LQFP32",
+   "32-LQFP (7x7)"
+  ],
+  "body": {
+   "length": 7,
+   "width": 7,
+   "height": 1.6
+  },
+  "pitch": 0.8,
+  "pins": 32,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "qfp",
+  "length": 7,
+  "width": 7,
+  "height": 1.6
+ },
+ "class": "ic.microcontroller",
+ "characteristics": {
+  "flash": 32768,
+  "ram": 8192,
+  "clock_max": 32000000.0,
+  "supply_voltage_min": 1.65,
+  "supply_voltage_max": 3.6
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "c-vdd",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 2,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VDD",
+     "VSS"
+    ],
+    "value": "100nF",
+    "rating": "",
+    "why": "one next to each VDD pin",
+    "page": 49,
+    "candidates": []
+   },
+   {
+    "id": "c-bulk",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-05,
+       "max": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "VDD",
+     "VSS"
+    ],
+    "value": "10uF",
+    "rating": "",
+    "why": "bulk capacitor for the supply",
+    "page": 49,
+    "candidates": []
+   },
+   {
+    "id": "c-vdda",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VDDA",
+     "VSS"
+    ],
+    "value": "100nF",
+    "rating": "",
+    "why": "analog supply",
+    "page": 49,
+    "candidates": []
+   },
+   {
+    "id": "c-vdda-bulk",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06,
+       "max": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "VDDA",
+     "VSS"
+    ],
+    "value": "1uF",
+    "rating": "",
+    "why": "analog supply",
+    "page": 49,
+    "candidates": []
+   },
+   {
+    "id": "c-nrst",
+    "role": "reset capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "NRST",
+     "VSS"
+    ],
+    "value": "100nF",
+    "rating": "",
+    "why": "protects the reset pin against noise",
+    "page": 85,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [],
+    "text": "Place each supply capacitor close to its supply pin.",
+    "page": 49
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.st.com/resource/en/datasheet/stm32l031k6.pdf",
+  "revision": "DS10668 Rev 6",
+  "pages": {
+   "pinout": [
+    35
+   ],
+   "package": [
+    104,
+    105
+   ],
+   "application": [
+    49,
+    85
+   ]
+  },
+  "characteristic_pages": {
+   "flash": 1,
+   "ram": 1,
+   "clock_max": 1,
+   "supply_voltage_min": 1,
+   "supply_voltage_max": 1
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Height is the maximum from the package table."
+ ]
+}

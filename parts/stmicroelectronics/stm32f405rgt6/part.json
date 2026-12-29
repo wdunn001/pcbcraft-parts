@@ -1,0 +1,260 @@
+{
+ "manufacturer": "STMicroelectronics",
+ "part_number": "STM32F405RGT6",
+ "description": "Arm Cortex-M4 microcontroller, 1024 KB flash, 192 KB SRAM, LQFP-64",
+ "category": "mcu-wireless",
+ "aliases": [
+  "STM32F405RGT6TR"
+ ],
+ "package": {
+  "name": "LQFP-64 10x10 mm",
+  "distributor_strings": [
+   "LQFP-64",
+   "64-LQFP",
+   "LQFP64",
+   "64-LQFP (10x10)"
+  ],
+  "body": {
+   "length": 10,
+   "width": 10,
+   "height": 1.6
+  },
+  "pitch": 0.5,
+  "pins": 64,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "qfp",
+  "length": 10,
+  "width": 10,
+  "height": 1.6
+ },
+ "class": "ic.microcontroller",
+ "characteristics": {
+  "flash": 1048576,
+  "ram": 196608,
+  "clock_max": 168000000.0,
+  "supply_voltage_min": 1.8,
+  "supply_voltage_max": 3.6
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "c-vdd",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 4,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VDD",
+     "VSS"
+    ],
+    "value": "100nF",
+    "rating": "",
+    "why": "one next to each VDD pin",
+    "page": 79,
+    "candidates": []
+   },
+   {
+    "id": "c-bulk",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 4.7e-06,
+       "max": 4.7e-06
+      }
+     }
+    },
+    "pins": [
+     "VDD",
+     "VSS"
+    ],
+    "value": "4.7uF",
+    "rating": "",
+    "why": "bulk capacitor for the supply",
+    "page": 79,
+    "candidates": []
+   },
+   {
+    "id": "c-vdda",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VDDA",
+     "VSS"
+    ],
+    "value": "100nF",
+    "rating": "",
+    "why": "analog supply",
+    "page": 79,
+    "candidates": []
+   },
+   {
+    "id": "c-vdda-bulk",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06,
+       "max": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "VDDA",
+     "VSS"
+    ],
+    "value": "1uF",
+    "rating": "",
+    "why": "analog supply",
+    "page": 79,
+    "candidates": []
+   },
+   {
+    "id": "c-vcap1",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2.2e-06,
+       "max": 2.2e-06
+      }
+     }
+    },
+    "pins": [
+     "VCAP_1",
+     "VSS"
+    ],
+    "value": "2.2uF",
+    "rating": "",
+    "why": "internal regulator output",
+    "page": 79,
+    "candidates": []
+   },
+   {
+    "id": "c-vcap2",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2.2e-06,
+       "max": 2.2e-06
+      }
+     }
+    },
+    "pins": [
+     "VCAP_2",
+     "VSS"
+    ],
+    "value": "2.2uF",
+    "rating": "",
+    "why": "internal regulator output",
+    "page": 79,
+    "candidates": []
+   },
+   {
+    "id": "c-nrst",
+    "role": "reset capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "NRST",
+     "VSS"
+    ],
+    "value": "100nF",
+    "rating": "",
+    "why": "protects the reset pin against noise",
+    "page": 121,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [],
+    "text": "Place each supply capacitor close to its supply pin.",
+    "page": 79
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.st.com/resource/en/datasheet/stm32f405rg.pdf",
+  "revision": "DS8626 Rev 12",
+  "pages": {
+   "pinout": [
+    43
+   ],
+   "package": [
+    169,
+    170
+   ],
+   "application": [
+    79,
+    121
+   ]
+  },
+  "characteristic_pages": {
+   "flash": 1,
+   "ram": 1,
+   "clock_max": 1,
+   "supply_voltage_min": 1,
+   "supply_voltage_max": 1
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Height is the maximum from the package table.",
+  "The datasheet prints no LQFP-64 footprint. Pads are calculated from the package table: 0.35 mm past the lead span, 0.1 mm inside the heel span."
+ ]
+}

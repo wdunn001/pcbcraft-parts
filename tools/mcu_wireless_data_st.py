@@ -203,3 +203,64 @@ chip("STM32G431CBU6", "stm32g431cb.pdf", "DS12589 Rev 6", "ufqfpn48", "Cortex-M4
       cap("c-vref-hf", "100nF", 1e-7, ["VREF+", "VSS"], "voltage reference decoupling", 68),
       cap("c-vref", "1uF", 1e-6, ["VREF+", "VSS"], "voltage reference decoupling", 68)],
      45, [168], 68, 117, nrst_pin="PG10-NRST", notes=["The SRAM figure includes the core coupled memory."])
+
+
+# More parts: F405, F303, G0B1, L031, L432
+def numbered(names):
+    """Pin text from a list of names in pin order: ground and supply names are power pins."""
+    power = ("VSS", "VDD", "VBAT", "VREF")
+    out = []
+    for number, name in enumerate(names.split(), 1):
+        kind = "P" if name.startswith(power) else "W" if name.startswith("VCAP") else "I" if name == "BOOT0" else "B"
+        out.append(f"{number} {name} {kind}")
+    return "; ".join(out)
+
+
+def vdd_caps(page, count, bulk, bulk_farads, vdda=None, vdda_name="VDDA", ground="VSS"):
+    out = [cap("c-vdd", "100nF", 1e-7, ["VDD", ground], "one next to each VDD pin", page, quantity=count),
+           cap("c-bulk", bulk, bulk_farads, ["VDD", ground], "bulk capacitor for the supply", page)]
+    for ident, value, farads in vdda or ():
+        out.append(cap(ident, value, farads, [vdda_name, ground], "analog supply", page))
+    return out
+
+
+KINDS["lqfp64"] = {"name": "LQFP-64", "size": "10x10 mm", "footprint": "lqfp-64-10x10-p0.5", "pitch": 0.5,
+                   "model": "qfp", "strings": ["LQFP-64", "64-LQFP", "LQFP64", "64-LQFP (10x10)"], "count": 64,
+                   "body": {"length": 10, "width": 10, "height": 1.6}, "pads": quad(16, 0.5, 5.75, 1.2, 0.3)}
+KINDS["lqfp32l"] = dict(KINDS["lqfp32"], footprint="lqfp-32-7x7-p0.8-wide", pads=quad(8, 0.8, 4.25, 1.2, 0.5))
+KINDS["ufqfpn32"] = {"name": "UFQFPN-32", "size": "5x5 mm", "footprint": "ufqfpn-32-5x5-p0.5-ep3.45", "pitch": 0.5,
+                     "model": "qfn", "ep": True, "count": 33,
+                     "strings": ["UFQFPN-32", "32-UFQFN Exposed Pad", "UFQFPN32", "32-UFQFPN (5x5)"],
+                     "body": {"length": 5, "width": 5, "height": 0.6},
+                     "pads": quad(8, 0.5, 2.35, 0.6, 0.3) + [("33", 0, 0, 3.45, 3.45)]}
+
+chip("STM32F405RGT6", "stm32f405rg.pdf", "DS8626 Rev 12", "lqfp64", "Cortex-M4", 1024, 192, 168, 1.8, 3.6,
+     numbered("VBAT PC13 PC14 PC15 PH0 PH1 NRST PC0 PC1 PC2 PC3 VSSA VDDA PA0 PA1 PA2 PA3 VSS VDD PA4 PA5 PA6 PA7 PC4 PC5 PB0 PB1 PB2 PB10 PB11 VCAP_1 VDD PB12 PB13 PB14 PB15 PC6 PC7 PC8 PC9 PA8 PA9 PA10 PA11 PA12 PA13 VCAP_2 VDD PA14 PA15 PC10 PC11 PC12 PD2 PB3 PB4 PB5 PB6 PB7 BOOT0 PB8 PB9 VSS VDD"),
+     vdd_caps(79, 4, "4.7uF", 4.7e-6, [("c-vdda", "100nF", 1e-7), ("c-vdda-bulk", "1uF", 1e-6)]) + [
+         cap("c-vcap1", "2.2uF", 2.2e-6, ["VCAP_1", "VSS"], "internal regulator output", 79),
+         cap("c-vcap2", "2.2uF", 2.2e-6, ["VCAP_2", "VSS"], "internal regulator output", 79)],
+     43, (169, 170), 79, 121,
+     notes=["The datasheet prints no LQFP-64 footprint. Pads are calculated from the package table: 0.35 mm past the lead span, 0.1 mm inside the heel span."])
+
+chip("STM32F303CCT6", "stm32f303cc.pdf", "DS9118 Rev 14", "lqfp48", "Cortex-M4", 256, 48, 72, 2.0, 3.6,
+     numbered("VBAT PC13 PC14 PC15 PF0 PF1 NRST VSSA/VREF- VDDA PA0 PA1 PA2 PA3 PA4 PA5 PA6 PA7 PB0 PB1 PB2 PB10 PB11 VSS VDD PB12 PB13 PB14 PB15 PA8 PA9 PA10 PA11 PA12 PA13 VSS VDD PA14 PA15 PB3 PB4 PB5 PB6 PB7 BOOT0 PB8 PB9 VSS VDD"),
+     vdd_caps(57, 3, "4.7uF", 4.7e-6, [("c-vdda", "10nF", 1e-8), ("c-vdda-bulk", "1uF", 1e-6)]),
+     32, (132, 133), 57, 93, notes=["RAM is 40 KB of SRAM plus 8 KB of core coupled memory."])
+
+chip("STM32G0B1CBT6", "stm32g0b1cb.pdf", "DS13560 Rev 6", "lqfp48", "Cortex-M0+", 128, 144, 64, 1.7, 3.6,
+     numbered("PC13 PC14 PC15 VBAT VREF+ VDD/VDDA VSS/VSSA PF0 PF1 PF2-NRST PA0 PA1 PA2 PA3 PA4 PA5 PA6 PA7 PB0 PB1 PB2 PB10 PB11 PB12 PB13 PB14 PB15 PA8 PA9 PC6 PC7 PA10 PA11 PA12 PA13 PA14-BOOT0 PA15 PD0 PD1 PD2 PD3 PB3 PB4 PB5 PB6 PB7 PB8 PB9").replace("VDD/VDDA B", "VDD/VDDA P"),
+     [cap("c-vdd", "100nF", 1e-7, ["VDD/VDDA", "VSS/VSSA"], "supply decoupling", 65),
+      cap("c-bulk", "4.7uF", 4.7e-6, ["VDD/VDDA", "VSS/VSSA"], "supply decoupling", 65),
+      cap("c-vref", "100nF", 1e-7, ["VREF+", "VSS/VSSA"], "only when the internal voltage reference is used", 65, required=False),
+      cap("c-vref-bulk", "1uF", 1e-6, ["VREF+", "VSS/VSSA"], "only when the internal voltage reference is used", 65, required=False)],
+     38, (134, 135, 136), 65, 99, nrst_pin="PF2-NRST", notes=["This is the standard pinout, without the separate VDDIO2 pin."])
+
+chip("STM32L031K6T6", "stm32l031k6.pdf", "DS10668 Rev 6", "lqfp32l", "Cortex-M0+", 32, 8, 32, 1.65, 3.6,
+     numbered("VDD PC14 PC15 NRST VDDA PA0 PA1 PA2 PA3 PA4 PA5 PA6 PA7 PB0 PB1 VSS VDD PA8 PA9 PA10 PA11 PA12 PA13 PA14 PA15 PB3 PB4 PB5 PB6 PB7 BOOT0 VSS"),
+     vdd_caps(49, 2, "10uF", 1e-5, [("c-vdda", "100nF", 1e-7), ("c-vdda-bulk", "1uF", 1e-6)]),
+     35, (104, 105), 49, 85)
+
+chip("STM32L432KCU6", "stm32l432kc.pdf", "DS11451 Rev 4", "ufqfpn32", "Cortex-M4", 256, 64, 80, 1.71, 3.6,
+     numbered("VDD PC14 PC15 NRST VDDA/VREF+ PA0 PA1 PA2 PA3 PA4 PA5 PA6 PA7 PB0 PB1 VSS VDD PA8 PA9 PA10 PA11 PA12 PA13 PA14 PA15 PB3 PB4 PB5 PB6 PB7 PH3-BOOT0 VSS") + "; 33 VSS P",
+     vdd_caps(64, 2, "4.7uF", 4.7e-6, [("c-vdda", "10nF", 1e-8), ("c-vdda-bulk", "1uF", 1e-6)], "VDDA/VREF+"),
+     51, (149, 150), 64, 113, notes=["The exposed pad is to be connected and soldered to ground."])
