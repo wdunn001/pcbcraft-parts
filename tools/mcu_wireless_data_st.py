@@ -148,3 +148,58 @@ chip("STM32G030F6P6", *G030, "tssop20", "Cortex-M0+", 32, 8, 64, 2.0, 3.6, tssop
      29, [87], 39, 67)
 chip("STM32G030K6T6", *G030, "lqfp32", "Cortex-M0+", 32, 8, 64, 2.0, 3.6, lqfp32_g("NRST"), g_caps(39),
      29, [91], 39, 67)
+
+# STM32C011
+C011 = ("1 PB7 B; 2 PC14/OSCX_IN B; 3 PC15/OSCX_OUT B; 4 VDD/VDDA P; 5 VSS/VSSA P; 6 PF2-NRST B; 7 PA0 B; 8 PA1 B"
+        "; 9 PA2 B; 10 PA3 B; 11 PA4 B; 12 PA5 B; 13 PA6 B; 14 PA7 B; 15 PA8 B; 16 PA11/PA9 B; 17 PA12/PA10 B"
+        "; 18 PA13 B; 19 PA14-BOOT0 B; 20 PB6 B")
+chip("STM32C011F6P6", "stm32c011f6.pdf", "DS13866 Rev 5", "tssop20", "Cortex-M0+", 32, 6, 48, 2.0, 3.6, C011,
+     g_caps(35), 28, [88], 35, 65, nrst_pin="PF2-NRST")
+
+# STM32F042
+F042 = ("1 PB8-BOOT0 B; 2 PF0/OSC_IN B; 3 PF1/OSC_OUT B; 4 NRST B; 5 VDDA P; 6 PA0 B; 7 PA1 B; 8 PA2 B; 9 PA3 B"
+        "; 10 PA4 B; 11 PA5 B; 12 PA6 B; 13 PA7 B; 14 PB1 B; 15 VSS P; 16 VDD P; 17 PA9/PA11 B; 18 PA10/PA12 B"
+        "; 19 PA13 B; 20 PA14 B")
+chip("STM32F042F6P6", "stm32f042f6.pdf", "DocID025832 Rev 5", "tssop20", "Cortex-M0", 32, 6, 48, 2.0, 3.6, F042,
+     [cap("c-vdd", "100nF", 1e-7, ["VDD", "VSS"], "supply decoupling", 43),
+      cap("c-bulk", "4.7uF", 4.7e-6, ["VDD", "VSS"], "bulk capacitor", 43),
+      cap("c-vdda-hf", "10nF", 1e-8, ["VDDA", "VSS"], "analog supply decoupling", 43),
+      cap("c-vdda", "1uF", 1e-6, ["VDDA", "VSS"], "analog supply decoupling", 43)],
+     31, [109], 43, 78)
+
+# STM32F072
+F072 = F103.replace("5 PD0/OSC_IN B; 6 PD1/OSC_OUT B", "5 PF0/OSC_IN B; 6 PF1/OSC_OUT B") \
+    .replace("23,35,47 VSS P; 24,36,48 VDD P", "23,35,47 VSS P; 24,48 VDD P; 36 VDDIO2 P")
+chip("STM32F072CBT6", "stm32f072cb.pdf", "DS9826 Rev 6", "lqfp48", "Cortex-M0", 128, 16, 48, 2.0, 3.6, F072,
+     [cap("c-vdd", "100nF", 1e-7, ["VDD", "VSS"], "one for each VDD pin", 49, quantity=2),
+      cap("c-bulk", "4.7uF", 4.7e-6, ["VDD", "VSS"], "bulk capacitor", 49),
+      cap("c-io2-hf", "100nF", 1e-7, ["VDDIO2", "VSS"], "second I/O supply decoupling", 49),
+      cap("c-io2", "4.7uF", 4.7e-6, ["VDDIO2", "VSS"], "second I/O supply bulk capacitor", 49),
+      cap("c-vdda-hf", "10nF", 1e-8, ["VDDA", "VSSA"], "analog supply decoupling", 49),
+      cap("c-vdda", "1uF", 1e-6, ["VDDA", "VSSA"], "analog supply decoupling", 49)],
+     34, [116], 49, 84)
+
+# STM32F401
+chip("STM32F401CCU6", "stm32f401cc.pdf", "DS9716 Rev 11", "ufqfpn48", "Cortex-M4F", 256, 64, 84, 1.7, 3.6, F411,
+     [cap("c-vdd", "100nF", 1e-7, ["VDD", "VSS"], "one for each VDD pin", 56, quantity=3),
+      cap("c-bulk", "4.7uF", 4.7e-6, ["VDD", "VSS"], "bulk capacitor on one VDD pin", 56),
+      cap("c-vcap", "4.7uF", 4.7e-6, ["VCAP_1", "VSS"], "output capacitor of the internal regulator", 56,
+          role="regulator capacitor"),
+      cap("c-vdda-hf", "100nF", 1e-7, ["VDDA", "VSSA"], "analog supply decoupling", 56),
+      cap("c-vdda", "1uF", 1e-6, ["VDDA", "VSSA"], "analog supply decoupling", 56)],
+     33, [118], 56, 95, notes=["The exposed pad is taken to be ground, as on the other parts of this package."])
+
+# STM32G431
+G431 = ("1 VBAT P; 2 PC13 B; 3 PC14/OSC32_IN B; 4 PC15/OSC32_OUT B; 5 PF0/OSC_IN B; 6 PF1/OSC_OUT B; 7 PG10-NRST B"
+        "; 8 PA0 B; 9 PA1 B; 10 PA2 B; 11 PA3 B; 12 PA4 B; 13 PA5 B; 14 PA6 B; 15 PA7 B; 16 PC4 B; 17 PB0 B; 18 PB1 B"
+        "; 19 PB2 B; 20 VREF+ P; 21 VDDA P; 22 PB10 B; 23,35,48 VDD P; 24 PB11 B; 25 PB12 B; 26 PB13 B; 27 PB14 B"
+        "; 28 PB15 B; 29 PC6 B; 30 PA8 B; 31 PA9 B; 32 PA10 B; 33 PA11 B; 34 PA12 B; 36 PA13 B; 37 PA14 B; 38 PA15 B"
+        "; 39 PC10 B; 40 PC11 B; 41 PB3 B; 42 PB4 B; 43 PB5 B; 44 PB6 B; 45 PB7 B; 46 PB8-BOOT0 B; 47 PB9 B; 49 VSS P")
+chip("STM32G431CBU6", "stm32g431cb.pdf", "DS12589 Rev 6", "ufqfpn48", "Cortex-M4F", 128, 32, 170, 1.71, 3.6, G431,
+     [cap("c-vdd", "100nF", 1e-7, ["VDD", "VSS"], "one for each VDD pin", 68, quantity=3),
+      cap("c-bulk", "4.7uF", 4.7e-6, ["VDD", "VSS"], "bulk capacitor", 68),
+      cap("c-vdda-hf", "10nF", 1e-8, ["VDDA", "VSS"], "analog supply decoupling", 68),
+      cap("c-vdda", "1uF", 1e-6, ["VDDA", "VSS"], "analog supply decoupling", 68),
+      cap("c-vref-hf", "100nF", 1e-7, ["VREF+", "VSS"], "voltage reference decoupling", 68),
+      cap("c-vref", "1uF", 1e-6, ["VREF+", "VSS"], "voltage reference decoupling", 68)],
+     45, [168], 68, 117, nrst_pin="PG10-NRST", notes=["The SRAM figure includes the core coupled memory."])
