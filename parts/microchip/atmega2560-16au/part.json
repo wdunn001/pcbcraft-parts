@@ -1,0 +1,73 @@
+{
+ "manufacturer": "Microchip",
+ "part_number": "ATMEGA2560-16AU",
+ "description": "8-bit AVR microcontroller, 256 KB flash, TQFP-100",
+ "category": "mcu-wireless",
+ "aliases": [
+  "ATMEGA2560-16AUR"
+ ],
+ "package": {
+  "name": "TQFP-100 14x14 mm",
+  "distributor_strings": [
+   "TQFP-100",
+   "100-TQFP",
+   "TQFP100",
+   "100-TQFP (14x14)"
+  ],
+  "body": {
+   "length": 14,
+   "width": 14,
+   "height": 1.2
+  },
+  "pitch": 0.5,
+  "pins": 100,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "qfp",
+  "length": 14,
+  "width": 14,
+  "height": 1.2
+ },
+ "class": "ic.microcontroller",
+ "characteristics": {
+  "flash": 262144,
+  "ram": 8192,
+  "clock_max": 16000000.0,
+  "supply_voltage_min": 4.5,
+  "supply_voltage_max": 5.5
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-2549-8-bit-AVR-Microcontroller-ATmega640-1280-1281-2560-2561_datasheet.pdf",
+  "revision": "2549Q-AVR-02/2014",
+  "pages": {
+   "pinout": [
+    2
+   ],
+   "package": [
+    412
+   ],
+   "application": []
+  },
+  "characteristic_pages": {
+   "flash": 1,
+   "ram": 1,
+   "clock_max": 410,
+   "supply_voltage_min": 410,
+   "supply_voltage_max": 410
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The datasheet read for this part gives no supply decoupling value, so no supply capacitor position is listed.",
+  "The datasheet has no land pattern. Pads are calculated from the package table: 0.3 mm past the widest lead span (16.25 mm), 0.1 mm inside the smallest heel span (14.25 mm), 0.3 mm wide."
+ ]
+}

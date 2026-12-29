@@ -1,0 +1,74 @@
+{
+ "manufacturer": "Microchip",
+ "part_number": "ATTINY402-SSNR",
+ "description": "8-bit AVR microcontroller, 4 KB flash, UPDI, SOIC-8",
+ "category": "mcu-wireless",
+ "aliases": [
+  "ATTINY402-SSN"
+ ],
+ "package": {
+  "name": "SOIC-8 3.9 mm",
+  "distributor_strings": [
+   "SOIC-8",
+   "8-SOIC (0.154\", 3.90mm Width)",
+   "SOIC-8-150mil"
+  ],
+  "body": {
+   "length": 4.9,
+   "width": 3.9,
+   "height": 1.75
+  },
+  "pitch": 1.27,
+  "pins": 8,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 4.9,
+  "width": 3.9,
+  "height": 1.75
+ },
+ "class": "ic.microcontroller",
+ "characteristics": {
+  "flash": 4096,
+  "ram": 256,
+  "clock_max": 20000000.0,
+  "supply_voltage_min": 1.8,
+  "supply_voltage_max": 5.5
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/ATtiny202-204-402-404-406-DataSheet-DS40002318A.pdf",
+  "revision": "DS40002318A",
+  "pages": {
+   "pinout": [
+    13
+   ],
+   "package": [
+    496,
+    497,
+    498
+   ],
+   "application": []
+  },
+  "characteristic_pages": {
+   "flash": 490,
+   "ram": 1007,
+   "clock_max": 19,
+   "supply_voltage_min": 91,
+   "supply_voltage_max": 91
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The datasheet read for this part gives no supply decoupling value, so no supply capacitor position is listed.",
+  "Height is the maximum from the package table."
+ ]
+}

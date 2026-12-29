@@ -1,0 +1,188 @@
+{
+ "manufacturer": "Microchip",
+ "part_number": "ATMEGA32U4-AU",
+ "description": "8-bit AVR microcontroller with USB, 32 KB flash, TQFP-44",
+ "category": "mcu-wireless",
+ "aliases": [
+  "ATMEGA32U4-AUR"
+ ],
+ "package": {
+  "name": "TQFP-44 10x10 mm",
+  "distributor_strings": [
+   "TQFP-44",
+   "44-TQFP",
+   "TQFP44",
+   "44-TQFP (10x10)"
+  ],
+  "body": {
+   "length": 10,
+   "width": 10,
+   "height": 1.2
+  },
+  "pitch": 0.8,
+  "pins": 44,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "qfp",
+  "length": 10,
+  "width": 10,
+  "height": 1.2
+ },
+ "class": "ic.microcontroller",
+ "characteristics": {
+  "flash": 32768,
+  "ram": 2560,
+  "clock_max": 16000000.0,
+  "supply_voltage_min": 2.7,
+  "supply_voltage_max": 5.5
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "r-dp",
+    "role": "USB series resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 22,
+       "max": 22
+      }
+     }
+    },
+    "pins": [
+     "D+",
+     "#usb_dp"
+    ],
+    "value": "22",
+    "rating": "",
+    "why": "required on the USB data line",
+    "page": 259,
+    "candidates": []
+   },
+   {
+    "id": "r-dm",
+    "role": "USB series resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 22,
+       "max": 22
+      }
+     }
+    },
+    "pins": [
+     "D-",
+     "#usb_dm"
+    ],
+    "value": "22",
+    "rating": "",
+    "why": "required on the USB data line",
+    "page": 259,
+    "candidates": []
+   },
+   {
+    "id": "c-ucap",
+    "role": "regulator capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06,
+       "max": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "UCAP",
+     "UGND"
+    ],
+    "value": "1uF",
+    "rating": "",
+    "why": "needed by the internal USB regulator",
+    "page": 259,
+    "candidates": []
+   },
+   {
+    "id": "c-vbus",
+    "role": "VBUS capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-05,
+       "max": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "VBUS",
+     "GND"
+    ],
+    "value": "10uF",
+    "rating": "",
+    "why": "highly recommended on the VBUS line",
+    "page": 259,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "matched",
+    "pins": [
+     "D+",
+     "D-"
+    ],
+    "text": "Route the USB pair short, equal in length and without vias where possible.",
+    "page": 259
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf",
+  "revision": "Atmel-7766J-USB-04/2016",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    423
+   ],
+   "application": [
+    257,
+    259
+   ]
+  },
+  "characteristic_pages": {
+   "flash": 1,
+   "ram": 1,
+   "clock_max": 1,
+   "supply_voltage_min": 1,
+   "supply_voltage_max": 1
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The datasheet read for this part gives no supply decoupling value, so no supply capacitor position is listed.",
+  "The datasheet has no land pattern. Pads are calculated from the package table: 0.3 mm past the widest lead span (12.25 mm), 0.1 mm inside the smallest heel span (10.25 mm), 0.55 mm wide.",
+  "A crystal is needed for full speed USB; the datasheet pages read here give no load capacitor value, so it is not listed."
+ ]
+}

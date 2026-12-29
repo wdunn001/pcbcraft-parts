@@ -1,0 +1,76 @@
+{
+ "manufacturer": "Microchip",
+ "part_number": "ATTINY1616-MNR",
+ "description": "8-bit AVR microcontroller, 16 KB flash, UPDI, 3x3 mm QFN-20",
+ "category": "mcu-wireless",
+ "aliases": [
+  "ATTINY1616-MN"
+ ],
+ "package": {
+  "name": "VQFN-20 3x3 mm",
+  "distributor_strings": [
+   "VQFN-20",
+   "QFN-20",
+   "20-VFQFN Exposed Pad",
+   "20-VQFN (3x3)"
+  ],
+  "body": {
+   "length": 3,
+   "width": 3,
+   "height": 0.9
+  },
+  "pitch": 0.4,
+  "pins": 21,
+  "exposed_pad": true
+ },
+ "model_3d": {
+  "type": "qfn",
+  "length": 3,
+  "width": 3,
+  "height": 0.9
+ },
+ "class": "ic.microcontroller",
+ "characteristics": {
+  "flash": 16384,
+  "ram": 2048,
+  "clock_max": 20000000.0,
+  "supply_voltage_min": 1.8,
+  "supply_voltage_max": 5.5
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/ATtiny1614-16-17-DataSheet-DS40002204A.pdf",
+  "revision": "DS40002204A",
+  "pages": {
+   "pinout": [
+    16
+   ],
+   "package": [
+    576,
+    577,
+    578
+   ],
+   "application": []
+  },
+  "characteristic_pages": {
+   "flash": 26,
+   "ram": 28,
+   "clock_max": 21,
+   "supply_voltage_min": 99,
+   "supply_voltage_max": 99
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The datasheet read for this part gives no supply decoupling value, so no supply capacitor position is listed.",
+  "Height is the maximum from the package table.",
+  "The exposed pad is recommended to be soldered to ground."
+ ]
+}

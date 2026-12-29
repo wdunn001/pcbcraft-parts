@@ -1,0 +1,73 @@
+{
+ "manufacturer": "Microchip",
+ "part_number": "ATMEGA1284P-AU",
+ "description": "8-bit AVR microcontroller, 128 KB flash, TQFP-44",
+ "category": "mcu-wireless",
+ "aliases": [
+  "ATMEGA1284P-AUR"
+ ],
+ "package": {
+  "name": "TQFP-44 10x10 mm",
+  "distributor_strings": [
+   "TQFP-44",
+   "44-TQFP",
+   "TQFP44",
+   "44-TQFP (10x10)"
+  ],
+  "body": {
+   "length": 10,
+   "width": 10,
+   "height": 1.2
+  },
+  "pitch": 0.8,
+  "pins": 44,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "qfp",
+  "length": 10,
+  "width": 10,
+  "height": 1.2
+ },
+ "class": "ic.microcontroller",
+ "characteristics": {
+  "flash": 131072,
+  "ram": 16384,
+  "clock_max": 20000000.0,
+  "supply_voltage_min": 1.8,
+  "supply_voltage_max": 5.5
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-42719-ATmega1284P_Datasheet.pdf",
+  "revision": "Atmel-42719C-10/2016",
+  "pages": {
+   "pinout": [
+    14
+   ],
+   "package": [
+    457
+   ],
+   "application": []
+  },
+  "characteristic_pages": {
+   "flash": 1,
+   "ram": 1,
+   "clock_max": 1,
+   "supply_voltage_min": 1,
+   "supply_voltage_max": 1
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The datasheet read for this part gives no supply decoupling value, so no supply capacitor position is listed.",
+  "The datasheet has no land pattern. Pads are calculated from the package table: 0.3 mm past the widest lead span (12.25 mm), 0.1 mm inside the smallest heel span (10.25 mm), 0.55 mm wide."
+ ]
+}

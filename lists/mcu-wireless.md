@@ -24,7 +24,7 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | Espressif | ESP32-C6-MINI-1 | SMD module, LGA | done |
 | Nordic Semiconductor | NRF52840 | aQFN-73 | wanted |
 | Microchip | ATTINY85-20PU | PDIP-8 | done |
-| Microchip | ATMEGA32U4-AU | TQFP-44 | wanted |
+| Microchip | ATMEGA32U4-AU | TQFP-44 | done |
 | Microchip | ATTINY1614-SSNR | SOIC-14 | done |
 | Microchip | ATTINY412-SSNR | SOIC-8 | done |
 | Espressif | ESP32-WROVER-E | SMD module, 38 pads + ground | done |
@@ -64,13 +64,13 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | STMicroelectronics | STM32H743VIT6 | LQFP-100 | wanted |
 | Microchip | ATMEGA328PB-AU | TQFP-32 | wanted |
 | Microchip | ATMEGA328P-MU | QFN/MLF-32 | done |
-| Microchip | ATMEGA2560-16AU | TQFP-100 | wanted |
-| Microchip | ATMEGA1284P-AU | TQFP-44 | wanted |
+| Microchip | ATMEGA2560-16AU | TQFP-100 | done |
+| Microchip | ATMEGA1284P-AU | TQFP-44 | done |
 | Microchip | ATMEGA4809-AF | TQFP-48 | wanted |
-| Microchip | ATTINY84A-SSU | SOIC-14 | wanted |
+| Microchip | ATTINY84A-SSU | SOIC-14 | done |
 | Microchip | ATTINY13A-SSU | SOIC-8 | wanted |
-| Microchip | ATTINY402-SSNR | SOIC-8 | wanted |
-| Microchip | ATTINY1616-MNR | VQFN-20 | wanted |
+| Microchip | ATTINY402-SSNR | SOIC-8 | done |
+| Microchip | ATTINY1616-MNR | VQFN-20 | done |
 | Microchip | ATSAMD21G18A-AU | TQFP-48 | wanted |
 | Microchip | ATSAMD21E18A-AU | TQFP-32 | wanted |
 | Nordic Semiconductor | NRF52832 | QFN-48 | wanted |

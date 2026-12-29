@@ -1,0 +1,73 @@
+{
+ "manufacturer": "Microchip",
+ "part_number": "ATTINY84A-SSU",
+ "description": "8-bit AVR microcontroller, 8 KB flash, SOIC-14",
+ "category": "mcu-wireless",
+ "aliases": [
+  "ATTINY84A-SSUR"
+ ],
+ "package": {
+  "name": "SOIC-14 3.9 mm",
+  "distributor_strings": [
+   "SOIC-14",
+   "14-SOIC (0.154\", 3.90mm Width)",
+   "SOIC-14-150mil"
+  ],
+  "body": {
+   "length": 8.65,
+   "width": 3.9,
+   "height": 1.75
+  },
+  "pitch": 1.27,
+  "pins": 14,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 8.65,
+  "width": 3.9,
+  "height": 1.75
+ },
+ "class": "ic.microcontroller",
+ "characteristics": {
+  "flash": 8192,
+  "ram": 512,
+  "clock_max": 20000000.0,
+  "supply_voltage_min": 1.8,
+  "supply_voltage_max": 5.5
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/ATtiny24A-44A-84A-DataSheet-DS40002269A.pdf",
+  "revision": "DS40002269A",
+  "pages": {
+   "pinout": [
+    8
+   ],
+   "package": [
+    279,
+    280,
+    281
+   ],
+   "application": []
+  },
+  "characteristic_pages": {
+   "flash": 1,
+   "ram": 1,
+   "clock_max": 1,
+   "supply_voltage_min": 1,
+   "supply_voltage_max": 1
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The datasheet read for this part gives no supply decoupling value, so no supply capacitor position is listed."
+ ]
+}
