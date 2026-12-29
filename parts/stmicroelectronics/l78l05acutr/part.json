@@ -1,0 +1,119 @@
+{
+ "manufacturer": "STMicroelectronics",
+ "part_number": "L78L05ACUTR",
+ "description": "Linear regulator, 5 V, 100 mA, SOT-89",
+ "category": "power",
+ "aliases": [],
+ "package": {
+  "name": "SOT-89",
+  "distributor_strings": [
+   "SOT-89",
+   "SOT89",
+   "SOT-89-3"
+  ],
+  "body": {
+   "length": 4.5,
+   "width": 2.45,
+   "height": 1.5
+  },
+  "pitch": 1.5,
+  "pins": 3,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 4.5,
+  "width": 2.45,
+  "height": 1.5
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_max": 30,
+  "voltage_out": 5,
+  "current_out_max": 0.1,
+  "topology": "linear",
+  "temperature_min": 0,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 3.3e-07
+      }
+     }
+    },
+    "pins": [
+     "IN",
+     "GND"
+    ],
+    "value": "330 nF",
+    "rating": "ceramic",
+    "why": "input decoupling",
+    "page": 3,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "OUT",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "output stability",
+    "page": 3,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.st.com/resource/en/datasheet/l78l.pdf",
+  "revision": "DS0424 Rev 30",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    29,
+    30
+   ],
+   "application": [
+    3
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The tab is connected to ground with pin 2.",
+  "The voltage_out page 3 refers to the part number table and test circuit.",
+  "The sloped corners of the recommended tab pad are drawn square.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_max 4, voltage_out 3, current_out_max 4, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}
