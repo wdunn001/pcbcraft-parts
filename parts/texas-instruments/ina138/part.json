@@ -1,0 +1,161 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "INA138",
+ "description": "High-side current-shunt monitor with current output, up to 36 V",
+ "category": "sensing-analog",
+ "aliases": [
+  "INA138NA/250",
+  "INA138NA/3K"
+ ],
+ "package": {
+  "name": "SOT-23-5 DBV",
+  "distributor_strings": [
+   "SOT-23-5",
+   "SOT23-5",
+   "SOT-25",
+   "DBV0005A"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 1.6,
+   "height": 1.45
+  },
+  "pitch": 0.95,
+  "pins": 5,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.9,
+  "width": 1.6,
+  "height": 1.45
+ },
+ "class": "ic.current_monitor",
+ "characteristics": {
+  "supply_voltage_min": 2.7,
+  "supply_voltage_max": 36,
+  "common_mode_max": 36,
+  "interface": "current output",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "shunt",
+    "role": "current shunt",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor.shunt"
+    },
+    "pins": [
+     "VIN+",
+     "VIN-"
+    ],
+    "value": "full scale sense voltage / maximum load current",
+    "rating": "power above current squared times resistance",
+    "why": "the monitor measures the voltage across it",
+    "page": 1,
+    "candidates": []
+   },
+   {
+    "id": "rload",
+    "role": "output load resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "OUT",
+     "#GND"
+    ],
+    "value": "sets the gain: VOUT = I x RSHUNT x RL / 5 kohm",
+    "rating": "1 percent or better",
+    "why": "converts the output current to a voltage",
+    "page": 1,
+    "candidates": []
+   },
+   {
+    "id": "cbypass",
+    "role": "supply bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "V+",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "not needed for stability; for noisy supplies",
+    "page": 18,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "kelvin",
+    "pins": [
+     "VIN+",
+     "VIN-"
+    ],
+    "text": "Take the VIN+ and VIN- traces from the inner sides of the shunt pads as a Kelvin connection.",
+    "page": 18
+   },
+   {
+    "kind": "near",
+    "pins": [
+     "V+",
+     "GND"
+    ],
+    "text": "Place the bypass capacitor close to the supply pin.",
+    "page": 18
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/ina138.pdf",
+  "revision": "SBOS122E, revised December 2017",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    25,
+    26
+   ],
+   "application": [
+    11,
+    18
+   ],
+   "characteristics": {
+    "supply_voltage_min": 1,
+    "supply_voltage_max": 1,
+    "common_mode_max": 1,
+    "interface": 1,
+    "temperature_min": 1,
+    "temperature_max": 1
+   }
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": [
+  "The Kelvin rule follows the library rule for shunt sensing; the datasheet layout page shows a basic connection."
+ ]
+}

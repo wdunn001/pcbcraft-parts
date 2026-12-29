@@ -10,15 +10,15 @@ Package is the one wanted; the part folder states what the datasheet shows.
 | Texas Instruments | INA181 | SOT-23-6 | done |
 | Texas Instruments | INA2181 | VSSOP-10 | done |
 | Texas Instruments | INA4181 | TSSOP-20 | done |
-| Texas Instruments | INA185 | SOT-563 | wanted |
-| Texas Instruments | INA186 | SC70-6 | wanted |
-| Texas Instruments | INA190 | SC70-6 | wanted |
-| Texas Instruments | INA199 | SC70-6 | wanted |
-| Texas Instruments | INA210 | SC70-6 | wanted |
-| Texas Instruments | INA240 | TSSOP-8, SOIC-8 | wanted |
-| Texas Instruments | INA293 | SOT-23-5 | wanted |
-| Texas Instruments | INA138 | SOT-23-5 | wanted |
-| Texas Instruments | INA169 | SOT-23-5 | wanted |
+| Texas Instruments | INA185 | SOT-563 | done |
+| Texas Instruments | INA186 | SC70-6 | done |
+| Texas Instruments | INA190 | SC70-6 | done |
+| Texas Instruments | INA199 | SC70-6 | done |
+| Texas Instruments | INA210 | SC70-6 | done |
+| Texas Instruments | INA240 | TSSOP-8, SOIC-8 | done |
+| Texas Instruments | INA293 | SOT-23-5 | done |
+| Texas Instruments | INA138 | SOT-23-5 | done |
+| Texas Instruments | INA169 | SOT-23-5 | done |
 | Texas Instruments | INA219 | SOT-23-8, SOIC-8 | wanted |
 | Texas Instruments | INA226 | VSSOP-10 | wanted |
 | Texas Instruments | INA228 | VSSOP-10 | wanted |
