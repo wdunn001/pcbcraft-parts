@@ -1,0 +1,109 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "SN74HC04",
+  "description": "Hex inverter, 2 V to 6 V",
+  "category": "logic",
+  "aliases": [
+    "SN74HC04DR"
+  ],
+  "package": {
+    "name": "SOIC-14 D",
+    "distributor_strings": [
+      "SOIC-14",
+      "SO-14",
+      "14-SOIC (0.154\", 3.90mm Width)",
+      "D0014A"
+    ],
+    "body": {
+      "length": 8.65,
+      "width": 3.9,
+      "height": 1.75
+    },
+    "pitch": 1.27,
+    "pins": 14,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 8.65,
+    "width": 3.9,
+    "height": 1.75
+  },
+  "class": "ic.logic",
+  "characteristics": {
+    "function": "hex inverter",
+    "supply_voltage_min": 2,
+    "supply_voltage_max": 6,
+    "temperature_min": -40,
+    "temperature_max": 85
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "decoupling_vcc",
+        "role": "supply decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-07
+            }
+          }
+        },
+        "pins": [
+          "VCC",
+          "GND"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "the datasheet asks for a bypass capacitor at the supply pin",
+        "page": 13,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "near",
+        "pins": [
+          "VCC"
+        ],
+        "text": "Place the bypass capacitor as close to the supply pin as possible.",
+        "page": 13
+      },
+      {
+        "kind": "other",
+        "pins": [],
+        "text": "Tie unused inputs to VCC or GND.",
+        "page": 4
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/sn74hc04.pdf",
+    "revision": "SCLS078H, April 2021",
+    "pages": {
+      "pinout": [
+        3
+      ],
+      "package": [
+        22,
+        23
+      ],
+      "application": [
+        13
+      ],
+      "characteristics": [
+        4
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": []
+}

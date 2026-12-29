@@ -132,9 +132,9 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | ti | SN74LVC245A | TSSOP-20 | wanted |
 | ti | SN74HC595 | SOIC-16 | wanted |
 | ti | SN74HC165 | SOIC-16 | wanted |
-| ti | SN74HC14 | SOIC-14 | wanted |
-| ti | SN74HC04 | SOIC-14 | wanted |
-| ti | SN74AHCT125 | SOIC-14 | wanted |
+| ti | SN74HC14 | SOIC-14 | done |
+| ti | SN74HC04 | SOIC-14 | done |
+| ti | SN74AHCT125 | SOIC-14 | done |
 | ti | SN74HCT245 | SOIC-20W | wanted |
 | ti | CD4051B | SOIC-16 | wanted |
 | ti | CD74HC4067 | SOIC-24W | wanted |
