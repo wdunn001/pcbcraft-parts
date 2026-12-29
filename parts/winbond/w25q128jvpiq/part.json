@@ -1,0 +1,100 @@
+{
+  "manufacturer": "Winbond",
+  "part_number": "W25Q128JVPIQ",
+  "description": "128 Mbit SPI NOR flash, 2.7 V to 3.6 V, WSON-8 6 x 5 mm",
+  "category": "memory",
+  "aliases": [
+    "W25Q128JVPIM"
+  ],
+  "package": {
+    "name": "WSON-8 6x5",
+    "distributor_strings": [
+      "WSON-8",
+      "8-WSON (6x5)",
+      "8-WDFN Exposed Pad",
+      "WSON-8-EP(6x5)"
+    ],
+    "body": {
+      "length": 6.0,
+      "width": 5.0,
+      "height": 0.75
+    },
+    "pitch": 1.27,
+    "pins": 9,
+    "exposed_pad": true
+  },
+  "model_3d": {
+    "type": "qfn",
+    "length": 6.0,
+    "width": 5.0,
+    "height": 0.75
+  },
+  "class": "ic.memory",
+  "characteristics": {
+    "capacity": 134217728,
+    "interface": "SPI, dual and quad SPI",
+    "supply_voltage_min": 2.7,
+    "supply_voltage_max": 3.6,
+    "temperature_min": -40,
+    "temperature_max": 85
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "cs_pullup",
+        "role": "chip select pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor"
+        },
+        "pins": [
+          "CS#",
+          "VCC"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "keeps chip select following the supply during power up and power down",
+        "page": 10,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "other",
+        "pins": [
+          "EP"
+        ],
+        "text": "Leave the centre pad floating or connect it to GND, and do not place exposed vias under it.",
+        "page": 70
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.winbond.com/resource-files/W25Q128JV%20RevI%2008232021%20Plus.pdf",
+    "revision": "Revision I, August 2021",
+    "pages": {
+      "pinout": [
+        6
+      ],
+      "package": [
+        70
+      ],
+      "application": [
+        10
+      ],
+      "characteristics": [
+        1
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "The datasheet has no land pattern. Signal pads are calculated from terminal length L 0.60: 0.95 x 0.5 mm, rows 5.7 mm apart; centre pad equals D2 x E2 (3.4 x 4.3)."
+  ]
+}

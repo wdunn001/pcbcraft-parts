@@ -1,0 +1,90 @@
+{
+  "manufacturer": "Winbond",
+  "part_number": "W25Q32JVSSIQ",
+  "description": "32 Mbit SPI NOR flash, 2.7 V to 3.6 V, SOIC-8 208 mil",
+  "category": "memory",
+  "aliases": [],
+  "package": {
+    "name": "SOIC-8 208 mil",
+    "distributor_strings": [
+      "SOIC-8",
+      "SOIC-8 208mil",
+      "SOP-8 208mil",
+      "8-SOIC (0.209\", 5.30mm Width)",
+      "SOIJ-8"
+    ],
+    "body": {
+      "length": 5.28,
+      "width": 5.23,
+      "height": 2.16
+    },
+    "pitch": 1.27,
+    "pins": 8,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 5.28,
+    "width": 5.23,
+    "height": 2.16
+  },
+  "class": "ic.memory",
+  "characteristics": {
+    "capacity": 33554432,
+    "interface": "SPI, dual and quad SPI",
+    "supply_voltage_min": 2.7,
+    "supply_voltage_max": 3.6,
+    "temperature_min": -40,
+    "temperature_max": 85
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "cs_pullup",
+        "role": "chip select pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor"
+        },
+        "pins": [
+          "CS#",
+          "VCC"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "keeps chip select following the supply during power up and power down",
+        "page": 10,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.winbond.com/resource-files/w25q32jv%20revg%2003272018%20plus.pdf",
+    "revision": "Revision G, March 2018",
+    "pages": {
+      "pinout": [
+        6
+      ],
+      "package": [
+        68
+      ],
+      "application": [
+        10
+      ],
+      "characteristics": [
+        1
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "The datasheet has no land pattern. Pads are calculated from the lead span H (7.70 to 8.10) and foot length L (0.50 to 0.80): 1.7 x 0.6 mm, rows 7.2 mm apart."
+  ]
+}

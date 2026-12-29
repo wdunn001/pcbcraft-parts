@@ -145,14 +145,14 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| winbond | W25Q128JVSIQ | SOIC-8 208 mil | wanted |
-| winbond | W25Q64JVSSIQ | SOIC-8 208 mil | wanted |
-| winbond | W25Q32JVSSIQ | SOIC-8 208 mil | wanted |
-| winbond | W25Q16JVSSIQ | SOIC-8 208 mil | wanted |
-| winbond | W25Q80DVSSIG | SOIC-8 208 mil | wanted |
-| winbond | W25Q128JVPIQ | WSON-8 6x5 EP | wanted |
-| winbond | W25Q256JVEIQ | WSON-8 8x6 EP | wanted |
-| winbond | W25Q128JVFIQ | SOIC-16 300 mil | wanted |
+| winbond | W25Q128JVSIQ | SOIC-8 208 mil | done |
+| winbond | W25Q64JVSSIQ | SOIC-8 208 mil | done |
+| winbond | W25Q32JVSSIQ | SOIC-8 208 mil | done |
+| winbond | W25Q16JVSSIQ | SOIC-8 208 mil | done |
+| winbond | W25Q80DVSSIG | SOIC-8 208 mil | done |
+| winbond | W25Q128JVPIQ | WSON-8 6x5 EP | done |
+| winbond | W25Q256JVEIQ | WSON-8 8x6 EP | blocked: datasheet download failed |
+| winbond | W25Q128JVFIQ | SOIC-16 300 mil | done |
 | gigadevice | GD25Q32C | SOIC-8 208 mil | wanted |
 | gigadevice | GD25Q128E | SOIC-8 208 mil | wanted |
 | macronix | MX25L12833F | SOIC-8 208 mil | wanted |

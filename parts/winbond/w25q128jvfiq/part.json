@@ -1,0 +1,91 @@
+{
+  "manufacturer": "Winbond",
+  "part_number": "W25Q128JVFIQ",
+  "description": "128 Mbit SPI NOR flash, 2.7 V to 3.6 V, SOIC-16 300 mil",
+  "category": "memory",
+  "aliases": [
+    "W25Q128JVFIM"
+  ],
+  "package": {
+    "name": "SOIC-16 300 mil",
+    "distributor_strings": [
+      "SOIC-16",
+      "16-SOIC (0.295\", 7.50mm Width)",
+      "SOIC-16W",
+      "SOP-16 300mil"
+    ],
+    "body": {
+      "length": 10.31,
+      "width": 7.49,
+      "height": 2.64
+    },
+    "pitch": 1.27,
+    "pins": 16,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 10.31,
+    "width": 7.49,
+    "height": 2.64
+  },
+  "class": "ic.memory",
+  "characteristics": {
+    "capacity": 134217728,
+    "interface": "SPI, dual and quad SPI",
+    "supply_voltage_min": 2.7,
+    "supply_voltage_max": 3.6,
+    "temperature_min": -40,
+    "temperature_max": 85
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "cs_pullup",
+        "role": "chip select pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor"
+        },
+        "pins": [
+          "CS#",
+          "VCC"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "keeps chip select following the supply during power up and power down",
+        "page": 10,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.winbond.com/resource-files/W25Q128JV%20RevI%2008232021%20Plus.pdf",
+    "revision": "Revision I, August 2021",
+    "pages": {
+      "pinout": [
+        7
+      ],
+      "package": [
+        69
+      ],
+      "application": [
+        10
+      ],
+      "characteristics": [
+        1
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "The datasheet has no land pattern. Pads are calculated from the lead span E (10.01 to 10.64) and foot length L (0.38 to 1.27): 2.0 x 0.6 mm, rows 9.4 mm apart."
+  ]
+}
