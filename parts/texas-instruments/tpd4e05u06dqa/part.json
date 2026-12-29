@@ -15,8 +15,8 @@
    "DQA0010A"
   ],
   "body": {
-   "length": 1.0,
-   "width": 2.5,
+   "length": 2.5,
+   "width": 1.0,
    "height": 0.55
   },
   "pitch": 0.5,
@@ -25,8 +25,8 @@
  },
  "model_3d": {
   "type": "qfn",
-  "length": 1.0,
-  "width": 2.5,
+  "length": 2.5,
+  "width": 1.0,
   "height": 0.55
  },
  "class": "diode",
