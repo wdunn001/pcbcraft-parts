@@ -1,0 +1,65 @@
+{
+  "manufacturer": "onsemi",
+  "part_number": "MBR0520L",
+  "description": "Schottky rectifier, 20 V, 500 mA, SOD-123",
+  "category": "discrete",
+  "aliases": [
+    "MBR0520LT1G",
+    "MBR0520LT3G"
+  ],
+  "package": {
+    "name": "SOD-123",
+    "distributor_strings": [
+      "SOD-123",
+      "SOD123"
+    ],
+    "body": {
+      "length": 2.69,
+      "width": 1.6,
+      "height": 1.17
+    },
+    "pitch": 0,
+    "pins": 2,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "module",
+    "length": 2.69,
+    "width": 1.6,
+    "height": 1.17
+  },
+  "class": "diode",
+  "characteristics": {
+    "voltage_reverse_max": 20,
+    "current_forward_max": 0.5,
+    "temperature_min": -65,
+    "temperature_max": 125
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.onsemi.com/pdf/datasheet/mbr0520lt1-d.pdf",
+    "revision": "Rev. 7, October 2024",
+    "pages": {
+      "pinout": [
+        4
+      ],
+      "package": [
+        4
+      ],
+      "characteristics": [
+        1
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "Pin 1 is the cathode (marked end)."
+  ]
+}

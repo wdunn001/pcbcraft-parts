@@ -8,9 +8,9 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 |---|---|---|---|
 | alpha-omega | AO3400A | SOT-23 | done |
 | alpha-omega | AO3401A | SOT-23 | done |
-| onsemi | 2N7002 | SOT-23 | wanted |
-| onsemi | BSS138 | SOT-23 | wanted |
-| onsemi | BSS84 | SOT-23 | wanted |
+| onsemi | 2N7002 | SOT-23 | done |
+| onsemi | BSS138 | SOT-23 | done |
+| onsemi | BSS84 | SOT-23 | done |
 | diodes | 2N7002K | SOT-23 | wanted |
 | diodes | DMG2305UX | SOT-23 | wanted |
 | diodes | DMG3415U | SOT-23 | wanted |
@@ -31,15 +31,15 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| onsemi | MMBT3904 | SOT-23 | wanted |
-| onsemi | MMBT3906 | SOT-23 | wanted |
-| onsemi | MMBT2222A | SOT-23 | wanted |
-| onsemi | BC847B | SOT-23 | wanted |
+| onsemi | MMBT3904 | SOT-23 | done |
+| onsemi | MMBT3906 | SOT-23 | done |
+| onsemi | MMBT2222A | SOT-23 | done |
+| onsemi | BC847B | SOT-23 | done |
 | nexperia | BC857B | SOT-23 | wanted |
 | nexperia | BC817-40 | SOT-23 | wanted |
 | nexperia | BC807-40 | SOT-23 | wanted |
-| onsemi | PZT2222A | SOT-223 | wanted |
-| onsemi | BCP56 | SOT-223 | wanted |
+| onsemi | PZT2222A | SOT-223 | done |
+| onsemi | BCP56 | SOT-223 | done |
 | nexperia | BCP53 | SOT-223 | wanted |
 | diodes | FZT751 | SOT-223 | wanted |
 | diodes | MMDT3904 | SOT-363 | wanted |
@@ -59,7 +59,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | vishay | SS14 | SMA | wanted |
 | vishay | SS34 | SMC | wanted |
 | diodes | S1M | SMA | wanted |
-| onsemi | MBR0520L | SOD-123 | wanted |
+| onsemi | MBR0520L | SOD-123 | done |
 | diodes | BZT52C3V3 | SOD-123 | wanted |
 | diodes | BZT52C5V1 | SOD-123 | wanted |
 

@@ -1,0 +1,71 @@
+{
+  "manufacturer": "onsemi",
+  "part_number": "BSS138",
+  "description": "N-channel logic level MOSFET, 50 V, 220 mA, SOT-23",
+  "category": "discrete",
+  "aliases": [
+    "BSS138-G"
+  ],
+  "package": {
+    "name": "SOT-23",
+    "distributor_strings": [
+      "SOT-23",
+      "SOT-23-3",
+      "SOT23",
+      "TO-236-3",
+      "TO-236AB"
+    ],
+    "body": {
+      "length": 2.9,
+      "width": 1.3,
+      "height": 1.0
+    },
+    "pitch": 0.95,
+    "pins": 3,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "sot",
+    "length": 2.9,
+    "width": 1.3,
+    "height": 1.0
+  },
+  "class": "transistor.mosfet",
+  "characteristics": {
+    "polarity": "n",
+    "voltage_max": 50,
+    "current_max": 0.22,
+    "temperature_min": -55,
+    "temperature_max": 150,
+    "resistance_on": 3.5,
+    "gate_charge": 1.7e-09
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.onsemi.com/pdf/datasheet/bss138-d.pdf",
+    "revision": "Rev. 7, April 2024",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        6
+      ],
+      "characteristics": [
+        1,
+        2
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "On resistance is the maximum at 10 V gate; gate charge is typical."
+  ]
+}

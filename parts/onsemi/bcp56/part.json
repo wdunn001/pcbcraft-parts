@@ -1,0 +1,74 @@
+{
+  "manufacturer": "onsemi",
+  "part_number": "BCP56",
+  "description": "NPN medium power transistor, 80 V, 1 A, SOT-223",
+  "category": "discrete",
+  "aliases": [
+    "BCP56T1G",
+    "BCP56T3G",
+    "BCP56-10T1G",
+    "BCP56-16T1G",
+    "BCP56-16T3G"
+  ],
+  "package": {
+    "name": "SOT-223",
+    "distributor_strings": [
+      "SOT-223",
+      "SOT-223-4",
+      "TO-261-4",
+      "TO-261AA",
+      "SOT223"
+    ],
+    "body": {
+      "length": 6.5,
+      "width": 3.5,
+      "height": 1.63
+    },
+    "pitch": 2.3,
+    "pins": 4,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "sot",
+    "length": 6.5,
+    "width": 3.5,
+    "height": 1.63
+  },
+  "class": "transistor",
+  "characteristics": {
+    "polarity": "npn",
+    "voltage_max": 80,
+    "current_max": 1,
+    "temperature_min": -65,
+    "temperature_max": 150
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.onsemi.com/pdf/datasheet/bcp56t1-d.pdf",
+    "revision": "Rev. 16, August 2024",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        5
+      ],
+      "characteristics": [
+        1
+      ]
+    },
+    "generator": "pcbcraft-parts-gen",
+    "package_drawing_url": "https://www.onsemi.com/pdf/datasheet/pzt2222at1-d.pdf"
+  },
+  "state": "generated",
+  "notes": [
+    "The BCP56 datasheet names CASE 318E but has no drawing; dimensions and land pattern come from the CASE 318E drawing (issue R) on page 5 of the PZT2222A datasheet.",
+    "Pin 4 is the tab and is connected to the collector."
+  ]
+}

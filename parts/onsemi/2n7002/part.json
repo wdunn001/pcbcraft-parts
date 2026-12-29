@@ -1,0 +1,68 @@
+{
+  "manufacturer": "onsemi",
+  "part_number": "2N7002",
+  "description": "N-channel MOSFET, 60 V, 115 mA, SOT-23",
+  "category": "discrete",
+  "aliases": [],
+  "package": {
+    "name": "SOT-23",
+    "distributor_strings": [
+      "SOT-23",
+      "SOT-23-3",
+      "SOT23",
+      "TO-236-3",
+      "TO-236AB"
+    ],
+    "body": {
+      "length": 2.9,
+      "width": 1.3,
+      "height": 1.0
+    },
+    "pitch": 0.95,
+    "pins": 3,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "sot",
+    "length": 2.9,
+    "width": 1.3,
+    "height": 1.0
+  },
+  "class": "transistor.mosfet",
+  "characteristics": {
+    "polarity": "n",
+    "voltage_max": 60,
+    "current_max": 0.115,
+    "temperature_min": -55,
+    "temperature_max": 150,
+    "resistance_on": 7.5
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.onsemi.com/download/data-sheet/pdf/nds7002a-d.pdf",
+    "revision": "Rev. 11, March 2025",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        9
+      ],
+      "characteristics": [
+        2,
+        3
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "On resistance is the maximum at 10 V gate. The datasheet covers the through-hole 2N7000 as well; only the SOT-23 2N7002 is described here."
+  ]
+}
