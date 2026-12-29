@@ -1,0 +1,62 @@
+{
+ "manufacturer": "Kingbright",
+ "part_number": "APHHS1005SURCK",
+ "description": "Chip LED, red, 0402, 30 mA maximum",
+ "category": "led",
+ "aliases": [],
+ "package": {
+  "name": "0402 chip LED",
+  "distributor_strings": [
+   "0402",
+   "0402 LED"
+  ],
+  "body": {
+   "length": 1.0,
+   "width": 0.5,
+   "height": 0.5
+  },
+  "pitch": null,
+  "pins": 2,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 1.0,
+  "width": 0.5,
+  "height": 0.5
+ },
+ "class": "led",
+ "characteristics": {
+  "color": "red",
+  "voltage_forward": 1.95,
+  "current_max": 0.03,
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.kingbrightusa.com/images/catalog/SPEC/APHHS1005SURCK.pdf",
+  "revision": "V.18A, 03/25/2021",
+  "pages": {
+   "pinout": [
+    1
+   ],
+   "package": [
+    1
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "Pin 1 is the cathode, from the symbol on page 1.",
+  "Typical forward voltage 1.95 V at 20 mA, from page 2."
+ ]
+}

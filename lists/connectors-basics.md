@@ -197,11 +197,11 @@ Status is `done`, `wanted` or `blocked` with the reason. Within a section the mo
 | Wurth Elektronik | 150060VS75000 | 0603 green | wanted |
 | Wurth Elektronik | 150060BS75000 | 0603 blue | wanted |
 | Wurth Elektronik | 150080RS75000 | 0805 red | wanted |
-| Kingbright | APT1608EC | 0603 red | wanted |
-| Kingbright | APT2012EC | 0805 red | wanted |
-| Kingbright | APT1608SGC | 0603 green | wanted |
-| Kingbright | APHHS1005SURCK | 0402 red | wanted |
-| Kingbright | WP7113ID | 5 mm THT red | wanted |
-| Kingbright | WP710A10ID | 3 mm THT red | wanted |
+| Kingbright | APT1608EC | 0603 red | done |
+| Kingbright | APT2012EC | 0805 red | done |
+| Kingbright | APT1608SGC | 0603 green | done |
+| Kingbright | APHHS1005SURCK | 0402 red | done |
+| Kingbright | WP7113ID | 5 mm THT red | done |
+| Kingbright | WP710A10ID | 3 mm THT red | done |
 | Cree LED | CLV1A-FKB | PLCC4 RGB | wanted |
-| Kingbright | APTF1616SEEZGQBDC | 1616 RGB | wanted |
+| Kingbright | APTF1616SEEZGQBDC | 1616 RGB | done |

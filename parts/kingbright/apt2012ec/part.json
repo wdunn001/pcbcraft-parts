@@ -1,0 +1,62 @@
+{
+ "manufacturer": "Kingbright",
+ "part_number": "APT2012EC",
+ "description": "Chip LED, red, 0805, 30 mA maximum",
+ "category": "led",
+ "aliases": [],
+ "package": {
+  "name": "0805 chip LED",
+  "distributor_strings": [
+   "0805",
+   "0805 LED"
+  ],
+  "body": {
+   "length": 2.0,
+   "width": 1.25,
+   "height": 0.75
+  },
+  "pitch": null,
+  "pins": 2,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 2.0,
+  "width": 1.25,
+  "height": 0.75
+ },
+ "class": "led",
+ "characteristics": {
+  "color": "red",
+  "voltage_forward": 2.0,
+  "current_max": 0.03,
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.kingbrightusa.com/images/catalog/SPEC/APT2012EC.pdf",
+  "revision": "V.13A, 09/08/2021",
+  "pages": {
+   "pinout": [
+    1
+   ],
+   "package": [
+    1
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "Pin 1 is the cathode, from the symbol on page 1.",
+  "Typical forward voltage 2.0 V at 20 mA, from page 2."
+ ]
+}

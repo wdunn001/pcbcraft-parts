@@ -1,0 +1,59 @@
+{
+ "manufacturer": "Kingbright",
+ "part_number": "APTF1616SEEZGQBDC",
+ "description": "RGB chip LED, 1.6 x 1.6 mm, common anode",
+ "category": "led",
+ "aliases": [],
+ "package": {
+  "name": "1616 RGB LED",
+  "distributor_strings": [
+   "1616 RGB"
+  ],
+  "body": {
+   "length": 1.6,
+   "width": 1.6,
+   "height": 0.7
+  },
+  "pitch": null,
+  "pins": 4,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 1.6,
+  "width": 1.6,
+  "height": 0.7
+ },
+ "class": "led",
+ "characteristics": {
+  "color": "red, green, blue",
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.kingbrightusa.com/images/catalog/SPEC/APTF1616SEEZGQBDC.pdf",
+  "revision": "V.14B, 02/11/2025",
+  "pages": {
+   "pinout": [
+    1
+   ],
+   "package": [
+    1
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "Pin 1 is the common anode, pins 2, 3 and 4 the red, green and blue cathodes, from page 1.",
+  "DC forward current from page 2: red 30 mA, green 25 mA, blue 30 mA."
+ ]
+}
