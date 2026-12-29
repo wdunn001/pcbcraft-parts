@@ -1,0 +1,264 @@
+{
+ "manufacturer": "Espressif",
+ "part_number": "ESP32-C3-MINI-1",
+ "description": "Wi-Fi 802.11 b/g/n and Bluetooth LE module with ESP32-C3",
+ "category": "mcu-wireless",
+ "aliases": [
+  "ESP32-C3-MINI-1-N4",
+  "ESP32-C3-MINI-1-H4",
+  "ESP32-C3-MINI-1-N4X",
+  "ESP32-C3-MINI-1-H4X",
+  "ESP32-C3-MINI-1-H8X"
+ ],
+ "package": {
+  "name": "ESP32-C3-MINI-1 module",
+  "distributor_strings": [
+   "Module",
+   "SMD Module",
+   "SMD,13.2x16.6mm"
+  ],
+  "body": {
+   "length": 16.6,
+   "width": 13.2,
+   "height": 2.4
+  },
+  "pitch": 0.8,
+  "pins": 53,
+  "exposed_pad": true
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 16.6,
+  "width": 13.2,
+  "height": 2.4
+ },
+ "class": "module.wireless",
+ "characteristics": {
+  "supply_voltage_min": 3.0,
+  "supply_voltage_max": 3.6,
+  "protocols": "Wi-Fi 802.11 b/g/n and Bluetooth LE"
+ },
+ "structure": {
+  "integral": [
+   {
+    "role": "system on chip",
+    "class": "ic.microcontroller",
+    "quantity": 1
+   },
+   {
+    "role": "flash",
+    "class": "ic.memory",
+    "quantity": 1
+   },
+   {
+    "role": "crystal",
+    "class": "crystal",
+    "quantity": 1
+   }
+  ],
+  "positions": [
+   {
+    "id": "c-bulk",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 9.999999999999999e-06,
+       "max": 9.999999999999999e-06
+      }
+     }
+    },
+    "pins": [
+     "3V3",
+     "GND"
+    ],
+    "value": "10uF",
+    "rating": "",
+    "why": "supply decoupling",
+    "page": 34,
+    "candidates": []
+   },
+   {
+    "id": "c-hf",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "3V3",
+     "GND"
+    ],
+    "value": "0.1uF",
+    "rating": "",
+    "why": "supply decoupling",
+    "page": 34,
+    "candidates": []
+   },
+   {
+    "id": "r-en",
+    "role": "enable pull-up",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 10000,
+       "max": 10000
+      }
+     }
+    },
+    "pins": [
+     "EN",
+     "3V3"
+    ],
+    "value": "10k",
+    "rating": "",
+    "why": "RC delay so the supply is stable before the chip starts",
+    "page": 34,
+    "candidates": []
+   },
+   {
+    "id": "c-en",
+    "role": "enable delay capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06,
+       "max": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "EN",
+     "GND"
+    ],
+    "value": "1uF",
+    "rating": "",
+    "why": "RC delay so the supply is stable before the chip starts",
+    "page": 34,
+    "candidates": []
+   },
+   {
+    "id": "r-io2",
+    "role": "strapping pull-up",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 10000,
+       "max": 10000
+      }
+     }
+    },
+    "pins": [
+     "IO2",
+     "3V3"
+    ],
+    "value": "10k",
+    "rating": "",
+    "why": "pull-up drawn in the peripheral schematic for this strapping pin",
+    "page": 34,
+    "candidates": []
+   },
+   {
+    "id": "r-io8",
+    "role": "strapping pull-up",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 10000,
+       "max": 10000
+      }
+     }
+    },
+    "pins": [
+     "IO8",
+     "3V3"
+    ],
+    "value": "10k",
+    "rating": "",
+    "why": "pull-up drawn in the peripheral schematic for this strapping pin",
+    "page": 34,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "keep_out",
+    "pins": [],
+    "text": "Keep copper and parts out of the antenna area of the module.",
+    "page": 38,
+    "area": [
+     -6.6,
+     -8.3,
+     6.6,
+     -2.9
+    ]
+   },
+   {
+    "kind": "near",
+    "pins": [
+     "3V3"
+    ],
+    "text": "Place the supply capacitors next to the 3V3 pin.",
+    "page": 34
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.espressif.com/sites/default/files/documentation/esp32-c3-mini-1_datasheet_en.pdf",
+  "revision": "v2.3",
+  "pages": {
+   "pinout": [
+    10,
+    11
+   ],
+   "package": [
+    35,
+    38
+   ],
+   "application": [
+    34
+   ]
+  },
+  "characteristic_pages": {
+   "supply_voltage_min": 3,
+   "supply_voltage_max": 3,
+   "protocols": 1
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The enable resistor and capacitor values are the usual values given in the text; the datasheet says to tune them to the supply.",
+  "The corner chamfer of one exposed pad square is not drawn."
+ ]
+}

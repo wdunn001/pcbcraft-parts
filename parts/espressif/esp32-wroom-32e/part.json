@@ -1,0 +1,226 @@
+{
+ "manufacturer": "Espressif",
+ "part_number": "ESP32-WROOM-32E",
+ "description": "Wi-Fi 802.11 b/g/n and Bluetooth 4.2 BR/EDR and LE module with ESP32-D0WD-V3",
+ "category": "mcu-wireless",
+ "aliases": [
+  "ESP32-WROOM-32E-N4",
+  "ESP32-WROOM-32E-N8",
+  "ESP32-WROOM-32E-N16",
+  "ESP32-WROOM-32E-H4",
+  "ESP32-WROOM-32E-H8",
+  "ESP32-WROOM-32E-N4R2",
+  "ESP32-WROOM-32E-N8R2",
+  "ESP32-WROOM-32E-N16R2"
+ ],
+ "package": {
+  "name": "ESP32-WROOM-32E module",
+  "distributor_strings": [
+   "Module",
+   "SMD Module",
+   "SMD,18x25.5mm"
+  ],
+  "body": {
+   "length": 25.5,
+   "width": 18,
+   "height": 3.1
+  },
+  "pitch": 1.27,
+  "pins": 39,
+  "exposed_pad": true
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 25.5,
+  "width": 18,
+  "height": 3.1
+ },
+ "class": "module.wireless",
+ "characteristics": {
+  "supply_voltage_min": 3.0,
+  "supply_voltage_max": 3.6,
+  "protocols": "Wi-Fi 802.11 b/g/n and Bluetooth 4.2 BR/EDR and LE"
+ },
+ "structure": {
+  "integral": [
+   {
+    "role": "system on chip",
+    "class": "ic.microcontroller",
+    "quantity": 1
+   },
+   {
+    "role": "flash",
+    "class": "ic.memory",
+    "quantity": 1
+   },
+   {
+    "role": "crystal",
+    "class": "crystal",
+    "quantity": 1
+   }
+  ],
+  "positions": [
+   {
+    "id": "c-bulk",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2.2e-05,
+       "max": 2.2e-05
+      }
+     }
+    },
+    "pins": [
+     "3V3",
+     "GND"
+    ],
+    "value": "22uF",
+    "rating": "",
+    "why": "supply decoupling",
+    "page": 39,
+    "candidates": []
+   },
+   {
+    "id": "c-hf",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "3V3",
+     "GND"
+    ],
+    "value": "0.1uF",
+    "rating": "",
+    "why": "supply decoupling",
+    "page": 39,
+    "candidates": []
+   },
+   {
+    "id": "r-en",
+    "role": "enable pull-up",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 10000,
+       "max": 10000
+      }
+     }
+    },
+    "pins": [
+     "EN",
+     "3V3"
+    ],
+    "value": "10k",
+    "rating": "",
+    "why": "RC delay so the supply is stable before the chip starts",
+    "page": 39,
+    "candidates": []
+   },
+   {
+    "id": "c-en",
+    "role": "enable delay capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06,
+       "max": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "EN",
+     "GND"
+    ],
+    "value": "1uF",
+    "rating": "",
+    "why": "RC delay so the supply is stable before the chip starts",
+    "page": 39,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "keep_out",
+    "pins": [],
+    "text": "Keep copper and parts out of the antenna area of the module.",
+    "page": 43,
+    "area": [
+     -9.0,
+     -12.75,
+     9.0,
+     -6.56
+    ]
+   },
+   {
+    "kind": "near",
+    "pins": [
+     "3V3"
+    ],
+    "text": "Place the supply capacitors next to the 3V3 pin.",
+    "page": 39
+   },
+   {
+    "kind": "other",
+    "pins": [
+     "IO12"
+    ],
+    "text": "IO12 must be low while the module powers on.",
+    "page": 39
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf",
+  "revision": "v2.1",
+  "pages": {
+   "pinout": [
+    10,
+    11,
+    12
+   ],
+   "package": [
+    40,
+    43
+   ],
+   "application": [
+    39
+   ]
+  },
+  "characteristic_pages": {
+   "supply_voltage_min": 2,
+   "supply_voltage_max": 2,
+   "protocols": 1
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The enable resistor and capacitor values are the usual values given in the text; the datasheet says to tune them to the supply.",
+  "IO16 is connected to the PSRAM on variants that have it."
+ ]
+}
