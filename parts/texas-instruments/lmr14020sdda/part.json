@@ -1,0 +1,292 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "LMR14020SDDA",
+ "description": "Step-down regulator with catch diode, 4 to 40 V in, 2 A, adjustable frequency, 0.75 V reference",
+ "category": "power",
+ "aliases": [
+  "LMR14020SDDAR",
+  "LMR14020SDDARG4"
+ ],
+ "package": {
+  "name": "HSOIC-8 DDA",
+  "distributor_strings": [
+   "HSOIC-8",
+   "SOIC-8",
+   "SOP-8 EP",
+   "SO PowerPAD-8",
+   "DDA0008B"
+  ],
+  "body": {
+   "length": 4.9,
+   "width": 3.9,
+   "height": 1.7
+  },
+  "pitch": 1.27,
+  "pins": 9,
+  "exposed_pad": true
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 4.9,
+  "width": 3.9,
+  "height": 1.7
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 4,
+  "supply_voltage_max": 40,
+  "current_out_max": 2,
+  "topology": "buck",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "inductor",
+    "role": "output filter inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 5.5e-06
+      }
+     }
+    },
+    "pins": [
+     "SW",
+     "#vout"
+    ],
+    "value": "5.5 uH for 5 V out at 1 MHz",
+    "rating": "3 A RMS",
+    "why": "output filter",
+    "page": 18,
+    "candidates": []
+   },
+   {
+    "id": "diode",
+    "role": "catch diode",
+    "prefix": "D",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "diode"
+    },
+    "pins": [
+     "SW",
+     "GND"
+    ],
+    "value": "schottky",
+    "rating": "voltage above the input, current above the load",
+    "why": "conducts while the high side switch is off",
+    "page": 17,
+    "candidates": []
+   },
+   {
+    "id": "bootstrap",
+    "role": "bootstrap capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "BOOT",
+     "SW"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "supplies the high side gate driver",
+    "page": 19,
+    "candidates": []
+   },
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 2,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2.2e-06
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "2.2 uF, two, 100 V",
+    "rating": "ceramic",
+    "why": "input decoupling",
+    "page": 19,
+    "candidates": []
+   },
+   {
+    "id": "cin_hf",
+    "role": "high frequency input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "high frequency filtering",
+    "page": 19,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 4.7e-05
+      }
+     }
+    },
+    "pins": [
+     "#vout",
+     "GND"
+    ],
+    "value": "47 uF, 16 V",
+    "rating": "ceramic",
+    "why": "output filter",
+    "page": 18,
+    "candidates": []
+   },
+   {
+    "id": "r_top",
+    "role": "feedback top resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "#vout",
+     "FB"
+    ],
+    "value": "100 k",
+    "rating": "1 percent",
+    "why": "sets the output",
+    "page": 18,
+    "candidates": []
+   },
+   {
+    "id": "r_bottom",
+    "role": "feedback bottom resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "FB",
+     "GND"
+    ],
+    "value": "about 17.65 k for 5 V",
+    "rating": "1 percent",
+    "why": "lower half of the divider",
+    "page": 18,
+    "candidates": []
+   },
+   {
+    "id": "r_t",
+    "role": "frequency resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "RT/SYNC",
+     "GND"
+    ],
+    "value": "set by the switching frequency",
+    "rating": "1 percent",
+    "why": "sets the frequency",
+    "page": 17,
+    "candidates": []
+   },
+   {
+    "id": "css",
+    "role": "soft start capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "SS",
+     "GND"
+    ],
+    "value": "22 nF for 5 ms",
+    "rating": "ceramic",
+    "why": "sets the soft start time",
+    "page": 19,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "text": "Keep the path from VIN to the high frequency bypass capacitor and ground as short as possible.",
+    "page": 3
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/lmr14020.pdf",
+  "revision": "SNVSAA5B, revised December 2024",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    31,
+    32
+   ],
+   "application": [
+    17,
+    18,
+    19
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The thermal pad size is the solder mask opening of the datasheet drawing; the copper under it may be larger. Add thermal vias as the drawing shows.",
+  "Connect the thermal pad to ground.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 4, supply_voltage_max 4, current_out_max 1, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}

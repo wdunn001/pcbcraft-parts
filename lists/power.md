@@ -45,11 +45,11 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Texas Instruments | TPS562201DDC | SOT-23-6 | done |
 | Texas Instruments | TPS54202DDC | SOT-23-6 | done |
 | Texas Instruments | TPS54302DDC | SOT-23-6 | done |
-| Texas Instruments | TPS5430DDA | HSOIC-8 | wanted |
+| Texas Instruments | TPS5430DDA | HSOIC-8 | done |
 | Texas Instruments | TPS62130RGT | VQFN-16 | wanted |
 | Texas Instruments | TLV62569DBV | SOT-23-5 | done |
-| Texas Instruments | LMR33630ADDA | HSOIC-8 | wanted |
-| Texas Instruments | LMR14020SDDA | HSOIC-8 | wanted |
+| Texas Instruments | LMR33630ADDA | HSOIC-8 | done |
+| Texas Instruments | LMR14020SDDA | HSOIC-8 | done |
 | Texas Instruments | LM2596S-5.0 | TO-263-5 | wanted |
 | Texas Instruments | LM2576S-5.0 | TO-263-5 | wanted |
 | Texas Instruments | LM5164DDA | HSOIC-8 | wanted |

@@ -1,0 +1,276 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "LMR33630ADDA",
+ "description": "Synchronous step-down regulator, 3.8 to 36 V in, 3 A, 400 kHz, adjustable",
+ "category": "power",
+ "aliases": [
+  "LMR33630ADDAG4",
+  "LMR33630ADDAR"
+ ],
+ "package": {
+  "name": "HSOIC-8 DDA",
+  "distributor_strings": [
+   "HSOIC-8",
+   "SOIC-8",
+   "SOP-8 EP",
+   "SO PowerPAD-8",
+   "DDA0008J"
+  ],
+  "body": {
+   "length": 4.9,
+   "width": 3.9,
+   "height": 1.7
+  },
+  "pitch": 1.27,
+  "pins": 9,
+  "exposed_pad": true
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 4.9,
+  "width": 3.9,
+  "height": 1.7
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 3.8,
+  "supply_voltage_max": 36,
+  "current_out_max": 3,
+  "topology": "buck",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "inductor",
+    "role": "output filter inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor"
+    },
+    "pins": [
+     "SW",
+     "#vout"
+    ],
+    "value": "8 uH for 5 V, 6.8 uH for 3.3 V",
+    "rating": "saturation above the peak current",
+    "why": "output filter",
+    "page": 20,
+    "candidates": []
+   },
+   {
+    "id": "bootstrap",
+    "role": "bootstrap capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "BOOT",
+     "SW"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "supplies the high side gate driver",
+    "page": 20,
+    "candidates": []
+   },
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "PGND"
+    ],
+    "value": "10 uF",
+    "rating": "ceramic",
+    "why": "input decoupling",
+    "page": 20,
+    "candidates": []
+   },
+   {
+    "id": "cin_hf",
+    "role": "high frequency input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "VIN",
+     "PGND"
+    ],
+    "value": "220 nF",
+    "rating": "ceramic",
+    "why": "high frequency filtering",
+    "page": 20,
+    "candidates": []
+   },
+   {
+    "id": "cvcc",
+    "role": "internal supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06,
+       "max": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "VCC",
+     "PGND"
+    ],
+    "value": "1 uF",
+    "rating": "ceramic",
+    "why": "decouples the internal regulator",
+    "page": 20,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 4,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2.2e-05
+      }
+     }
+    },
+    "pins": [
+     "#vout",
+     "PGND"
+    ],
+    "value": "22 uF, four",
+    "rating": "ceramic",
+    "why": "output filter",
+    "page": 20,
+    "candidates": []
+   },
+   {
+    "id": "r_top",
+    "role": "feedback top resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "#vout",
+     "FB"
+    ],
+    "value": "100 k",
+    "rating": "1 percent",
+    "why": "sets the output",
+    "page": 20,
+    "candidates": []
+   },
+   {
+    "id": "r_bottom",
+    "role": "feedback bottom resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "FB",
+     "PGND"
+    ],
+    "value": "24.9 k for 5 V, 43.2 k for 3.3 V",
+    "rating": "1 percent",
+    "why": "lower half of the divider",
+    "page": 20,
+    "candidates": []
+   },
+   {
+    "id": "r_pg",
+    "role": "power good pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "PG",
+     "#vio"
+    ],
+    "value": "100 k",
+    "rating": "any",
+    "why": "open drain power good output",
+    "page": 20,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "VIN",
+     "PGND"
+    ],
+    "text": "Connect the input bypass capacitor directly to VIN and PGND with short wide traces.",
+    "page": 5
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/lmr33630.pdf",
+  "revision": "SNVSAN3F, revised November 2020",
+  "pages": {
+   "pinout": [
+    5
+   ],
+   "package": [
+    54,
+    55,
+    58
+   ],
+   "application": [
+    20,
+    31
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The thermal pad size is the solder mask opening of the datasheet drawing; the copper under it may be larger. Add thermal vias as the drawing shows.",
+  "The smaller of the two thermal pad openings (DDA0008J) was used.",
+  "Connect the thermal pad to ground.",
+  "EN must not float.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 6, supply_voltage_max 6, current_out_max 1, topology 1, temperature_min 6, temperature_max 6."
+ ]
+}

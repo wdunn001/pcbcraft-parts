@@ -1,0 +1,236 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TPS5430DDA",
+ "description": "Step-down regulator with catch diode, 5.5 to 36 V in, 3 A, 500 kHz",
+ "category": "power",
+ "aliases": [
+  "TPS5430DDAG4",
+  "TPS5430DDAR",
+  "TPS5430DDARG4"
+ ],
+ "package": {
+  "name": "HSOIC-8 DDA",
+  "distributor_strings": [
+   "HSOIC-8",
+   "SOIC-8",
+   "SOP-8 EP",
+   "SO PowerPAD-8",
+   "DDA0008J"
+  ],
+  "body": {
+   "length": 4.9,
+   "width": 3.9,
+   "height": 1.7
+  },
+  "pitch": 1.27,
+  "pins": 9,
+  "exposed_pad": true
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 4.9,
+  "width": 3.9,
+  "height": 1.7
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 5.5,
+  "supply_voltage_max": 36,
+  "current_out_max": 3,
+  "topology": "buck",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "inductor",
+    "role": "output filter inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 1.5e-05
+      }
+     }
+    },
+    "pins": [
+     "PH",
+     "#vout"
+    ],
+    "value": "15 uH for 5 V out",
+    "rating": "saturation above the peak current",
+    "why": "output filter",
+    "page": 12,
+    "candidates": []
+   },
+   {
+    "id": "diode",
+    "role": "catch diode",
+    "prefix": "D",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "diode"
+    },
+    "pins": [
+     "PH",
+     "GND"
+    ],
+    "value": "B340A",
+    "rating": "schottky as named",
+    "why": "conducts while the high side switch is off",
+    "page": 12,
+    "candidates": []
+   },
+   {
+    "id": "bootstrap",
+    "role": "bootstrap capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "BOOT",
+     "PH"
+    ],
+    "value": "10 nF",
+    "rating": "ceramic",
+    "why": "supplies the high side gate driver",
+    "page": 3,
+    "candidates": []
+   },
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "10 uF",
+    "rating": "ceramic",
+    "why": "input decoupling",
+    "page": 12,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 0.00022
+      }
+     }
+    },
+    "pins": [
+     "#vout",
+     "GND"
+    ],
+    "value": "220 uF",
+    "rating": "as in the 12 V to 5 V example",
+    "why": "output filter",
+    "page": 12,
+    "candidates": []
+   },
+   {
+    "id": "r_top",
+    "role": "feedback top resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "#vout",
+     "VSENSE"
+    ],
+    "value": "10 k",
+    "rating": "1 percent",
+    "why": "sets the output",
+    "page": 12,
+    "candidates": []
+   },
+   {
+    "id": "r_bottom",
+    "role": "feedback bottom resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "VSENSE",
+     "GND"
+    ],
+    "value": "3.24 k for 5 V",
+    "rating": "1 percent",
+    "why": "lower half of the divider",
+    "page": 12,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "text": "Bypass VIN to ground close to the device with a low ESR ceramic capacitor.",
+    "page": 23
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps5430.pdf",
+  "revision": "SLVS632L, revised April 2026",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    35,
+    36,
+    39
+   ],
+   "application": [
+    12
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The thermal pad size is the solder mask opening of the datasheet drawing; the copper under it may be larger. Add thermal vias as the drawing shows.",
+  "Two thermal pad drawings are given (DDA0008J and DDA0008B); the smaller opening was used so it fits both.",
+  "ENA may be left floating.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 4, supply_voltage_max 4, current_out_max 1, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}
