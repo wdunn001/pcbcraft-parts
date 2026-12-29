@@ -1,0 +1,74 @@
+{
+ "manufacturer": "Microchip",
+ "part_number": "ATTINY85-20SU",
+ "description": "8-bit AVR microcontroller, 8 KB flash, 208 mil SOIC-8",
+ "category": "mcu-wireless",
+ "aliases": [
+  "ATTINY85-20SUR"
+ ],
+ "package": {
+  "name": "SOIC-8 208 mil (8S2)",
+  "distributor_strings": [
+   "SOIC-8",
+   "8-SOIC (0.209\", 5.30mm Width)",
+   "SOIC-8-208mil",
+   "SOIJ-8",
+   "8S2"
+  ],
+  "body": {
+   "length": 5.24,
+   "width": 5.29,
+   "height": 2.16
+  },
+  "pitch": 1.27,
+  "pins": 8,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 5.24,
+  "width": 5.29,
+  "height": 2.16
+ },
+ "class": "ic.microcontroller",
+ "characteristics": {
+  "flash": 8192,
+  "ram": 512,
+  "clock_max": 20000000.0,
+  "supply_voltage_min": 2.7,
+  "supply_voltage_max": 5.5
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-2586-AVR-8-bit-Microcontroller-ATtiny25-ATtiny45-ATtiny85_Datasheet.pdf",
+  "revision": "2586Q-AVR-08/2013",
+  "pages": {
+   "pinout": [
+    2
+   ],
+   "package": [
+    208
+   ],
+   "application": []
+  },
+  "characteristic_pages": {
+   "flash": 13,
+   "ram": 17,
+   "clock_max": 47,
+   "supply_voltage_min": 44,
+   "supply_voltage_max": 44
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The datasheet read for this part gives no supply decoupling value, so no supply capacitor position is listed.",
+  "The datasheet has no land pattern. Pads are calculated from the package table: 0.35 mm past the widest lead span (8.26 mm), 0.1 mm inside the smallest heel span (6.0 mm), 0.6 mm wide."
+ ]
+}

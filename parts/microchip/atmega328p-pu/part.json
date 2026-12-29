@@ -1,0 +1,183 @@
+{
+ "manufacturer": "Microchip",
+ "part_number": "ATMEGA328P-PU",
+ "description": "8-bit AVR microcontroller, 32 KB flash, 300 mil DIP-28",
+ "category": "mcu-wireless",
+ "aliases": [
+  "ATMEGA328P-PN"
+ ],
+ "package": {
+  "name": "SPDIP-28 300 mil",
+  "distributor_strings": [
+   "PDIP-28",
+   "28-DIP (0.300\", 7.62mm)",
+   "SPDIP-28",
+   "DIP-28"
+  ],
+  "body": {
+   "length": 34.67,
+   "width": 7.24,
+   "height": 5.08
+  },
+  "pitch": 2.54,
+  "pins": 28,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "dip",
+  "length": 34.67,
+  "width": 7.24,
+  "height": 5.08
+ },
+ "class": "ic.microcontroller",
+ "characteristics": {
+  "flash": 32768,
+  "ram": 2048,
+  "clock_max": 20000000.0,
+  "supply_voltage_min": 1.8,
+  "supply_voltage_max": 5.5
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "l-avcc",
+    "role": "analog supply filter inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 1e-05,
+       "max": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "VCC",
+     "AVCC"
+    ],
+    "value": "10uH",
+    "rating": "",
+    "why": "filters the ADC supply",
+    "page": 254,
+    "candidates": []
+   },
+   {
+    "id": "c-avcc",
+    "role": "analog supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "AVCC",
+     "GND"
+    ],
+    "value": "100nF",
+    "rating": "",
+    "why": "filters the ADC supply",
+    "page": 254,
+    "candidates": []
+   },
+   {
+    "id": "y1",
+    "role": "crystal",
+    "prefix": "Y",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "crystal",
+     "limits": {}
+    },
+    "pins": [
+     "PB6",
+     "PB7"
+    ],
+    "value": "up to 20 MHz",
+    "rating": "",
+    "why": "needed only when the internal oscillator is not used",
+    "page": 39,
+    "candidates": []
+   },
+   {
+    "id": "c-xtal",
+    "role": "crystal load capacitor",
+    "prefix": "C",
+    "quantity": 2,
+    "required": false,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1.2e-11,
+       "max": 2.2e-11
+      }
+     }
+    },
+    "pins": [
+     "PB6",
+     "PB7",
+     "GND"
+    ],
+    "value": "12 to 22 pF",
+    "rating": "",
+    "why": "one from each crystal pin to ground",
+    "page": 39,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "other",
+    "pins": [
+     "AVCC",
+     "VCC"
+    ],
+    "text": "AVCC must stay within 0.3 V of VCC.",
+    "page": 313
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/ATmega48A-PA-88A-PA-168A-PA-328-P-DS-DS40002061B.pdf",
+  "revision": "DS40002061B",
+  "pages": {
+   "pinout": [
+    12
+   ],
+   "package": [
+    644
+   ],
+   "application": [
+    39,
+    254
+   ]
+  },
+  "characteristic_pages": {
+   "flash": 801,
+   "ram": 801,
+   "clock_max": 20,
+   "supply_voltage_min": 72,
+   "supply_voltage_max": 72
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The datasheet read for this part gives no supply decoupling value, so no supply capacitor position is listed.",
+  "The datasheet has no hole pattern; 0.9 mm holes and 1.6 mm pads are calculated from the lead size."
+ ]
+}

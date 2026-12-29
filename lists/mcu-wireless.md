@@ -12,10 +12,10 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | Espressif | ESP32-S3-MINI-1 | SMD module, LGA | done |
 | Espressif | ESP32-C6-WROOM-1 | SMD module | done |
 | Raspberry Pi | RP2350A | QFN-60 | done |
-| Microchip | ATMEGA328P-AU | TQFP-32 | wanted |
-| Microchip | ATMEGA328P-PU | PDIP-28 | wanted |
+| Microchip | ATMEGA328P-AU | TQFP-32 | done |
+| Microchip | ATMEGA328P-PU | PDIP-28 | done |
 | STMicroelectronics | STM32F103C8T6 | LQFP-48 | wanted |
-| Microchip | ATTINY85-20SU | SOIC-8 | wanted |
+| Microchip | ATTINY85-20SU | SOIC-8 | done |
 | Espressif | ESP32-S3 | QFN-56 | wanted |
 | Espressif | ESP32-C3 | QFN-32 | wanted |
 | STMicroelectronics | STM32G031F6P6 | TSSOP-20 | wanted |
@@ -23,10 +23,10 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | Raspberry Pi | RP2350B | QFN-80 | done |
 | Espressif | ESP32-C6-MINI-1 | SMD module, LGA | done |
 | Nordic Semiconductor | NRF52840 | aQFN-73 | wanted |
-| Microchip | ATTINY85-20PU | PDIP-8 | wanted |
+| Microchip | ATTINY85-20PU | PDIP-8 | done |
 | Microchip | ATMEGA32U4-AU | TQFP-44 | wanted |
-| Microchip | ATTINY1614-SSNR | SOIC-14 | wanted |
-| Microchip | ATTINY412-SSNR | SOIC-8 | wanted |
+| Microchip | ATTINY1614-SSNR | SOIC-14 | done |
+| Microchip | ATTINY412-SSNR | SOIC-8 | done |
 | Espressif | ESP32-WROVER-E | SMD module, 38 pads + ground | done |
 | Espressif | ESP32-S2-MINI-1 | SMD module, LGA | wanted |
 | Espressif | ESP32-S2-WROOM | SMD module | wanted |
@@ -63,7 +63,7 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | STMicroelectronics | STM32L432KCU6 | UFQFPN-32 | wanted |
 | STMicroelectronics | STM32H743VIT6 | LQFP-100 | wanted |
 | Microchip | ATMEGA328PB-AU | TQFP-32 | wanted |
-| Microchip | ATMEGA328P-MU | QFN/MLF-32 | wanted |
+| Microchip | ATMEGA328P-MU | QFN/MLF-32 | done |
 | Microchip | ATMEGA2560-16AU | TQFP-100 | wanted |
 | Microchip | ATMEGA1284P-AU | TQFP-44 | wanted |
 | Microchip | ATMEGA4809-AF | TQFP-48 | wanted |

@@ -1,0 +1,71 @@
+{
+ "manufacturer": "Microchip",
+ "part_number": "ATTINY85-20PU",
+ "description": "8-bit AVR microcontroller, 8 KB flash, DIP-8",
+ "category": "mcu-wireless",
+ "aliases": [],
+ "package": {
+  "name": "PDIP-8 300 mil (8P3)",
+  "distributor_strings": [
+   "PDIP-8",
+   "8-DIP (0.300\", 7.62mm)",
+   "DIP-8",
+   "8P3"
+  ],
+  "body": {
+   "length": 9.27,
+   "width": 6.35,
+   "height": 5.33
+  },
+  "pitch": 2.54,
+  "pins": 8,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "dip",
+  "length": 9.27,
+  "width": 6.35,
+  "height": 5.33
+ },
+ "class": "ic.microcontroller",
+ "characteristics": {
+  "flash": 8192,
+  "ram": 512,
+  "clock_max": 20000000.0,
+  "supply_voltage_min": 2.7,
+  "supply_voltage_max": 5.5
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-2586-AVR-8-bit-Microcontroller-ATtiny25-ATtiny45-ATtiny85_Datasheet.pdf",
+  "revision": "2586Q-AVR-08/2013",
+  "pages": {
+   "pinout": [
+    2
+   ],
+   "package": [
+    207
+   ],
+   "application": []
+  },
+  "characteristic_pages": {
+   "flash": 13,
+   "ram": 17,
+   "clock_max": 47,
+   "supply_voltage_min": 44,
+   "supply_voltage_max": 44
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The datasheet read for this part gives no supply decoupling value, so no supply capacitor position is listed.",
+  "The datasheet has no hole pattern; 0.9 mm holes and 1.6 mm pads are calculated from the lead size."
+ ]
+}
