@@ -60,7 +60,7 @@ A circuit that no single part owns (for example a USB-C power input) is `assembl
 | What | Standard | State |
 |---|---|---|
 | Part record for exchange (electrical, package, thermal, assembly, supply) | JEDEC JEP30 PartModel | Target. Not generated yet |
-| 3D models | STEP (ISO 10303) | For shapes that simple parameters cannot describe |
+| 3D models | STEP (ISO 10303), one file per package, referred to by the part record | Accepted. Simple shapes are also described by parameters |
 | Symbol and footprint | `.kicad_sym`, `.kicad_mod` open text formats | In use |
 
 `part.json` is the working record. Companion circuits, positions and layout rules are this library's own additions.

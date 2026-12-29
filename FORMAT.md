@@ -7,6 +7,7 @@ One folder per part: `parts/<manufacturer>/<part-number>/` (lower case, only let
 | `part.json` | The record below |
 | `<part-number>.kicad_sym` | Symbol library with one symbol |
 | `<package>.kicad_mod` | Footprint. Its pad numbers match the symbol pin numbers |
+| `<package>.step` | 3D model (ISO 10303), where one exists. Made for this library or openly licensed. The part record points to it |
 
 ## part.json
 
