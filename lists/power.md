@@ -10,7 +10,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Advanced Monolithic Systems | AMS1117-3.3 | SOT-223 | wanted |
 | Texas Instruments | LM1117MPX-3.3 | SOT-223 | done |
 | Texas Instruments | LM317DCY | SOT-223 | done |
-| Diodes Incorporated | AP2112K-3.3 | SOT-25 | wanted |
+| Diodes Incorporated | AP2112K-3.3 | SOT-25 | done |
 | Texas Instruments | TLV75533PDBV | SOT-23-5 | done |
 | Texas Instruments | TLV70233DBV | SOT-23-5 | done |
 | Texas Instruments | LP5907MFX-3.3 | SOT-23-5 | done |
@@ -55,9 +55,9 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Texas Instruments | LM5164DDA | HSOIC-8 | wanted |
 | Texas Instruments | TPS62840DLC | VSON-8 | wanted |
 | Texas Instruments | LMR51430XDDC | SOT-23-6 | wanted |
-| Diodes Incorporated | AP63203WU-7 | TSOT-26 | wanted |
-| Diodes Incorporated | AP63205WU-7 | TSOT-26 | wanted |
-| Diodes Incorporated | AP62300WU-7 | TSOT-26 | wanted |
+| Diodes Incorporated | AP63203WU-7 | TSOT-26 | done |
+| Diodes Incorporated | AP63205WU-7 | TSOT-26 | done |
+| Diodes Incorporated | AP62300WU-7 | TSOT-26 | done |
 | Monolithic Power Systems | MP1584EN-LF-Z | SOIC-8E | wanted |
 | Monolithic Power Systems | MP2307DN | SOIC-8E | wanted |
 | Monolithic Power Systems | MP2315GJ | TSOT-23-8 | wanted |
@@ -119,7 +119,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Texas Instruments | TPS25940ARVC | WQFN-20 | wanted |
 | Texas Instruments | TPD2E2U06DRL | SOT-553 | wanted |
 | Texas Instruments | TPD4E05U06DQA | USON-10 | wanted |
-| Diodes Incorporated | AP2171WG-7 | SOT-25 | wanted |
+| Diodes Incorporated | AP2171WG-7 | SOT-25 | done |
 | Analog Devices | LTC4412ES6 | TSOT-23-6 | wanted |
 
 ## USB power delivery and Type-C

@@ -1,0 +1,171 @@
+{
+ "manufacturer": "Diodes Incorporated",
+ "part_number": "AP2171WG-7",
+ "description": "USB high side power switch, 1 A, active high enable, fault flag",
+ "category": "power",
+ "aliases": [],
+ "package": {
+  "name": "SOT-25",
+  "distributor_strings": [
+   "SOT25",
+   "SOT-25",
+   "SOT-23-5",
+   "SOT23-5",
+   "SC-74A"
+  ],
+  "body": {
+   "length": 3.0,
+   "width": 1.6,
+   "height": 1.1
+  },
+  "pitch": 0.95,
+  "pins": 5,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 3.0,
+  "width": 1.6,
+  "height": 1.1
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 2.7,
+  "supply_voltage_max": 5.5,
+  "current_out_max": 1,
+  "topology": "switch",
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "IN",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "input decoupling",
+    "page": 2,
+    "candidates": []
+   },
+   {
+    "id": "cin_bulk",
+    "role": "input bulk capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "IN",
+     "GND"
+    ],
+    "value": "10 uF",
+    "rating": "any",
+    "why": "bulk input capacitance in the typical application",
+    "page": 2,
+    "candidates": []
+   },
+   {
+    "id": "cout_hf",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "OUT",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "output decoupling in the typical application",
+    "page": 2,
+    "candidates": []
+   },
+   {
+    "id": "cout_bulk",
+    "role": "output bulk capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "OUT",
+     "GND"
+    ],
+    "value": "120 uF",
+    "rating": "any",
+    "why": "bulk output capacitance in the typical application",
+    "page": 2,
+    "candidates": []
+   },
+   {
+    "id": "r_flg",
+    "role": "fault pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "FLG",
+     "#vio"
+    ],
+    "value": "10 k",
+    "rating": "any",
+    "why": "open drain fault output",
+    "page": 2,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.diodes.com/assets/Datasheets/AP2161_71.pdf",
+  "revision": "DS31564 Rev. 9 - 2, August 2015",
+  "pages": {
+   "pinout": [
+    2
+   ],
+   "package": [
+    15,
+    16
+   ],
+   "application": [
+    2
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The AP2161 has the opposite enable polarity and is not this part.",
+  "Temperature limits are ambient temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 3, supply_voltage_max 3, current_out_max 3, topology 1, temperature_min 3, temperature_max 3."
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "manufacturer": "Diodes Incorporated",
+ "part_number": "AP63203WU-7",
+ "description": "Synchronous step-down regulator, fixed 3.3 V, 3.8 to 32 V in, 2 A, 1.1 MHz",
+ "category": "power",
+ "aliases": [],
+ "package": {
+  "name": "TSOT-26",
+  "distributor_strings": [
+   "TSOT26",
+   "TSOT-26",
+   "TSOT-23-6",
+   "SOT-23-6",
+   "SOT-26"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 1.6,
+   "height": 1.0
+  },
+  "pitch": 0.95,
+  "pins": 6,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.9,
+  "width": 1.6,
+  "height": 1.0
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 3.8,
+  "supply_voltage_max": 32,
+  "voltage_out": 3.3,
+  "current_out_max": 2,
+  "topology": "buck",
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "inductor",
+    "role": "output filter inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 3.9e-06
+      }
+     }
+    },
+    "pins": [
+     "SW",
+     "#vout"
+    ],
+    "value": "3.9 uH",
+    "rating": "saturation above the peak current",
+    "why": "output filter",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "10 uF",
+    "rating": "ceramic",
+    "why": "input decoupling",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 2,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2.2e-05
+      }
+     }
+    },
+    "pins": [
+     "#vout",
+     "GND"
+    ],
+    "value": "22 uF, two",
+    "rating": "ceramic",
+    "why": "output filter",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "bootstrap",
+    "role": "bootstrap capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "BST",
+     "SW"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "powers the high side switch",
+    "page": 2,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf",
+  "revision": "DS41326 Rev. 3 - 2, November 2024",
+  "pages": {
+   "pinout": [
+    2
+   ],
+   "package": [
+    17
+   ],
+   "application": [
+    13
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "FB connects directly to the output on the fixed versions.",
+  "EN may be left open or tied to VIN for automatic start.",
+  "Temperature limits are ambient temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 4, supply_voltage_max 4, voltage_out 1, current_out_max 1, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}
