@@ -1,0 +1,66 @@
+{
+ "manufacturer": "JST",
+ "part_number": "SM04B-SRSS-TB",
+ "description": "SH series shrouded header, side entry, 1.0 mm pitch, 4 circuits, surface mount",
+ "category": "connector",
+ "aliases": [
+  "SM04B-SRSS-TB(LF)(SN)"
+ ],
+ "package": {
+  "name": "SH side entry 4P",
+  "distributor_strings": [
+   "JST SH 4P",
+   "SH 1.0mm 4P"
+  ],
+  "body": {
+   "length": 4.25,
+   "width": 6.0,
+   "height": 2.95
+  },
+  "pitch": 1.0,
+  "pins": 5,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 4.25,
+  "width": 6.0,
+  "height": 2.95
+ },
+ "class": "connector",
+ "characteristics": {
+  "pitch": 1.0,
+  "current_max": 1,
+  "temperature_min": -25,
+  "temperature_max": 85,
+  "positions_count": 4
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://openpilotwiki.readthedocs.io/en/latest/_downloads/EM406-SMDConnector-eSH.pdf",
+  "revision": "JST SH catalogue section, catalogue pages 2 to 5, no revision printed",
+  "pages": {
+   "pinout": [
+    2
+   ],
+   "package": [
+    2,
+    4
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "Drawing is the JST catalogue section, read from a copy hosted by a third-party documentation site. It is an older issue that lists tin-lead plating.",
+  "Ratings from page 1: 1 A with AWG 28 wire, 50 V.",
+  "MP is the pair of solder tabs; they are not circuits."
+ ]
+}

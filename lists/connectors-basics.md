@@ -29,18 +29,18 @@ Status is `done`, `wanted` or `blocked` with the reason. Within a section the mo
 | JST | B5B-PH-K-S | PH 2.0 mm top entry THT, 5 pin | done |
 | JST | B6B-PH-K-S | PH 2.0 mm top entry THT, 6 pin | done |
 | JST | B8B-PH-K-S | PH 2.0 mm top entry THT, 8 pin | done |
-| JST | B2B-XH-A | XH 2.5 mm top entry THT, 2 pin | wanted |
-| JST | B3B-XH-A | XH 2.5 mm top entry THT, 3 pin | wanted |
-| JST | B4B-XH-A | XH 2.5 mm top entry THT, 4 pin | wanted |
-| JST | B5B-XH-A | XH 2.5 mm top entry THT, 5 pin | wanted |
-| JST | B6B-XH-A | XH 2.5 mm top entry THT, 6 pin | wanted |
-| JST | B8B-XH-A | XH 2.5 mm top entry THT, 8 pin | wanted |
-| JST | SM02B-SRSS-TB | SH 1.0 mm side entry SMT, 2 pin | wanted |
-| JST | SM03B-SRSS-TB | SH 1.0 mm side entry SMT, 3 pin | wanted |
-| JST | SM04B-SRSS-TB | SH 1.0 mm side entry SMT, 4 pin | wanted |
-| JST | SM05B-SRSS-TB | SH 1.0 mm side entry SMT, 5 pin | wanted |
-| JST | SM06B-SRSS-TB | SH 1.0 mm side entry SMT, 6 pin | wanted |
-| JST | SM08B-SRSS-TB | SH 1.0 mm side entry SMT, 8 pin | wanted |
+| JST | B2B-XH-A | XH 2.5 mm top entry THT, 2 pin | blocked: the catalogue layout and header views do not mark circuit 1, only the mating housing does |
+| JST | B3B-XH-A | XH 2.5 mm top entry THT, 3 pin | blocked: the catalogue layout and header views do not mark circuit 1, only the mating housing does |
+| JST | B4B-XH-A | XH 2.5 mm top entry THT, 4 pin | blocked: the catalogue layout and header views do not mark circuit 1, only the mating housing does |
+| JST | B5B-XH-A | XH 2.5 mm top entry THT, 5 pin | blocked: the catalogue layout and header views do not mark circuit 1, only the mating housing does |
+| JST | B6B-XH-A | XH 2.5 mm top entry THT, 6 pin | blocked: the catalogue layout and header views do not mark circuit 1, only the mating housing does |
+| JST | B8B-XH-A | XH 2.5 mm top entry THT, 8 pin | blocked: the catalogue layout and header views do not mark circuit 1, only the mating housing does |
+| JST | SM02B-SRSS-TB | SH 1.0 mm side entry SMT, 2 pin | done |
+| JST | SM03B-SRSS-TB | SH 1.0 mm side entry SMT, 3 pin | done |
+| JST | SM04B-SRSS-TB | SH 1.0 mm side entry SMT, 4 pin | done |
+| JST | SM05B-SRSS-TB | SH 1.0 mm side entry SMT, 5 pin | done |
+| JST | SM06B-SRSS-TB | SH 1.0 mm side entry SMT, 6 pin | done |
+| JST | SM08B-SRSS-TB | SH 1.0 mm side entry SMT, 8 pin | done |
 | JST | S2B-PH-K-S | PH 2.0 mm side entry THT, 2 pin | done |
 | JST | S3B-PH-K-S | PH 2.0 mm side entry THT, 3 pin | done |
 | JST | S4B-PH-K-S | PH 2.0 mm side entry THT, 4 pin | done |
@@ -49,8 +49,8 @@ Status is `done`, `wanted` or `blocked` with the reason. Within a section the mo
 | JST | SM04B-GHS-TB | GH 1.25 mm side entry SMT, 4 pin | wanted |
 | JST | SM06B-GHS-TB | GH 1.25 mm side entry SMT, 6 pin | wanted |
 | JST | BM04B-GHS-TBT | GH 1.25 mm top entry SMT, 4 pin | wanted |
-| JST | BM04B-SRSS-TB | SH 1.0 mm top entry SMT, 4 pin | wanted |
-| JST | BM06B-SRSS-TB | SH 1.0 mm top entry SMT, 6 pin | wanted |
+| JST | BM04B-SRSS-TB | SH 1.0 mm top entry SMT, 4 pin | done |
+| JST | BM06B-SRSS-TB | SH 1.0 mm top entry SMT, 6 pin | done |
 | JST | B2B-ZR | ZH 1.5 mm top entry THT, 2 pin | wanted |
 | JST | B4B-ZR | ZH 1.5 mm top entry THT, 4 pin | wanted |
 | JST | B2P-VH | VH 3.96 mm top entry THT, 2 pin | wanted |
