@@ -1,0 +1,86 @@
+{
+ "manufacturer": "Vishay",
+ "part_number": "WSK2512R0500FEA",
+ "description": "Four-terminal current sense resistor, 50 mohm, 1 percent, 1 W, 2512",
+ "category": "sensing-analog",
+ "aliases": [],
+ "package": {
+  "name": "2512 4-terminal",
+  "distributor_strings": [
+   "2512",
+   "6332 metric"
+  ],
+  "body": {
+   "length": 3.18,
+   "width": 6.35,
+   "height": 0.635
+  },
+  "pitch": 5.97,
+  "pins": 4,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 3.18,
+  "width": 6.35,
+  "height": 0.635
+ },
+ "class": "resistor.shunt",
+ "characteristics": {
+  "resistance": 0.05,
+  "tolerance": 1,
+  "power_max": 1.0,
+  "terminals": 4,
+  "temperature_min": -65,
+  "temperature_max": 170,
+  "temperature_coefficient": 35
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "kelvin",
+    "pins": [
+     "E1",
+     "E2"
+    ],
+    "text": "Route the sense traces only from pads E1 and E2; load current enters and leaves through I1 and I2.",
+    "page": 3
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.vishay.com/docs/30108/wsk2512.pdf",
+  "revision": "Document 30108, revised 11-Dec-2023",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    2
+   ],
+   "application": [
+    3
+   ],
+   "characteristics": {
+    "resistance": 1,
+    "tolerance": 1,
+    "power_max": 1,
+    "terminals": 1,
+    "temperature_min": 1,
+    "temperature_max": 1,
+    "temperature_coefficient": 1
+   }
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": [
+  "Part number built from the numbering rule on page 1.",
+  "Which pad is called end 1 is a choice; the part is symmetric by half turn.",
+  "Pad b is read as the total width across current and sense pads; check against the drawing before ordering."
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "manufacturer": "Vishay",
+ "part_number": "WSL25125L000FEA",
+ "description": "Power Metal Strip current sense resistor, 5 mohm, 1 percent, 1.0 W, 2512",
+ "category": "sensing-analog",
+ "aliases": [
+  "WSL25125L000FTA"
+ ],
+ "package": {
+  "name": "2512",
+  "distributor_strings": [
+   "2512",
+   "6332 metric"
+  ],
+  "body": {
+   "length": 3.18,
+   "width": 6.35,
+   "height": 0.635
+  },
+  "pitch": 5.29,
+  "pins": 2,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 3.18,
+  "width": 6.35,
+  "height": 0.635
+ },
+ "class": "resistor.shunt",
+ "characteristics": {
+  "resistance": 0.005,
+  "tolerance": 1,
+  "power_max": 1.0,
+  "terminals": 2,
+  "temperature_min": -65,
+  "temperature_max": 170,
+  "temperature_coefficient": 110
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "kelvin",
+    "pins": [
+     "1",
+     "2"
+    ],
+    "text": "Take the two voltage sense traces from the inner edges of pads 1 and 2, as separate traces that carry no load current.",
+    "page": 2
+   },
+   {
+    "kind": "other",
+    "pins": [
+     "1",
+     "2"
+    ],
+    "text": "Join the load current to the pads with wide copper from the outer ends; size the copper for the current in the design.",
+    "page": 2
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.vishay.com/docs/30100/wsl.pdf",
+  "revision": "Document 30100, revised 20-Nov-2026",
+  "pages": {
+   "pinout": [
+    2
+   ],
+   "package": [
+    2
+   ],
+   "application": [
+    2
+   ],
+   "characteristics": {
+    "resistance": 1,
+    "tolerance": 1,
+    "power_max": 1,
+    "terminals": 1,
+    "temperature_min": 1,
+    "temperature_max": 1,
+    "temperature_coefficient": 1
+   }
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": [
+  "Part number built from the numbering rule on page 1; confirm the value is stocked before ordering.",
+  "Land pattern is for this resistance range only."
+ ]
+}

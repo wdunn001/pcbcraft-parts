@@ -40,13 +40,13 @@ Package is the one wanted; the part folder states what the datasheet shows.
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Vishay | WSL2512 | 2512 | wanted |
-| Vishay | WSLP2512 | 2512 | wanted |
-| Vishay | WSK2512 | 2512 four terminal | wanted |
-| Vishay | WSL2010 | 2010 | wanted |
-| Bourns | CSS2H-2512 | 2512 | wanted |
-| Bourns | CSS4J-4026 | 4026 four terminal | wanted |
-| Bourns | CRF2512 | 2512 | wanted |
+| Vishay | WSL2512 | 2512 | done |
+| Vishay | WSLP2512 | 2512 | done |
+| Vishay | WSK2512 | 2512 four terminal | done |
+| Vishay | WSL2010 | 2010 | done |
+| Bourns | CSS2H-2512 | 2512 | done |
+| Bourns | CSS4J-4026 | 4026 four terminal | blocked: sense terminal pad shape not fully dimensioned in the datasheet drawing |
+| Bourns | CRF2512 | 2512 | done |
 | Stackpole | CSS2725 | 2725 | wanted |
 | Yageo | PA2512 | 2512 | wanted |
 | Susumu | KRL3216 | 1206 four terminal | wanted |
