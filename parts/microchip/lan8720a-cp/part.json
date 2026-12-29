@@ -345,7 +345,7 @@
   },
   "state": "generated",
   "notes": [
-    "Land pattern follows the manufacturer example board layout, drawing LAN8720 24-QFN.",
+    "Land pattern follows the manufacturer example board layout, drawing of the datasheet package chapter.",
     "Body length and width are the outline drawing nominal or mid values; height is the stated maximum.",
     "Pad centres are calculated from the land pattern: inner gap 3.075 mm (middle of the 3.05 to 3.10 limits) plus half the 0.69 mm pad length.",
     "VDDIO accepts 1.62 V to 3.6 V; the supply limits given are those of the analog supplies.",

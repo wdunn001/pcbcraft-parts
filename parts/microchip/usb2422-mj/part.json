@@ -1,0 +1,230 @@
+{
+  "manufacturer": "Microchip",
+  "part_number": "USB2422/MJ",
+  "description": "2 port USB 2.0 high speed hub controller",
+  "category": "interfaces",
+  "aliases": [
+    "USB2422T/MJ"
+  ],
+  "package": {
+    "name": "SQFN-24 4 x 4 mm with exposed pad",
+    "distributor_strings": [
+      "QFN-24",
+      "24-SQFN (4x4)",
+      "24-VFQFN Exposed Pad"
+    ],
+    "body": {
+      "length": 4.0,
+      "width": 4.0,
+      "height": 1.0
+    },
+    "pitch": 0.5,
+    "pins": 25,
+    "exposed_pad": true
+  },
+  "model_3d": {
+    "type": "qfn",
+    "length": 4.0,
+    "width": 4.0,
+    "height": 1.0
+  },
+  "class": "ic.interface",
+  "characteristics": {
+    "protocol": "USB 2.0 high speed hub",
+    "isolated": false,
+    "supply_voltage_min": 3.0,
+    "supply_voltage_max": 3.6,
+    "temperature_min": 0,
+    "temperature_max": 70
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "r_bias",
+        "role": "bias resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "RBIAS",
+          "VSS"
+        ],
+        "value": "12.0 k",
+        "rating": "1 percent",
+        "why": "USB transceiver bias",
+        "page": 8,
+        "candidates": []
+      },
+      {
+        "id": "r_vbus_h",
+        "role": "divider resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "VBUS_DET",
+          "#VBUS_UP"
+        ],
+        "value": "100 k",
+        "rating": "",
+        "why": "upper half of the 2 to 1 upstream VBUS divider",
+        "page": 7,
+        "candidates": []
+      },
+      {
+        "id": "r_vbus_l",
+        "role": "divider resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "VBUS_DET",
+          "VSS"
+        ],
+        "value": "100 k",
+        "rating": "",
+        "why": "lower half of the 2 to 1 upstream VBUS divider",
+        "page": 7,
+        "candidates": []
+      },
+      {
+        "id": "y1",
+        "role": "crystal",
+        "prefix": "Y",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "crystal",
+          "limits": {
+            "frequency": {
+              "min": 24000000,
+              "max": 24000000
+            }
+          }
+        },
+        "pins": [
+          "XTALIN/CLKIN",
+          "XTALOUT/CLKIN_EN"
+        ],
+        "value": "24 MHz",
+        "rating": "",
+        "why": "hub clock; an external 24 MHz clock may be used instead",
+        "page": 39,
+        "candidates": []
+      },
+      {
+        "id": "c_vdd33",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VDD33",
+          "VSS"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "supply decoupling; value not read",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "c_crfilt",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "CRFILT",
+          "VSS"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "core regulator filter; value not read",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "c_pllfilt",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "PLLFILT",
+          "VSS"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "PLL regulator filter; value not read",
+        "page": 0,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "other",
+        "pins": [
+          "VSS"
+        ],
+        "text": "Tie the thermal slug to ground.",
+        "page": 6
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00001726B.pdf",
+    "revision": "DS00001726B",
+    "pages": {
+      "pinout": [
+        6,
+        7
+      ],
+      "package": [
+        40
+      ],
+      "application": [],
+      "characteristics": [
+        35
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing 24-S4QFN-4x4B-0.5P.",
+    "Body length and width are the outline drawing nominal or mid values; height is the stated maximum.",
+    "Land pattern drawing 24-S4QFN-4x4B-0.5P: pad centres are the inner gap 3.075 mm (middle of 3.05 to 3.10) plus half the 0.69 mm pad length.",
+    "supply_voltage_min is 3.0 V, from datasheet page 35.",
+    "supply_voltage_max is 3.6 V, from datasheet page 35.",
+    "temperature_min is 0 degC, from datasheet page 35.",
+    "temperature_max is 70 degC, from datasheet page 35."
+  ]
+}
