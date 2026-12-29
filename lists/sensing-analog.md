@@ -92,7 +92,7 @@ Package is the one wanted; the part folder states what the datasheet shows.
 | Texas Instruments | LMV321 | SOT-23-5 | done |
 | Microchip | MCP6001 | SOT-23-5 | wanted |
 | Microchip | MCP6002 | SOIC-8 | wanted |
-| Analog Devices | AD8605 | SOT-23-5 | wanted |
+| Analog Devices | AD8605 | SOT-23-5 | blocked: manufacturer site refused the automated datasheet fetch |
 
 ## Comparators
 
@@ -111,9 +111,9 @@ Package is the one wanted; the part folder states what the datasheet shows.
 | Texas Instruments | TMP117 | WSON-6 | done |
 | Texas Instruments | LMT01 | TO-92 | wanted |
 | Texas Instruments | LM75B | SOIC-8 | done |
-| Analog Devices | TMP36 | SOT-23-5, SOIC-8 | wanted |
-| Analog Devices | MAX31855 | SOIC-8 | wanted |
-| Analog Devices | MAX31865 | SSOP-20 | wanted |
+| Analog Devices | TMP36 | SOT-23-5, SOIC-8 | blocked: manufacturer site refused the automated datasheet fetch |
+| Analog Devices | MAX31855 | SOIC-8 | blocked: manufacturer site refused the automated datasheet fetch |
+| Analog Devices | MAX31865 | SSOP-20 | blocked: manufacturer site refused the automated datasheet fetch |
 | Microchip | MCP9808 | MSOP-8 | done |
 | Sensirion | SHT31-DIS | DFN-8 | wanted |
 | Sensirion | SHT40 | DFN-4 | wanted |
@@ -131,7 +131,7 @@ Package is the one wanted; the part folder states what the datasheet shows.
 | Bosch Sensortec | BNO055 | LGA-28 | wanted |
 | STMicroelectronics | LSM6DSOX | LGA-14 | wanted |
 | STMicroelectronics | LIS3DH | LGA-16 | wanted |
-| Analog Devices | ADXL345 | LGA-14 | wanted |
+| Analog Devices | ADXL345 | LGA-14 | blocked: manufacturer site refused the automated datasheet fetch |
 
 ## Pressure
 
