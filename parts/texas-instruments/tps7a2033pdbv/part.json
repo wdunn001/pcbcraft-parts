@@ -1,0 +1,131 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TPS7A2033PDBV",
+ "description": "Low noise LDO regulator, 3.3 V, 300 mA, with enable",
+ "category": "power",
+ "aliases": [
+  "TPS7A2033PDBVR"
+ ],
+ "package": {
+  "name": "SOT-23-5 DBV",
+  "distributor_strings": [
+   "SOT-23-5",
+   "SOT23-5",
+   "SC-74A",
+   "DBV0005A"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 1.6,
+   "height": 1.45
+  },
+  "pitch": 0.95,
+  "pins": 5,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.9,
+  "width": 1.6,
+  "height": 1.45
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 1.6,
+  "supply_voltage_max": 6,
+  "voltage_out": 3.3,
+  "current_out_max": 0.3,
+  "topology": "linear",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "IN",
+     "GND"
+    ],
+    "value": "1 uF",
+    "rating": "ceramic",
+    "why": "input decoupling",
+    "page": 5,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "OUT",
+     "GND"
+    ],
+    "value": "1 uF",
+    "rating": "ceramic",
+    "why": "output stability",
+    "page": 30,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "IN",
+     "OUT",
+     "GND"
+    ],
+    "text": "Place the input and output capacitors as close to the pins as possible.",
+    "page": 4
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps7a20.pdf",
+  "revision": "SBVS338H, revised July 2024",
+  "pages": {
+   "pinout": [
+    4
+   ],
+   "package": [
+    60,
+    61
+   ],
+   "application": [
+    30
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 5, supply_voltage_max 5, voltage_out 1, current_out_max 5, topology 1, temperature_min 5, temperature_max 5."
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TLV431AIDBV",
+ "description": "Low voltage adjustable shunt reference, 1.24 to 6 V, 1 percent",
+ "category": "power",
+ "aliases": [
+  "TLV431AIDBVR",
+  "TLV431AIDBVR1G4",
+  "TLV431AIDBVRG4",
+  "TLV431AIDBVT"
+ ],
+ "package": {
+  "name": "SOT-23-5 DBV",
+  "distributor_strings": [
+   "SOT-23-5",
+   "SOT23-5",
+   "SC-74A",
+   "DBV0005A"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 1.6,
+   "height": 1.45
+  },
+  "pitch": 0.95,
+  "pins": 5,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.9,
+  "width": 1.6,
+  "height": 1.45
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "voltage_out": 1.24,
+  "current_out_max": 0.015,
+  "topology": "reference",
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "r_sup",
+    "role": "cathode series resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "CATHODE",
+     "#supply"
+    ],
+    "value": "set so the cathode current stays between 0.1 and 15 mA",
+    "rating": "power rating for the supply drop",
+    "why": "limits and supplies the cathode current",
+    "page": 4,
+    "candidates": []
+   },
+   {
+    "id": "r_top",
+    "role": "upper divider resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "#vout",
+     "REF"
+    ],
+    "value": "set by the required voltage; short REF to CATHODE for 1.24 V",
+    "rating": "1 percent or better",
+    "why": "sets the shunt voltage",
+    "page": 21,
+    "candidates": []
+   },
+   {
+    "id": "r_bottom",
+    "role": "lower divider resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "REF",
+     "ANODE"
+    ],
+    "value": "set by the required voltage",
+    "rating": "1 percent or better",
+    "why": "lower half of the divider",
+    "page": 21,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "other",
+    "pins": [
+     "SUB",
+     "ANODE"
+    ],
+    "text": "Connect pin 2 to the anode or leave it open.",
+    "page": 3
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tlv431.pdf",
+  "revision": "SLVS139Z, revised June 2024",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    52,
+    53
+   ],
+   "application": [
+    21
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Temperature limits are ambient temperature for the I grade.",
+  "Datasheet pages for characteristics: voltage_out 1, current_out_max 4, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}

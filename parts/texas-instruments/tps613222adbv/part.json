@@ -1,0 +1,122 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TPS613222ADBV",
+ "description": "Boost converter, fixed 5 V out from 0.9 to 5.5 V",
+ "category": "power",
+ "aliases": [
+  "TPS613222ADBVR",
+  "TPS613222ADBVT",
+  "TPS613222ADBVTG4"
+ ],
+ "package": {
+  "name": "SOT-23-5 DBV",
+  "distributor_strings": [
+   "SOT-23-5",
+   "SOT23-5",
+   "SC-74A",
+   "DBV0005A"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 1.6,
+   "height": 1.45
+  },
+  "pitch": 0.95,
+  "pins": 5,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.9,
+  "width": 1.6,
+  "height": 1.45
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 0.9,
+  "supply_voltage_max": 5.5,
+  "voltage_out": 5,
+  "topology": "boost",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "inductor",
+    "role": "boost inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 4.7e-06
+      }
+     }
+    },
+    "pins": [
+     "#vin",
+     "SW"
+    ],
+    "value": "4.7 uH",
+    "rating": "saturation above the switch current limit",
+    "why": "energy storage",
+    "page": 11,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2.2e-05
+      }
+     }
+    },
+    "pins": [
+     "VOUT",
+     "GND"
+    ],
+    "value": "22 uF",
+    "rating": "ceramic",
+    "why": "output filter",
+    "page": 11,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps61322.pdf",
+  "revision": "SLVSDY5E, revised February 2024",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    31,
+    32
+   ],
+   "application": [
+    11
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The application circuit is drawn without an input capacitor or diode.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 4, supply_voltage_max 4, voltage_out 3, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}

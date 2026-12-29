@@ -1,0 +1,116 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TPS22919DCK",
+ "description": "Load switch, 1.6 to 5.5 V, 1.5 A, adjustable output discharge",
+ "category": "power",
+ "aliases": [
+  "TPS22919DCKR",
+  "TPS22919DCKT"
+ ],
+ "package": {
+  "name": "SC-70-6 DCK",
+  "distributor_strings": [
+   "SC-70-6",
+   "SC70-6",
+   "SOT-363",
+   "DCK0006A"
+  ],
+  "body": {
+   "length": 2.0,
+   "width": 1.25,
+   "height": 1.1
+  },
+  "pitch": 0.65,
+  "pins": 6,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.0,
+  "width": 1.25,
+  "height": 1.1
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 1.6,
+  "supply_voltage_max": 5.5,
+  "current_out_max": 1.5,
+  "topology": "switch",
+  "temperature_min": -40,
+  "temperature_max": 105
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "IN",
+     "GND"
+    ],
+    "value": "1 uF",
+    "rating": "ceramic",
+    "why": "input decoupling",
+    "page": 15,
+    "candidates": []
+   },
+   {
+    "id": "r_qod",
+    "role": "output discharge resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "QOD",
+     "VOUT"
+    ],
+    "value": "set by the required fall time",
+    "rating": "any",
+    "why": "quick output discharge; QOD may tie to VOUT or float",
+    "page": 3,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps22919.pdf",
+  "revision": "SLVSEN5B, revised May 2019",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    24,
+    25
+   ],
+   "application": [
+    15
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "ON must not float.",
+  "Temperature limits are ambient temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 4, supply_voltage_max 4, current_out_max 1, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}

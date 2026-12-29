@@ -18,8 +18,8 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Microchip | MIC5219-3.3YM5 | SOT-23-5 | done |
 | Microchip | MCP1700T-3302E/TT | SOT-23-3 | done |
 | Microchip | MCP1703T-3302E/CB | SOT-23A | wanted |
-| Texas Instruments | TPS7A2033PDBV | SOT-23-5 | wanted |
-| Texas Instruments | TPS73633DBV | SOT-23-5 | wanted |
+| Texas Instruments | TPS7A2033PDBV | SOT-23-5 | done |
+| Texas Instruments | TPS73633DBV | SOT-23-5 | done |
 | Torex | XC6206P332MR | SOT-23 | wanted |
 | Torex | XC6220B331MR | SOT-25 | wanted |
 | Holtek | HT7333-A | SOT-89 | wanted |
@@ -80,7 +80,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 |---|---|---|---|
 | Aerosemi | MT3608 | SOT-23-6 | done |
 | Texas Instruments | TPS61023DRL | SOT-563 | done |
-| Texas Instruments | TPS613222ADBV | SOT-23-5 | wanted |
+| Texas Instruments | TPS613222ADBV | SOT-23-5 | done |
 | Texas Instruments | TPS61200DRC | VSON-10 | wanted |
 | Texas Instruments | TPS61040DBV | SOT-23-5 | done |
 | Texas Instruments | LM2577S-ADJ | TO-263-5 | wanted |
@@ -110,11 +110,11 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 |---|---|---|---|
 | STMicroelectronics | USBLC6-2SC6 | SOT-23-6 | done |
 | Texas Instruments | TPS22918DBV | SOT-23-6 | done |
-| Texas Instruments | TPS22919DCK | SC-70-6 | wanted |
+| Texas Instruments | TPS22919DCK | SC-70-6 | done |
 | Texas Instruments | TPS2051CDBV | SOT-23-5 | done |
 | Texas Instruments | TPS2553DBV | SOT-23-6 | done |
 | Texas Instruments | LM66100DCK | SC-70-6 | done |
-| Texas Instruments | LM5050MK-1 | SOT-23-6 | wanted |
+| Texas Instruments | LM5050MK-1 | SOT-23-6 | done |
 | Texas Instruments | TPS259621DDA | HSOIC-8 | wanted |
 | Texas Instruments | TPS25940ARVC | WQFN-20 | wanted |
 | Texas Instruments | TPD2E2U06DRL | SOT-553 | wanted |
@@ -138,7 +138,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
 | Texas Instruments | TL431AIDBZ | SOT-23-3 | done |
-| Texas Instruments | TLV431AIDBV | SOT-23-5 | wanted |
+| Texas Instruments | TLV431AIDBV | SOT-23-5 | done |
 | Texas Instruments | REF3030AIDBZ | SOT-23-3 | done |
 | Texas Instruments | REF3033AIDBZ | SOT-23-3 | done |
 | Texas Instruments | REF5025AID | SOIC-8 | wanted |

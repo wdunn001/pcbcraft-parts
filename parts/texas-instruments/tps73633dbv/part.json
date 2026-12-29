@@ -1,0 +1,144 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TPS73633DBV",
+ "description": "Capacitor free LDO regulator, 3.3 V, 400 mA, reverse current protection",
+ "category": "power",
+ "aliases": [
+  "TPS73633DBVR",
+  "TPS73633DBVR1G4",
+  "TPS73633DBVRM3",
+  "TPS73633DBVT",
+  "TPS73633DBVTG4"
+ ],
+ "package": {
+  "name": "SOT-23-5 DBV",
+  "distributor_strings": [
+   "SOT-23-5",
+   "SOT23-5",
+   "SC-74A",
+   "DBV0005A"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 1.6,
+   "height": 1.45
+  },
+  "pitch": 0.95,
+  "pins": 5,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.9,
+  "width": 1.6,
+  "height": 1.45
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 1.7,
+  "supply_voltage_max": 5.5,
+  "voltage_out": 3.3,
+  "current_out_max": 0.4,
+  "topology": "linear",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "IN",
+     "GND"
+    ],
+    "value": "100 nF to 1 uF",
+    "rating": "ceramic",
+    "why": "recommended input bypass",
+    "page": 19,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "OUT",
+     "GND"
+    ],
+    "value": "optional, none needed for stability",
+    "rating": "ceramic",
+    "why": "output stability",
+    "page": 3,
+    "candidates": []
+   },
+   {
+    "id": "cnr",
+    "role": "noise reduction capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "NR",
+     "GND"
+    ],
+    "value": "10 nF",
+    "rating": "ceramic",
+    "why": "reduces output noise",
+    "page": 19,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps736.pdf",
+  "revision": "SBVS038X, revised May 2025",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    43,
+    44
+   ],
+   "application": [
+    19
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "EN can be tied to IN if unused.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 4, supply_voltage_max 4, voltage_out 1, current_out_max 4, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}
