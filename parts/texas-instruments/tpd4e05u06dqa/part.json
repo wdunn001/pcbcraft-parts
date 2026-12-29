@@ -1,0 +1,79 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TPD4E05U06DQA",
+ "description": "Four channel ESD protection for high speed data lines, 5.5 V working voltage",
+ "category": "power",
+ "aliases": [
+  "TPD4E05U06DQAR",
+  "TPD4E05U06DQARG4"
+ ],
+ "package": {
+  "name": "USON-10 DQA",
+  "distributor_strings": [
+   "USON-10",
+   "UFDFN-10",
+   "DQA0010A"
+  ],
+  "body": {
+   "length": 1.0,
+   "width": 2.5,
+   "height": 0.55
+  },
+  "pitch": 0.5,
+  "pins": 10,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "qfn",
+  "length": 1.0,
+  "width": 2.5,
+  "height": 0.55
+ },
+ "class": "diode",
+ "characteristics": {
+  "voltage_reverse_max": 5.5,
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "D1+",
+     "D1-",
+     "D2+",
+     "D2-"
+    ],
+    "text": "Place the device as close to the connector as possible.",
+    "page": 4
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf",
+  "revision": "SLVSBO7O, revised August 2024",
+  "pages": {
+   "pinout": [
+    4
+   ],
+   "package": [
+    28,
+    29
+   ],
+   "application": [
+    13
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Pins 6, 7, 9 and 10 allow straight-through routing and may float or connect to ground.",
+  "Datasheet pages for characteristics: voltage_reverse_max 6, temperature_min 6, temperature_max 6."
+ ]
+}

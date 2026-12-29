@@ -52,7 +52,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Texas Instruments | LMR14020SDDA | HSOIC-8 | done |
 | Texas Instruments | LM2596S-5.0 | TO-263-5 | done |
 | Texas Instruments | LM2576S-5.0 | TO-263-5 | done |
-| Texas Instruments | LM5164DDA | HSOIC-8 | wanted |
+| Texas Instruments | LM5164DDA | HSOIC-8 | done |
 | Texas Instruments | TPS62840DLC | VSON-8 | wanted |
 | Texas Instruments | LMR51430XDDC | SOT-23-6 | done |
 | Diodes Incorporated | AP63203WU-7 | TSOT-26 | done |
@@ -100,7 +100,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Texas Instruments | BQ24195RGE | VQFN-24 | wanted |
 | Texas Instruments | BQ25895RTW | WQFN-24 | wanted |
 | Analog Devices | LTC4054ES5-4.2 | TSOT-23-5 | blocked: maker site did not answer automated datasheet requests |
-| Texas Instruments | BQ29700DSE | WSON-6 | wanted |
+| Texas Instruments | BQ29700DSE | WSON-6 | done |
 | Fortune Semiconductor | DW01A | SOT-23-6 | done |
 | Fortune Semiconductor | FS8205A | TSSOP-8 | wanted |
 
@@ -118,7 +118,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Texas Instruments | TPS259621DDA | HSOIC-8 | wanted |
 | Texas Instruments | TPS25940ARVC | WQFN-20 | wanted |
 | Texas Instruments | TPD2E2U06DRL | SOT-553 | done |
-| Texas Instruments | TPD4E05U06DQA | USON-10 | wanted |
+| Texas Instruments | TPD4E05U06DQA | USON-10 | done |
 | Diodes Incorporated | AP2171WG-7 | SOT-25 | done |
 | Analog Devices | LTC4412ES6 | TSOT-23-6 | blocked: maker site did not answer automated datasheet requests |
 

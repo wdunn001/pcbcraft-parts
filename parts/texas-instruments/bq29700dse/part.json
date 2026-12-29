@@ -1,0 +1,193 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "BQ29700DSE",
+ "description": "Single cell Li-ion battery protector for external charge and discharge MOSFETs",
+ "category": "power",
+ "aliases": [
+  "BQ29700DSER",
+  "BQ29700DSET",
+  "BQ29700DSETG4"
+ ],
+ "package": {
+  "name": "WSON-6 DSE",
+  "distributor_strings": [
+   "WSON-6",
+   "SON-6",
+   "DSE0006A"
+  ],
+  "body": {
+   "length": 1.5,
+   "width": 1.5,
+   "height": 0.8
+  },
+  "pitch": 0.5,
+  "pins": 6,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "qfn",
+  "length": 1.5,
+  "width": 1.5,
+  "height": 0.8
+ },
+ "class": "ic",
+ "characteristics": {
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "r_bat",
+    "role": "BAT series resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 330,
+       "max": 330
+      }
+     }
+    },
+    "pins": [
+     "BAT",
+     "#cell_positive"
+    ],
+    "value": "330 ohm",
+    "rating": "1 percent",
+    "why": "filters and limits the supply pin",
+    "page": 19,
+    "candidates": []
+   },
+   {
+    "id": "c_bat",
+    "role": "BAT capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "BAT",
+     "VSS"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "supply filter",
+    "page": 19,
+    "candidates": []
+   },
+   {
+    "id": "r_v",
+    "role": "V- series resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 2200,
+       "max": 2200
+      }
+     }
+    },
+    "pins": [
+     "V-",
+     "#pack_negative"
+    ],
+    "value": "2.2 k",
+    "rating": "any",
+    "why": "pack negative sense",
+    "page": 19,
+    "candidates": []
+   },
+   {
+    "id": "q_dsg",
+    "role": "discharge MOSFET",
+    "prefix": "Q",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "transistor.mosfet",
+     "limits": {
+      "polarity": {
+       "values": [
+        "n"
+       ]
+      }
+     }
+    },
+    "pins": [
+     "DOUT",
+     "VSS",
+     "#mid"
+    ],
+    "value": "low on resistance n channel",
+    "rating": "set by the pack current",
+    "why": "cuts the discharge path",
+    "page": 19,
+    "candidates": []
+   },
+   {
+    "id": "q_chg",
+    "role": "charge MOSFET",
+    "prefix": "Q",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "transistor.mosfet",
+     "limits": {
+      "polarity": {
+       "values": [
+        "n"
+       ]
+      }
+     }
+    },
+    "pins": [
+     "COUT",
+     "#mid",
+     "#pack_negative"
+    ],
+    "value": "low on resistance n channel",
+    "rating": "set by the pack current",
+    "why": "cuts the charge path",
+    "page": 19,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/bq2970.pdf",
+  "revision": "SLUSBU9I, revised August 2024",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    32,
+    33
+   ],
+   "application": [
+    19
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "VSS connects to the cell negative terminal.",
+  "Protection thresholds differ between the part numbers of this family; this one is the 4.275 V overvoltage variant.",
+  "The two MOSFETs are in series with drains joined.",
+  "Datasheet pages for characteristics: temperature_min 4, temperature_max 4."
+ ]
+}

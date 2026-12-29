@@ -1,0 +1,277 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "LM5164DDA",
+ "description": "Synchronous step-down regulator, 6 to 100 V in, 1 A, adjustable output",
+ "category": "power",
+ "aliases": [
+  "LM5164DDAR",
+  "LM5164DDARG4",
+  "LM5164DDAT"
+ ],
+ "package": {
+  "name": "HSOIC-8 DDA",
+  "distributor_strings": [
+   "SOIC-8 EP",
+   "HSOIC-8",
+   "SO PowerPAD-8",
+   "DDA0008B"
+  ],
+  "body": {
+   "length": 4.9,
+   "width": 3.9,
+   "height": 1.7
+  },
+  "pitch": 1.27,
+  "pins": 9,
+  "exposed_pad": true
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 4.9,
+  "width": 3.9,
+  "height": 1.7
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 6,
+  "supply_voltage_max": 100,
+  "current_out_max": 1,
+  "topology": "buck",
+  "temperature_min": -40,
+  "temperature_max": 150
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "inductor",
+    "role": "output filter inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor"
+    },
+    "pins": [
+     "SW",
+     "#vout"
+    ],
+    "value": "68 uH for 12 V out at 300 kHz",
+    "rating": "saturation above the peak current limit",
+    "why": "output filter",
+    "page": 16,
+    "candidates": []
+   },
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2.2e-06
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "2.2 uF",
+    "rating": "above the highest input voltage",
+    "why": "input decoupling",
+    "page": 16,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 4.7e-05
+      }
+     }
+    },
+    "pins": [
+     "#vout",
+     "GND"
+    ],
+    "value": "47 uF",
+    "rating": "ceramic",
+    "why": "output filter",
+    "page": 16,
+    "candidates": []
+   },
+   {
+    "id": "cbst",
+    "role": "bootstrap capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "BST",
+     "SW"
+    ],
+    "value": "2.2 nF",
+    "rating": "ceramic",
+    "why": "high side gate drive supply",
+    "page": 16,
+    "candidates": []
+   },
+   {
+    "id": "r_on",
+    "role": "on time resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "RON",
+     "GND"
+    ],
+    "value": "100 k for 300 kHz",
+    "rating": "1 percent",
+    "why": "sets the switching frequency",
+    "page": 16,
+    "candidates": []
+   },
+   {
+    "id": "r_top",
+    "role": "feedback top resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "#vout",
+     "FB"
+    ],
+    "value": "453 k for 12 V",
+    "rating": "1 percent",
+    "why": "sets the output",
+    "page": 16,
+    "candidates": []
+   },
+   {
+    "id": "r_bottom",
+    "role": "feedback bottom resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "FB",
+     "GND"
+    ],
+    "value": "49.9 k",
+    "rating": "1 percent",
+    "why": "lower half of the divider",
+    "page": 16,
+    "candidates": []
+   },
+   {
+    "id": "r_a",
+    "role": "ripple injection resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "SW",
+     "#ripple"
+    ],
+    "value": "453 k",
+    "rating": "1 percent",
+    "why": "ripple injection network",
+    "page": 16,
+    "candidates": []
+   },
+   {
+    "id": "c_a",
+    "role": "ripple injection capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "#ripple",
+     "#vout"
+    ],
+    "value": "3.3 nF",
+    "rating": "ceramic",
+    "why": "ripple injection network",
+    "page": 16,
+    "candidates": []
+   },
+   {
+    "id": "c_b",
+    "role": "ripple coupling capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "#ripple",
+     "FB"
+    ],
+    "value": "56 pF",
+    "rating": "ceramic",
+    "why": "couples the ripple to the feedback pin",
+    "page": 16,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/lm5164.pdf",
+  "revision": "SNVSAU4D, revised February 2026",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    28,
+    29
+   ],
+   "application": [
+    16
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Values are the 48 V to 12 V, 1 A, 300 kHz example.",
+  "EN/UVLO may be tied to VIN or set by a divider.",
+  "Connect the thermal pad to ground.",
+  "The thermal pad is drawn at the solder mask opening size; the datasheet metal under mask is larger.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 4, supply_voltage_max 4, current_out_max 4, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}
