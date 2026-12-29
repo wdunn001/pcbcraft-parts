@@ -3,7 +3,7 @@
 USB-UART bridges, USB hubs, CAN, RS-485 and RS-232, Ethernet, level shifters, I2C expanders, ESD arrays and isolators.
 Within each group the most used parts come first. The package of a `wanted` row is the intended variant and is confirmed against the datasheet when the part is derived.
 
-Total 90, done 50, blocked 1, wanted 39.
+Total 90, done 51, blocked 1, wanted 38.
 
 ## USB-UART bridges
 
@@ -44,7 +44,7 @@ Total 90, done 50, blocked 1, wanted 39.
 | NXP | TJA1051T/3 | SOIC-8 | wanted |
 | Microchip | MCP2551-I/SN | SOIC-8 | done |
 | Microchip | MCP2562FD-E/SN | SOIC-8 | done |
-| Microchip | MCP2515-I/SO | SOIC-18 | wanted |
+| Microchip | MCP2515-I/SO | SOIC-18 | done |
 | Microchip | MCP2518FDT-E/SL | SOIC-14 | wanted |
 
 ## RS-485 and RS-232

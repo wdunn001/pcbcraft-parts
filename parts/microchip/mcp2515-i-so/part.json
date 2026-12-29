@@ -1,0 +1,156 @@
+{
+  "manufacturer": "Microchip",
+  "part_number": "MCP2515-I/SO",
+  "description": "Stand alone CAN controller with SPI interface",
+  "category": "interfaces",
+  "aliases": [
+    "MCP2515T-I/SO"
+  ],
+  "package": {
+    "name": "SOIC-18 wide",
+    "distributor_strings": [
+      "SOIC-18W",
+      "18-SOIC (0.295\", 7.50mm Width)"
+    ],
+    "body": {
+      "length": 11.55,
+      "width": 7.5,
+      "height": 2.65
+    },
+    "pitch": 1.27,
+    "pins": 18,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 11.55,
+    "width": 7.5,
+    "height": 2.65
+  },
+  "class": "ic.interface",
+  "characteristics": {
+    "protocol": "CAN",
+    "isolated": false,
+    "supply_voltage_min": 2.7,
+    "supply_voltage_max": 5.5,
+    "temperature_min": -40,
+    "temperature_max": 85
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "y1",
+        "role": "crystal",
+        "prefix": "Y",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "crystal",
+          "limits": {}
+        },
+        "pins": [
+          "OSC1",
+          "OSC2"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "oscillator crystal, parallel cut; an external clock on OSC1 may be used instead",
+        "page": 56,
+        "candidates": []
+      },
+      {
+        "id": "c_osc1",
+        "role": "load capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "OSC1",
+          "VSS"
+        ],
+        "value": "22 pF",
+        "rating": "",
+        "why": "crystal load capacitor; 22 pF was tested with an 8 MHz crystal, confirm against the crystal chosen",
+        "page": 56,
+        "candidates": []
+      },
+      {
+        "id": "c_osc2",
+        "role": "load capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "OSC2",
+          "VSS"
+        ],
+        "value": "22 pF",
+        "rating": "",
+        "why": "crystal load capacitor; 22 pF was tested with an 8 MHz crystal, confirm against the crystal chosen",
+        "page": 56,
+        "candidates": []
+      },
+      {
+        "id": "c_vcc",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VDD",
+          "VSS"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "supply bypass; the datasheet text read gives no value",
+        "page": 0,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/MCP2515-Stand-Alone-CAN-Controller-with-SPI-20001801J.pdf",
+    "revision": "DS20001801J",
+    "pages": {
+      "pinout": [
+        4
+      ],
+      "package": [
+        82,
+        83
+      ],
+      "application": [
+        56
+      ],
+      "characteristics": [
+        1
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing C04-2051.",
+    "Body length and width are the outline drawing nominal or mid values; height is the stated maximum.",
+    "supply_voltage_min is 2.7 V, from datasheet page 1.",
+    "supply_voltage_max is 5.5 V, from datasheet page 1.",
+    "temperature_min is -40 degC, from datasheet page 1.",
+    "temperature_max is 85 degC, from datasheet page 1."
+  ]
+}
