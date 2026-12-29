@@ -3,7 +3,7 @@
 USB-UART bridges, USB hubs, CAN, RS-485 and RS-232, Ethernet, level shifters, I2C expanders, ESD arrays and isolators.
 Within each group the most used parts come first. The package of a `wanted` row is the intended variant and is confirmed against the datasheet when the part is derived.
 
-Total 90, done 49, blocked 1, wanted 40.
+Total 90, done 50, blocked 1, wanted 39.
 
 ## USB-UART bridges
 
@@ -103,7 +103,7 @@ Total 90, done 49, blocked 1, wanted 40.
 | Texas Instruments | PCA9555PWR | TSSOP-24 | done |
 | Texas Instruments | TCA6408APWR | TSSOP-16 | done |
 | Texas Instruments | TCA9546APWR | TSSOP-16 | done |
-| Microchip | MCP23017-E/SS | SSOP-28 | wanted |
+| Microchip | MCP23017-E/SS | SSOP-28 | done |
 | Microchip | MCP23008-E/SS | SSOP-20 | wanted |
 | NXP | PCA9685PW | TSSOP-28 | wanted |
 | Texas Instruments | P82B96DR | SOIC-8 | done |
