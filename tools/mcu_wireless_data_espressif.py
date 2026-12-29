@@ -174,3 +174,12 @@ module("ESP32-WROVER-E", "esp32-wrover-e_esp32-wrover-ie_datasheet_en.pdf", "v2.
        6.22, {"pinout": [11, 12], "package": [41, 45], "application": [40], "supply": 2}, "22uF",
        aliases=["ESP32-WROVER-E-" + s for s in "N4R2 N8R2 N16R2 N4R8 N8R8 N16R8".split()],
        extra=[{"kind": "other", "pins": ["IO12"], "text": "IO12 must be low while the module powers on.", "page": 40}])
+
+H2M_PINS = """1,2,11,14,36-53 GND P; 3 3V3 P; 4,7,17,28,29,32-35 NC N; 5 IO2 B; 6 IO3 B; 8 EN I; 9 IO0 B; 10 IO1 B
+12 IO13 B; 13 IO14 B; 15 VBAT P; 16 IO12 B; 18 IO4 B; 19 IO5 B; 20 IO10 B; 21 IO11 B; 22 IO8 B; 23 IO9 B
+24 IO22 B; 25 IO25 B; 26 IO26 B; 27 IO27 B; 30 RXD0 B; 31 TXD0 B"""
+module("ESP32-H2-MINI-1", "esp32-h2-mini-1_mini-1u_datasheet_en.pdf", "v1.6", 16.6, 13.2, 2.4, 0.8,
+       "ESP32-H2", "Bluetooth LE, Zigbee and Thread", H2M_PINS, 53, lga_c_full(),
+       5.4, {"pinout": [9, 10], "package": [35, 38], "application": [34], "supply": 10}, "10uF", ["IO8"],
+       aliases=["ESP32-H2-MINI-1-H2S", "ESP32-H2-MINI-1-H4S"],
+       notes=[EPAD_NOTE, "VBAT is connected to the module 3V3 supply by default."])

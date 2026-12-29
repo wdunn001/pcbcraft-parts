@@ -30,7 +30,7 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | Espressif | ESP32-WROVER-E | SMD module, 38 pads + ground | done |
 | Espressif | ESP32-S2-MINI-1 | SMD module, LGA | wanted |
 | Espressif | ESP32-S2-WROOM | SMD module | wanted |
-| Espressif | ESP32-H2-MINI-1 | SMD module, LGA | wanted |
+| Espressif | ESP32-H2-MINI-1 | SMD module, LGA | done |
 | Espressif | ESP32-PICO-MINI-02 | SMD module, LGA | wanted |
 | Espressif | ESP32-C6 | QFN-40 | wanted |
 | Espressif | ESP32-D0WD-V3 | QFN-48 | wanted |
