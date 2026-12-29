@@ -50,7 +50,7 @@
      "class": "capacitor",
      "limits": {
       "capacitance": {
-       "min": 1e-07
+       "min": 1e-08
       }
      }
     },
@@ -58,7 +58,7 @@
      "V+",
      "GND"
     ],
-    "value": "100 nF",
+    "value": "10 nF",
     "rating": "ceramic",
     "why": "supply decoupling",
     "page": 20,

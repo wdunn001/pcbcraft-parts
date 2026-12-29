@@ -45,18 +45,13 @@
     "quantity": 1,
     "required": true,
     "requirement": {
-     "class": "capacitor",
-     "limits": {
-      "capacitance": {
-       "min": 1e-07
-      }
-     }
+     "class": "capacitor"
     },
     "pins": [
      "VCC",
      "GND"
     ],
-    "value": "100 nF",
+    "value": "",
     "rating": "ceramic",
     "why": "supply decoupling",
     "page": 20,
@@ -133,6 +128,7 @@
  },
  "state": "generated",
  "notes": [
-  "Supply limits differ between versions."
+  "Supply limits differ between versions.",
+  "A capacitor value was not found in this datasheet, so the position has none."
  ]
 }

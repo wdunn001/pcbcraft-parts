@@ -135,7 +135,5 @@
   "generator": "pcbcraft-parts sensing-analog generator"
  },
  "state": "generated",
- "notes": [
-  "Capacitor values follow the sister part AMC1301; confirm in the power supply section."
- ]
+ "notes": []
 }

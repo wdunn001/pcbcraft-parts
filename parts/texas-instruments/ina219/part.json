@@ -104,49 +104,6 @@
     "why": "one pair per bus; leave out if the bus already has them",
     "page": 27,
     "candidates": []
-   },
-   {
-    "id": "rfilter",
-    "role": "input filter resistors",
-    "prefix": "R",
-    "quantity": 2,
-    "required": false,
-    "requirement": {
-     "class": "resistor",
-     "limits": {
-      "resistance": {
-       "max": 10
-      }
-     }
-    },
-    "pins": [
-     "IN+",
-     "IN-"
-    ],
-    "value": "10 ohm or less",
-    "rating": "matched",
-    "why": "optional filter for noise near the sampling rate",
-    "page": 25,
-    "candidates": []
-   },
-   {
-    "id": "cfilter",
-    "role": "input filter capacitor",
-    "prefix": "C",
-    "quantity": 1,
-    "required": false,
-    "requirement": {
-     "class": "capacitor"
-    },
-    "pins": [
-     "IN+",
-     "IN-"
-    ],
-    "value": "0.1 uF to 1 uF",
-    "rating": "ceramic",
-    "why": "optional filter",
-    "page": 25,
-    "candidates": []
    }
   ]
  },
@@ -201,6 +158,6 @@
  "state": "generated",
  "notes": [
   "The SOT-23-8 (DCN) package is not covered; the datasheet has no land pattern drawing for it.",
-  "The 10 ohm filter limit follows the other monitors of this family; check the filtering section before use."
+  "Input filter values were not read, so no filter position is listed."
  ]
 }
