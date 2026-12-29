@@ -23,101 +23,233 @@
   },
   "pitch": 0.95,
   "pins": 6,
-  "exposed_pad": null
+  "exposed_pad": false
  },
  "model_3d": {
-  "type": "gullwing",
-  "body_length": 2.9,
-  "body_width": 1.6,
-  "body_height": 1.1,
-  "pitch": 0.95,
-  "standoff": 0.05,
-  "lead_span": 2.8,
-  "lead_width": 0.4,
-  "lead_length": 0.45,
-  "pins": 6
+  "type": "sot",
+  "length": 2.9,
+  "width": 1.6,
+  "height": 1.1
  },
- "design": {
-  "required_parts": [
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 4.5,
+  "supply_voltage_max": 17,
+  "current_out_max": 2,
+  "topology": "buck",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
    {
-    "role": "inductor",
-    "value": "2.2 uH minimum for outputs below about 2 V",
-    "rating": "saturation above peak current",
+    "id": "inductor",
+    "role": "output filter inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 2.2e-06
+      }
+     }
+    },
     "pins": [
-     2
+     "SW",
+     "#vout"
     ],
-    "why": "output filter; read the table in the datasheet for higher outputs",
-    "page": 13
+    "value": "2.2 uH for outputs up to 1.5 V",
+    "rating": "saturation above the peak current",
+    "why": "output filter",
+    "page": 13,
+    "candidates": []
    },
    {
+    "id": "bootstrap",
     "role": "bootstrap capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VBST",
+     "SW"
+    ],
     "value": "100 nF",
     "rating": "ceramic",
-    "pins": [
-     6,
-     2
-    ],
-    "why": "high side gate drive supply",
-    "page": 12
+    "why": "supplies the high side gate driver",
+    "page": 12,
+    "candidates": []
    },
    {
+    "id": "cin",
     "role": "input capacitor",
-    "value": "10 uF, two used in the reference design",
-    "rating": "ceramic, above maximum VIN",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-05
+      }
+     }
+    },
     "pins": [
-     3,
-     1
+     "VIN",
+     "GND"
     ],
+    "value": "10 uF, two in the reference design",
+    "rating": "ceramic, above the maximum input voltage",
     "why": "input decoupling",
-    "page": 12
+    "page": 12,
+    "candidates": []
    },
    {
+    "id": "cout",
     "role": "output capacitor",
-    "value": "2 x 22 uF",
-    "rating": "ceramic, 20 to 68 uF total",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2e-05,
+       "max": 6.8e-05
+      }
+     }
+    },
     "pins": [
-     1
+     "#vout",
+     "GND"
     ],
+    "value": "22 uF, two, 20 to 68 uF total",
+    "rating": "ceramic",
     "why": "output filter",
-    "page": 13
+    "page": 13,
+    "candidates": []
    },
    {
+    "id": "r_top",
     "role": "feedback top resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "#vout",
+     "VFB"
+    ],
     "value": "3.09 k for 1 V, 5.76 k for 1.2 V, 9.53 k for 1.5 V",
-    "rating": "1 percent",
-    "pins": [
-     4
-    ],
-    "why": "output to VFB; VOUT = 0.768 x (1 + R1/R2)",
-    "page": 13
+    "rating": "1 percent or better",
+    "why": "sets the output: VOUT = 0.768 x (1 + R1/R2)",
+    "page": 13,
+    "candidates": []
    },
    {
+    "id": "r_bottom",
     "role": "feedback bottom resistor",
-    "value": "10 k",
-    "rating": "1 percent",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 10000,
+       "max": 10000
+      }
+     }
+    },
     "pins": [
-     4,
-     1
+     "VFB",
+     "GND"
     ],
-    "why": "VFB to ground",
-    "page": 13
+    "value": "10 k",
+    "rating": "1 percent or better",
+    "why": "lower half of the divider",
+    "page": 13,
+    "candidates": []
    },
    {
-    "role": "enable resistor",
+    "id": "r_en",
+    "role": "enable series resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "EN",
+     "#enable"
+    ],
     "value": "10 k",
     "rating": "any",
-    "pins": [
-     5
-    ],
-    "why": "series resistor as drawn in the reference design",
-    "page": 12
+    "why": "drawn in the reference design",
+    "page": 12,
+    "candidates": []
    }
-  ],
+  ]
+ },
+ "design": {
   "rules": [
-   "Place the input capacitor at VIN and GND with the shortest possible loop.",
-   "Keep the switch node copper small and away from the feedback trace.",
-   "Route feedback to the output capacitor and join divider ground to the ground pin at one point.",
-   "Use wide copper for VIN, SW and GND."
+   {
+    "kind": "near",
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "text": "Place the input capacitor and output capacitor as close to the device as possible.",
+    "page": 17
+   },
+   {
+    "kind": "other",
+    "pins": [
+     "SW"
+    ],
+    "text": "Keep the switch node trace short and wide and do not let switching current flow under the device.",
+    "page": 17
+   },
+   {
+    "kind": "kelvin",
+    "pins": [
+     "VFB",
+     "GND"
+    ],
+    "text": "Make a Kelvin connection to the ground pin for the feedback path and use a separate output trace for the upper feedback resistor.",
+    "page": 17
+   },
+   {
+    "kind": "other",
+    "pins": [
+     "VFB"
+    ],
+    "text": "Keep the feedback node small and away from the switching trace, preferably with a ground shield.",
+    "page": 17
+   },
+   {
+    "kind": "track_width",
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "text": "Make the input and ground traces as wide as possible.",
+    "page": 17
+   }
   ]
  },
  "source": {
@@ -141,6 +273,8 @@
  },
  "state": "generated",
  "notes": [
-  "Resistor and inductor rows for higher output voltages were not transcribed; take them from the recommended values table."
+  "Temperature limits are junction temperature.",
+  "Resistor and inductor rows for outputs above 1.5 V were not transcribed.",
+  "Datasheet pages for characteristics: supply_voltage_min 4, supply_voltage_max 4, current_out_max 1, topology 1, temperature_min 4, temperature_max 4."
  ]
 }

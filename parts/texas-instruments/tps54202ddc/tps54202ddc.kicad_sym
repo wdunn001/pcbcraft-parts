@@ -4,7 +4,7 @@
     (property "Value" "TPS54202DDC" (at -6.35 -6.35 0) (effects (font (size 1.27 1.27))))
     (property "Footprint" "sot-23-6-ddc" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps54202.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
-    (property "Description" "Synchronous step-down regulator, up to 28 V in, 2 A, 500 kHz, adjustable 0.596 V reference" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Description" "Synchronous step-down regulator, 4.5 to 28 V in, 2 A, 500 kHz, adjustable 0.596 V reference" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (symbol "TPS54202DDC_0_1" (rectangle (start -6.35 5.08) (end 6.35 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))
     (symbol "TPS54202DDC_1_1"
       (pin power_in line (at -8.89 2.54 0) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))

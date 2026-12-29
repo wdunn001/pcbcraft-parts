@@ -3,6 +3,30 @@
 import json, pathlib, re, sys
 
 root = pathlib.Path(__file__).resolve().parent.parent
+MODELS = {"sot", "soic", "qfp", "qfn", "dip", "module"}
+KINDS = {"near", "kelvin", "matched", "keep_out", "track_width", "other"}
+
+
+def class_keys(name):
+    keys = {}
+    while name:
+        data = json.loads((root / "classes" / f"{name}.json").read_text())
+        keys.update({c["key"]: c for c in data["characteristics"]})
+        name = data.get("parent")
+    return keys
+
+
+def typed(spec, value):
+    kind = spec["type"]
+    if kind == "number":
+        return isinstance(value, (int, float)) and not isinstance(value, bool)
+    if kind == "integer":
+        return isinstance(value, int) and not isinstance(value, bool)
+    if kind == "boolean":
+        return isinstance(value, bool)
+    if kind == "enum":
+        return value in spec["values"]
+    return isinstance(value, str)
 
 
 def sexpr(text):
@@ -55,9 +79,11 @@ def check(folder):
     if set(pins) != nums:
         errs.append(f"pins {sorted(set(pins) - nums)} / pads {sorted(nums - set(pins))} unmatched")
     pkg = rec["package"]
-    want = pkg["pins"] + (1 if pkg["exposed_pad"] else 0)
+    want = pkg["pins"]
     if len(nums) != want or sorted(map(int, nums)) != list(range(1, want + 1)):
         errs.append(f"expected pads 1..{want}, got {len(nums)}")
+    if not isinstance(pkg["exposed_pad"], bool):
+        errs.append("exposed_pad must be true or false")
     body = pkg["body"]
     for key, hi in (("length", 30), ("width", 30), ("height", 20)):
         if not 0.3 <= body[key] <= hi:
@@ -70,11 +96,38 @@ def check(folder):
             gy = abs(a[2] - b[2]) - (a[4] + b[4]) / 2
             if a[0] != b[0] and max(gx, gy) < 0.09:
                 errs.append(f"pads {a[0]} and {b[0]} closer than 0.09 mm")
-    for r in rec["design"]["required_parts"]:
-        if not r.get("page") or not r.get("value"):
-            errs.append("required part without value or page")
-        if not set(str(x) for x in r["pins"]) <= nums:
-            errs.append(f"required part {r['role']} names unknown pin")
+    model = rec["model_3d"]
+    if set(model) != {"type", "length", "width", "height"} or model["type"] not in MODELS:
+        errs.append("model_3d keys or type")
+    keys = class_keys(rec["class"])
+    for key, value in rec["characteristics"].items():
+        spec = keys.get(key)
+        if spec is None:
+            errs.append(f"characteristic {key} not in class")
+        elif not typed(spec, value):
+            errs.append(f"characteristic {key} has wrong type or value {value!r}")
+    names = {get(p, "name")[1] for p in walk(sym, "pin")}
+
+    def known(pin):
+        return pin in names or pin.startswith("#")
+
+    ids = [p["id"] for p in rec["structure"]["positions"]]
+    if len(ids) != len(set(ids)):
+        errs.append("duplicate position id")
+    for pos in rec["structure"]["positions"]:
+        if not isinstance(pos["page"], int) or pos["page"] < 1:
+            errs.append(f"position {pos['id']} without page")
+        for pin in pos["pins"]:
+            if not known(pin):
+                errs.append(f"position {pos['id']} names unknown pin {pin}")
+        req = pos["requirement"]
+        allowed = class_keys(req["class"])
+        for key in req.get("limits", {}):
+            if key not in allowed:
+                errs.append(f"position {pos['id']} limit {key} not in class {req['class']}")
+    for rule in rec["design"]["rules"]:
+        if rule["kind"] not in KINDS or not rule.get("page") or not all(map(known, rule["pins"])):
+            errs.append(f"bad rule: {rule['text']}")
     src = rec["source"]
     if not src["datasheet_url"].startswith("https://") or not src["pages"]:
         errs.append("source incomplete")

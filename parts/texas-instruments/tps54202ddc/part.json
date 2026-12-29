@@ -1,7 +1,7 @@
 {
  "manufacturer": "Texas Instruments",
  "part_number": "TPS54202DDC",
- "description": "Synchronous step-down regulator, up to 28 V in, 2 A, 500 kHz, adjustable 0.596 V reference",
+ "description": "Synchronous step-down regulator, 4.5 to 28 V in, 2 A, 500 kHz, adjustable 0.596 V reference",
  "category": "power",
  "aliases": [
   "TPS54202DDCR",
@@ -23,113 +23,278 @@
   },
   "pitch": 0.95,
   "pins": 6,
-  "exposed_pad": null
+  "exposed_pad": false
  },
  "model_3d": {
-  "type": "gullwing",
-  "body_length": 2.9,
-  "body_width": 1.6,
-  "body_height": 1.1,
-  "pitch": 0.95,
-  "standoff": 0.05,
-  "lead_span": 2.8,
-  "lead_width": 0.4,
-  "lead_length": 0.45,
-  "pins": 6
+  "type": "sot",
+  "length": 2.9,
+  "width": 1.6,
+  "height": 1.1
  },
- "design": {
-  "required_parts": [
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 4.5,
+  "supply_voltage_max": 28,
+  "current_out_max": 2,
+  "topology": "buck",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
    {
-    "role": "inductor",
-    "value": "15 uH (5 V out, 2 A)",
-    "rating": "saturation above peak current",
+    "id": "inductor",
+    "role": "output filter inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 1.5e-05
+      }
+     }
+    },
     "pins": [
-     2
+     "SW",
+     "#vout"
     ],
+    "value": "15 uH for 5 V out",
+    "rating": "saturation above the peak current",
     "why": "output filter",
-    "page": 15
+    "page": 15,
+    "candidates": []
    },
    {
+    "id": "bootstrap",
     "role": "bootstrap capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "BOOT",
+     "SW"
+    ],
     "value": "100 nF",
     "rating": "ceramic",
-    "pins": [
-     6,
-     2
-    ],
-    "why": "high side gate drive supply",
-    "page": 14
+    "why": "supplies the high side gate driver",
+    "page": 14,
+    "candidates": []
    },
    {
+    "id": "cin",
     "role": "input capacitor",
-    "value": "10 uF plus 100 nF",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "10 uF",
     "rating": "ceramic, 35 V in the reference design",
-    "pins": [
-     3,
-     1
-    ],
     "why": "input decoupling",
-    "page": 14
+    "page": 14,
+    "candidates": []
    },
    {
-    "role": "output capacitor",
-    "value": "2 x 22 uF",
+    "id": "cin_hf",
+    "role": "high frequency input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "100 nF",
     "rating": "ceramic",
+    "why": "high frequency filtering",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 2,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
     "pins": [
-     1
+     "#vout",
+     "GND"
     ],
+    "value": "22 uF, two",
+    "rating": "ceramic",
     "why": "output filter",
-    "page": 13
+    "page": 13,
+    "candidates": []
    },
    {
+    "id": "r_top",
     "role": "feedback top resistor",
-    "value": "100 k",
-    "rating": "1 percent",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
     "pins": [
-     4
+     "#vout",
+     "FB"
     ],
-    "why": "output to FB (5 V out)",
-    "page": 14
+    "value": "100 k for 5 V",
+    "rating": "1 percent",
+    "why": "sets the output: VOUT = 0.596 x (R2/R3 + 1)",
+    "page": 14,
+    "candidates": []
    },
    {
+    "id": "r_bottom",
     "role": "feedback bottom resistor",
-    "value": "13.3 k",
-    "rating": "1 percent",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
     "pins": [
-     4,
-     1
+     "FB",
+     "GND"
     ],
-    "why": "FB to ground",
-    "page": 14
+    "value": "13.3 k for 5 V",
+    "rating": "1 percent",
+    "why": "lower half of the divider",
+    "page": 14,
+    "candidates": []
    },
    {
+    "id": "cff",
     "role": "feedforward capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "#vout",
+     "FB"
+    ],
     "value": "75 pF",
     "rating": "ceramic",
-    "pins": [
-     4
-    ],
-    "why": "across the top feedback resistor",
-    "page": 13
+    "why": "across the top feedback resistor in the reference design",
+    "page": 13,
+    "candidates": []
    },
    {
-    "role": "enable divider",
-    "value": "511 k from VIN, 105 k to ground; optional",
-    "rating": "1 percent",
+    "id": "r_uv_top",
+    "role": "undervoltage lockout top resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
     "pins": [
-     5,
-     3,
-     1
+     "VIN",
+     "EN"
     ],
-    "why": "undervoltage lockout; leave EN floating to enable",
-    "page": 13
+    "value": "511 k",
+    "rating": "1 percent",
+    "why": "sets the lockout thresholds; EN may float",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "r_uv_bottom",
+    "role": "undervoltage lockout bottom resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "EN",
+     "GND"
+    ],
+    "value": "105 k",
+    "rating": "1 percent",
+    "why": "sets the lockout thresholds",
+    "page": 13,
+    "candidates": []
    }
-  ],
+  ]
+ },
+ "design": {
   "rules": [
-   "Place the input capacitor at VIN and GND with the shortest possible loop.",
-   "Keep the switch node copper small and away from the feedback trace.",
-   "Route feedback to the output capacitor and join divider ground to the ground pin at one point.",
-   "Use wide copper for VIN, SW and GND."
+   {
+    "kind": "near",
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "text": "Place the input capacitor and output capacitor as close to the device as possible.",
+    "page": 20
+   },
+   {
+    "kind": "other",
+    "pins": [
+     "SW"
+    ],
+    "text": "Keep the switch node trace short and wide and do not let switching current flow under the device.",
+    "page": 20
+   },
+   {
+    "kind": "kelvin",
+    "pins": [
+     "FB",
+     "GND"
+    ],
+    "text": "Make a Kelvin connection to the ground pin for the feedback path and use a separate output trace for the upper feedback resistor.",
+    "page": 20
+   },
+   {
+    "kind": "other",
+    "pins": [
+     "FB"
+    ],
+    "text": "Keep the feedback node small and away from the switching trace, preferably with a ground shield.",
+    "page": 20
+   },
+   {
+    "kind": "track_width",
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "text": "Make the input and ground traces as wide as possible.",
+    "page": 20
+   }
   ]
  },
  "source": {
@@ -152,5 +317,8 @@
   "generator": "power batch script, values transcribed from the datasheet"
  },
  "state": "generated",
- "notes": []
+ "notes": [
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 4, supply_voltage_max 4, current_out_max 1, topology 1, temperature_min 4, temperature_max 4."
+ ]
 }
