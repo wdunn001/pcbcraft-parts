@@ -1,0 +1,628 @@
+{
+ "manufacturer": "Espressif",
+ "part_number": "ESP32-C6",
+ "description": "Wireless microcontroller, QFN-40",
+ "category": "mcu-wireless",
+ "aliases": [],
+ "package": {
+  "name": "QFN-40 5x5 mm",
+  "distributor_strings": [
+   "QFN-40",
+   "QFN-40 (5x5)",
+   "40-VFQFN Exposed Pad"
+  ],
+  "body": {
+   "length": 5,
+   "width": 5,
+   "height": 0.9
+  },
+  "pitch": 0.4,
+  "pins": 41,
+  "exposed_pad": true
+ },
+ "model_3d": {
+  "type": "qfn",
+  "length": 5,
+  "width": 5,
+  "height": 0.9
+ },
+ "class": "ic.microcontroller",
+ "characteristics": {
+  "ram": 524288,
+  "clock_max": 160000000.0,
+  "supply_voltage_min": 3.0,
+  "supply_voltage_max": 3.6
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "r-en",
+    "role": "enable pull-up",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 10000,
+       "max": 10000
+      }
+     }
+    },
+    "pins": [
+     "CHIP_PU",
+     "#vdd33"
+    ],
+    "value": "10k",
+    "rating": "",
+    "why": "delays enable until the supply is stable",
+    "page": 10,
+    "candidates": []
+   },
+   {
+    "id": "c-en",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06,
+       "max": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "CHIP_PU",
+     "GND"
+    ],
+    "value": "1uF",
+    "rating": "",
+    "why": "delays enable until the supply is stable",
+    "page": 10,
+    "candidates": []
+   },
+   {
+    "id": "y1",
+    "role": "crystal",
+    "prefix": "Y",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "crystal",
+     "limits": {
+      "frequency": {
+       "min": 40000000.0,
+       "max": 40000000.0
+      }
+     }
+    },
+    "pins": [
+     "XTAL_P",
+     "XTAL_N"
+    ],
+    "value": "40 MHz, 10 ppm",
+    "rating": "+-10 ppm",
+    "why": "main clock; the firmware needs 40 MHz",
+    "page": 11,
+    "candidates": []
+   },
+   {
+    "id": "l-xtal",
+    "role": "crystal series inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 2.4e-08,
+       "max": 2.4e-08
+      }
+     }
+    },
+    "pins": [
+     "XTAL_P",
+     "#xtal_in"
+    ],
+    "value": "24nH",
+    "rating": "",
+    "why": "reduces crystal harmonics in the radio; tune on the board",
+    "page": 11,
+    "candidates": []
+   },
+   {
+    "id": "c-xin",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {}
+    },
+    "pins": [
+     "#xtal_in",
+     "GND"
+    ],
+    "value": "value depends on the crystal load capacitance",
+    "rating": "",
+    "why": "crystal load",
+    "page": 11,
+    "candidates": []
+   },
+   {
+    "id": "c-xout",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {}
+    },
+    "pins": [
+     "XTAL_N",
+     "GND"
+    ],
+    "value": "value depends on the crystal load capacitance",
+    "rating": "",
+    "why": "crystal load",
+    "page": 11,
+    "candidates": []
+   },
+   {
+    "id": "l-rf",
+    "role": "antenna match inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {}
+    },
+    "pins": [
+     "ANT",
+     "#antenna"
+    ],
+    "value": "tune on the board",
+    "rating": "",
+    "why": "matches the radio to a 50 ohm antenna",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "c-rf-chip",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {}
+    },
+    "pins": [
+     "ANT",
+     "GND"
+    ],
+    "value": "tune on the board",
+    "rating": "",
+    "why": "antenna match, chip side",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "c-rf-ant",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {}
+    },
+    "pins": [
+     "#antenna",
+     "GND"
+    ],
+    "value": "tune on the board",
+    "rating": "",
+    "why": "antenna match, antenna side",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "r-txd",
+    "role": "UART series resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 499,
+       "max": 499
+      }
+     }
+    },
+    "pins": [
+     "U0TXD",
+     "#uart_tx"
+    ],
+    "value": "499",
+    "rating": "",
+    "why": "suppresses harmonics on the serial output",
+    "page": 15,
+    "candidates": []
+   },
+   {
+    "id": "c-vdda",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06,
+       "max": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "VDDA1",
+     "GND"
+    ],
+    "value": "1uF",
+    "rating": "",
+    "why": "analog supply",
+    "page": 7,
+    "candidates": []
+   },
+   {
+    "id": "c-vdda-hf",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-08,
+       "max": 1e-08
+      }
+     }
+    },
+    "pins": [
+     "VDDA1",
+     "GND"
+    ],
+    "value": "10nF",
+    "rating": "",
+    "why": "analog supply",
+    "page": 7,
+    "candidates": []
+   },
+   {
+    "id": "l-pa",
+    "role": "radio supply filter inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 2e-09,
+       "max": 2e-09
+      }
+     }
+    },
+    "pins": [
+     "#vdd33",
+     "VDDA3P3"
+    ],
+    "value": "2.0nH",
+    "rating": "500 mA",
+    "why": "filters the radio supply",
+    "page": 7,
+    "candidates": []
+   },
+   {
+    "id": "c-pa-bulk",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-05,
+       "max": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "#vdd33",
+     "GND"
+    ],
+    "value": "10uF",
+    "rating": "",
+    "why": "supply for transmit current peaks",
+    "page": 7,
+    "candidates": []
+   },
+   {
+    "id": "c-pa-in",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06,
+       "max": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "#vdd33",
+     "GND"
+    ],
+    "value": "1uF",
+    "rating": "",
+    "why": "radio supply filter input",
+    "page": 7,
+    "candidates": []
+   },
+   {
+    "id": "c-pa-in-hf",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "#vdd33",
+     "GND"
+    ],
+    "value": "0.1uF",
+    "rating": "",
+    "why": "radio supply filter input",
+    "page": 7,
+    "candidates": []
+   },
+   {
+    "id": "c-pa-out",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VDDA3P3",
+     "GND"
+    ],
+    "value": "0.1uF",
+    "rating": "",
+    "why": "radio supply filter output",
+    "page": 7,
+    "candidates": []
+   },
+   {
+    "id": "c-entry",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-05,
+       "max": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "#vdd33",
+     "GND"
+    ],
+    "value": "10uF",
+    "rating": "",
+    "why": "where power enters the board",
+    "page": 7,
+    "candidates": []
+   },
+   {
+    "id": "c-pst1",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VDDPST1",
+     "GND"
+    ],
+    "value": "0.1uF",
+    "rating": "",
+    "why": "digital supply",
+    "page": 7,
+    "candidates": []
+   },
+   {
+    "id": "c-pst2",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VDDPST2",
+     "GND"
+    ],
+    "value": "0.1uF",
+    "rating": "",
+    "why": "digital supply",
+    "page": 7,
+    "candidates": []
+   },
+   {
+    "id": "c-spi",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VDD_SPI",
+     "GND"
+    ],
+    "value": "0.1uF",
+    "rating": "",
+    "why": "flash supply output",
+    "page": 7,
+    "candidates": []
+   },
+   {
+    "id": "c-spi-bulk",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06,
+       "max": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "VDD_SPI",
+     "GND"
+    ],
+    "value": "1uF",
+    "rating": "",
+    "why": "flash supply output",
+    "page": 7,
+    "candidates": []
+   },
+   {
+    "id": "u-flash",
+    "role": "program flash",
+    "prefix": "U",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "ic.memory",
+     "limits": {}
+    },
+    "pins": [
+     "SPICS0",
+     "SPICLK",
+     "SPID",
+     "SPIQ",
+     "SPIWP",
+     "SPIHD"
+    ],
+    "value": "3.3 V SPI NOR flash",
+    "rating": "",
+    "why": "the QFN-40 chip has no flash of its own",
+    "page": 7,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [],
+    "text": "Place each supply capacitor next to its pin, and the antenna match next to the chip.",
+    "page": 7
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf",
+  "revision": "v1.6",
+  "pages": {
+   "pinout": [
+    14
+   ],
+   "package": [
+    78
+   ],
+   "application": [
+    7
+   ]
+  },
+  "characteristic_pages": {
+   "ram": 4,
+   "clock_max": 3,
+   "supply_voltage_min": 64,
+   "supply_voltage_max": 64
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Companion parts and their page numbers come from the hardware design guidelines: https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32c6/index.html",
+  "The datasheet prints no land pattern dimensions. Pads are calculated from the package drawing: 0.8 mm long, ending 0.35 mm outside the body.",
+  "Values marked to be tuned have no limits because Espressif gives none for a new board."
+ ]
+}

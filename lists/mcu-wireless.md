@@ -16,8 +16,8 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | Microchip | ATMEGA328P-PU | PDIP-28 | done |
 | STMicroelectronics | STM32F103C8T6 | LQFP-48 | done |
 | Microchip | ATTINY85-20SU | SOIC-8 | done |
-| Espressif | ESP32-S3 | QFN-56 | wanted |
-| Espressif | ESP32-C3 | QFN-32 | wanted |
+| Espressif | ESP32-S3 | QFN-56 | done |
+| Espressif | ESP32-C3 | QFN-32 | done |
 | STMicroelectronics | STM32G031F6P6 | TSSOP-20 | done |
 | STMicroelectronics | STM32F411CEU6 | UFQFPN-48 | done |
 | Raspberry Pi | RP2350B | QFN-80 | done |
@@ -32,7 +32,7 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | Espressif | ESP32-S2-WROOM | SMD module | wanted |
 | Espressif | ESP32-H2-MINI-1 | SMD module, LGA | done |
 | Espressif | ESP32-PICO-MINI-02 | SMD module, LGA | wanted |
-| Espressif | ESP32-C6 | QFN-40 | wanted |
+| Espressif | ESP32-C6 | QFN-40 | done |
 | Espressif | ESP32-D0WD-V3 | QFN-48 | wanted |
 | Espressif | ESP32-PICO-V3-02 | LGA-48 | wanted |
 | Espressif | ESP32-S2 | QFN-56 | wanted |
