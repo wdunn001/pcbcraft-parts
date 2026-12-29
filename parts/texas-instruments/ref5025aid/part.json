@@ -1,0 +1,145 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "REF5025AID",
+ "description": "Low noise precision series voltage reference, 2.5 V",
+ "category": "power",
+ "aliases": [
+  "REF5025AIDGKR",
+  "REF5025AIDGKRG4",
+  "REF5025AIDGKT",
+  "REF5025AIDR",
+  "REF5025AIDR1G4"
+ ],
+ "package": {
+  "name": "SOIC-8 D",
+  "distributor_strings": [
+   "SOIC-8",
+   "SOP-8",
+   "SO-8",
+   "D0008A"
+  ],
+  "body": {
+   "length": 4.9,
+   "width": 3.9,
+   "height": 1.75
+  },
+  "pitch": 1.27,
+  "pins": 8,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 4.9,
+  "width": 3.9,
+  "height": 1.75
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 2.7,
+  "supply_voltage_max": 18,
+  "voltage_out": 2.5,
+  "current_out_max": 0.01,
+  "topology": "reference",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "input decoupling",
+    "page": 9,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "VOUT",
+     "GND"
+    ],
+    "value": "1 to 50 uF",
+    "rating": "ESR 1 to 1.5 ohm recommended for best noise",
+    "why": "output stability",
+    "page": 29,
+    "candidates": []
+   },
+   {
+    "id": "cnr",
+    "role": "noise reduction capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "TRIM/NR",
+     "GND"
+    ],
+    "value": "1 uF",
+    "rating": "ceramic",
+    "why": "reduces output noise; increases start-up time",
+    "page": 29,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/ref50.pdf",
+  "revision": "SBOS410O, revised October 2025",
+  "pages": {
+   "pinout": [
+    4
+   ],
+   "package": [
+    46,
+    47
+   ],
+   "application": [
+    29
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Do not connect anything to the DNC pins.",
+  "The REF50xxEI variant has another pinout and is not this part.",
+  "Limits apply to the original grade; the minimum supply is 2.7 V for outputs of 2.5 V and below.",
+  "Datasheet pages for characteristics: supply_voltage_min 5, supply_voltage_max 5, voltage_out 1, current_out_max 5, topology 1, temperature_min 5, temperature_max 5."
+ ]
+}

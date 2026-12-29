@@ -31,9 +31,9 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | STMicroelectronics | L7805CV | TO-220 | wanted |
 | STMicroelectronics | L78L05ACUTR | SOT-89 | wanted |
 | Texas Instruments | LM337IMP | SOT-223 | wanted |
-| Analog Devices | LT3045EDD | DFN-10 | wanted |
-| Analog Devices | LT1763CS8 | SOIC-8 | wanted |
-| Analog Devices | ADP150AUJZ-3.3 | TSOT-23-5 | wanted |
+| Analog Devices | LT3045EDD | DFN-10 | blocked: maker site did not answer automated datasheet requests |
+| Analog Devices | LT1763CS8 | SOIC-8 | blocked: maker site did not answer automated datasheet requests |
+| Analog Devices | ADP150AUJZ-3.3 | TSOT-23-5 | blocked: maker site did not answer automated datasheet requests |
 | Texas Instruments | TPS7A4700RGW | VQFN-20 | wanted |
 
 ## Buck regulators
@@ -84,7 +84,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Texas Instruments | TPS61200DRC | VSON-10 | wanted |
 | Texas Instruments | TPS61040DBV | SOT-23-5 | done |
 | Texas Instruments | LM2577S-ADJ | TO-263-5 | wanted |
-| Texas Instruments | MC34063ADR | SOIC-8 | wanted |
+| Texas Instruments | MC34063ADR | SOIC-8 | done |
 | Texas Instruments | TPS55340RTE | WQFN-16 | wanted |
 | Texas Instruments | LM2733YMF | SOT-23-5 | done |
 
@@ -99,7 +99,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Texas Instruments | BQ24075RGT | VQFN-16 | wanted |
 | Texas Instruments | BQ24195RGE | VQFN-24 | wanted |
 | Texas Instruments | BQ25895RTW | WQFN-24 | wanted |
-| Analog Devices | LTC4054ES5-4.2 | TSOT-23-5 | wanted |
+| Analog Devices | LTC4054ES5-4.2 | TSOT-23-5 | blocked: maker site did not answer automated datasheet requests |
 | Texas Instruments | BQ29700DSE | WSON-6 | wanted |
 | Fortune Semiconductor | DW01A | SOT-23-6 | done |
 | Fortune Semiconductor | FS8205A | TSSOP-8 | wanted |
@@ -117,10 +117,10 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Texas Instruments | LM5050MK-1 | SOT-23-6 | done |
 | Texas Instruments | TPS259621DDA | HSOIC-8 | wanted |
 | Texas Instruments | TPS25940ARVC | WQFN-20 | wanted |
-| Texas Instruments | TPD2E2U06DRL | SOT-553 | wanted |
+| Texas Instruments | TPD2E2U06DRL | SOT-553 | done |
 | Texas Instruments | TPD4E05U06DQA | USON-10 | wanted |
 | Diodes Incorporated | AP2171WG-7 | SOT-25 | done |
-| Analog Devices | LTC4412ES6 | TSOT-23-6 | wanted |
+| Analog Devices | LTC4412ES6 | TSOT-23-6 | blocked: maker site did not answer automated datasheet requests |
 
 ## USB power delivery and Type-C
 
@@ -141,6 +141,6 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Texas Instruments | TLV431AIDBV | SOT-23-5 | done |
 | Texas Instruments | REF3030AIDBZ | SOT-23-3 | done |
 | Texas Instruments | REF3033AIDBZ | SOT-23-3 | done |
-| Texas Instruments | REF5025AID | SOIC-8 | wanted |
-| Texas Instruments | LM4040AIM3-2.5 | SOT-23-3 | wanted |
-| Texas Instruments | LM385D-2-5 | SOIC-8 | wanted |
+| Texas Instruments | REF5025AID | SOIC-8 | done |
+| Texas Instruments | LM4040A25IDBZ | SOT-23-3 | done |
+| Texas Instruments | LM385D-2-5 | SOIC-8 | blocked: the datasheet lists the SOIC order codes as obsolete |

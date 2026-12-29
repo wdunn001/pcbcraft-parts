@@ -1,0 +1,102 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "LM4040A25IDBZ",
+ "description": "Precision shunt voltage reference, 2.5 V",
+ "category": "power",
+ "aliases": [
+  "LM4040A25IDBZR",
+  "LM4040A25IDBZR1G4",
+  "LM4040A25IDBZT"
+ ],
+ "package": {
+  "name": "SOT-23-3 DBZ",
+  "distributor_strings": [
+   "SOT-23",
+   "SOT-23-3",
+   "SOT23-3",
+   "TO-236",
+   "DBZ0003A"
+  ],
+  "body": {
+   "length": 2.92,
+   "width": 1.3,
+   "height": 1.12
+  },
+  "pitch": 0.95,
+  "pins": 3,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.92,
+  "width": 1.3,
+  "height": 1.12
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "voltage_out": 2.5,
+  "current_out_max": 0.015,
+  "topology": "reference",
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "r_sup",
+    "role": "cathode series resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "CATHODE",
+     "#supply"
+    ],
+    "value": "set by the supply voltage and load current",
+    "rating": "cathode current up to 15 mA",
+    "why": "limits and supplies the cathode current",
+    "page": 26,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "other",
+    "pins": [
+     "SUB",
+     "ANODE"
+    ],
+    "text": "Leave pin 3 floating or connect it to the anode; connect it to the anode in noisy places.",
+    "page": 4
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/lm4040.pdf",
+  "revision": "SLOS456Q, revised April 2026",
+  "pages": {
+   "pinout": [
+    4
+   ],
+   "package": [
+    53,
+    54
+   ],
+   "application": [
+    26
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Temperature limits are ambient temperature for the I grade.",
+  "Datasheet pages for characteristics: voltage_out 1, current_out_max 5, topology 1, temperature_min 5, temperature_max 5."
+ ]
+}

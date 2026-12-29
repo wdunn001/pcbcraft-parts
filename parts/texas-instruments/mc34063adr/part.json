@@ -1,0 +1,255 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "MC34063ADR",
+ "description": "Switching regulator controller with 1.5 A switch for step-up, step-down or inverting converters",
+ "category": "power",
+ "aliases": [
+  "MC34063AD",
+  "MC34063ADE4",
+  "MC34063ADG4",
+  "MC34063ADRJR",
+  "MC34063ADRJRG4"
+ ],
+ "package": {
+  "name": "SOIC-8 D",
+  "distributor_strings": [
+   "SOIC-8",
+   "SOP-8",
+   "SO-8",
+   "D0008A"
+  ],
+  "body": {
+   "length": 4.9,
+   "width": 3.9,
+   "height": 1.75
+  },
+  "pitch": 1.27,
+  "pins": 8,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 4.9,
+  "width": 3.9,
+  "height": 1.75
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 3,
+  "supply_voltage_max": 40,
+  "temperature_min": 0,
+  "temperature_max": 70
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "inductor",
+    "role": "boost inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor"
+    },
+    "pins": [
+     "IPK",
+     "SWC"
+    ],
+    "value": "170 uH in the step-up example",
+    "rating": "saturation above the switch peak current",
+    "why": "energy storage",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "diode",
+    "role": "output rectifier",
+    "prefix": "D",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "diode"
+    },
+    "pins": [
+     "SWC",
+     "#vout"
+    ],
+    "value": "1N5819",
+    "rating": "schottky",
+    "why": "rectifies the switch node",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "r_sc",
+    "role": "current sense resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "VCC",
+     "IPK"
+    ],
+    "value": "0.22 ohm",
+    "rating": "power for the peak current",
+    "why": "sets the peak current limit",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "r_drv",
+    "role": "driver collector resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "IPK",
+     "DRVC"
+    ],
+    "value": "180 ohm",
+    "rating": "any",
+    "why": "biases the driver",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "ct",
+    "role": "timing capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "CT",
+     "GND"
+    ],
+    "value": "1500 pF",
+    "rating": "ceramic",
+    "why": "sets the switching frequency",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 0.0001
+      }
+     }
+    },
+    "pins": [
+     "VCC",
+     "GND"
+    ],
+    "value": "100 uF",
+    "rating": "above the input voltage",
+    "why": "input decoupling",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 0.00033
+      }
+     }
+    },
+    "pins": [
+     "#vout",
+     "GND"
+    ],
+    "value": "330 uF",
+    "rating": "above the output voltage",
+    "why": "output filter",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "r1",
+    "role": "feedback bottom resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "FB",
+     "GND"
+    ],
+    "value": "2.2 k",
+    "rating": "1 percent",
+    "why": "VOUT = 1.25 x (1 + R2/R1)",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "r2",
+    "role": "feedback top resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "#vout",
+     "FB"
+    ],
+    "value": "47 k for 28 V",
+    "rating": "1 percent",
+    "why": "sets the output",
+    "page": 13,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/mc34063a.pdf",
+  "revision": "SLLS636N, revised January 2015",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    28,
+    29
+   ],
+   "application": [
+    13
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Values are the 12 V to 28 V, 175 mA step-up example; other topologies need other wiring.",
+  "Temperature limits are for the MC34063A.",
+  "Datasheet pages for characteristics: supply_voltage_min 4, supply_voltage_max 4, temperature_min 4, temperature_max 4."
+ ]
+}

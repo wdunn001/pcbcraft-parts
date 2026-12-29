@@ -1,0 +1,78 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TPD2E2U06DRL",
+ "description": "Two channel ESD protection for data lines, 5.5 V working voltage",
+ "category": "power",
+ "aliases": [
+  "TPD2E2U06DRLR",
+  "TPD2E2U06DRLRG4"
+ ],
+ "package": {
+  "name": "SOT-553 DRL",
+  "distributor_strings": [
+   "SOT-553",
+   "SOT553",
+   "SOT-5X3",
+   "DRL0005A"
+  ],
+  "body": {
+   "length": 1.6,
+   "width": 1.2,
+   "height": 0.6
+  },
+  "pitch": 0.5,
+  "pins": 5,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 1.6,
+  "width": 1.2,
+  "height": 0.6
+ },
+ "class": "diode",
+ "characteristics": {
+  "voltage_reverse_max": 5.5,
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "IO1",
+     "IO2"
+    ],
+    "text": "Connect the protected data lines as close to the connector as possible.",
+    "page": 3
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf",
+  "revision": "SLLSEG9C, revised December 2019",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    17,
+    18
+   ],
+   "application": [
+    1
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The NC pins may float, be grounded or connect to the supply.",
+  "Datasheet pages for characteristics: voltage_reverse_max 4, temperature_min 3, temperature_max 3."
+ ]
+}
