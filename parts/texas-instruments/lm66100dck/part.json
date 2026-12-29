@@ -1,0 +1,124 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "LM66100DCK",
+ "description": "Ideal diode with reverse polarity protection, 1.5 to 5.5 V, 1.5 A",
+ "category": "power",
+ "aliases": [
+  "LM66100DCKR",
+  "LM66100DCKT"
+ ],
+ "package": {
+  "name": "SC-70-6 DCK",
+  "distributor_strings": [
+   "SC-70-6",
+   "SC70-6",
+   "SOT-363",
+   "DCK0006A"
+  ],
+  "body": {
+   "length": 2.0,
+   "width": 1.25,
+   "height": 1.1
+  },
+  "pitch": 0.65,
+  "pins": 6,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.0,
+  "width": 1.25,
+  "height": 1.1
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 1.5,
+  "supply_voltage_max": 5.5,
+  "current_out_max": 1.5,
+  "topology": "switch",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "1 uF",
+    "rating": "ceramic",
+    "why": "input decoupling against transients",
+    "page": 11,
+    "candidates": []
+   },
+   {
+    "id": "r_st",
+    "role": "status pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "ST",
+     "#vio"
+    ],
+    "value": "set by the logic level",
+    "rating": "any",
+    "why": "only if the open drain status output is used",
+    "page": 3,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "other",
+    "pins": [
+     "CE"
+    ],
+    "text": "Do not leave CE floating; connect it to VOUT for reverse current protection.",
+    "page": 3
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/lm66100.pdf",
+  "revision": "SLVSEZ8A, revised June 2019",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    20,
+    21
+   ],
+   "application": [
+    11
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 4, supply_voltage_max 4, current_out_max 1, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}

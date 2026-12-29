@@ -1,0 +1,198 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TPS61023DRL",
+ "description": "Synchronous boost converter, 0.5 to 5.5 V in, 2.2 to 5.5 V adjustable out, 3.7 A switch",
+ "category": "power",
+ "aliases": [],
+ "package": {
+  "name": "SOT-563 DRL",
+  "distributor_strings": [
+   "SOT-563",
+   "SOT563",
+   "SOT-5X3",
+   "SOT-563-6",
+   "DRL0006A"
+  ],
+  "body": {
+   "length": 1.6,
+   "width": 1.2,
+   "height": 0.6
+  },
+  "pitch": 0.5,
+  "pins": 6,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 1.6,
+  "width": 1.2,
+  "height": 0.6
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 0.5,
+  "supply_voltage_max": 5.5,
+  "topology": "boost",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "inductor",
+    "role": "boost inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 3.7e-07,
+       "max": 2.9e-06
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "SW"
+    ],
+    "value": "1 uH",
+    "rating": "0.37 to 2.9 uH effective; saturation above the switch current limit",
+    "why": "energy storage",
+    "page": 12,
+    "candidates": []
+   },
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "10 uF",
+    "rating": "ceramic",
+    "why": "input decoupling; 1 uF effective minimum",
+    "page": 12,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 2,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 4e-06
+      }
+     }
+    },
+    "pins": [
+     "VOUT",
+     "GND"
+    ],
+    "value": "22 uF, two",
+    "rating": "ceramic",
+    "why": "output filter; 4 uF effective minimum",
+    "page": 12,
+    "candidates": []
+   },
+   {
+    "id": "r_top",
+    "role": "feedback top resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "VOUT",
+     "FB"
+    ],
+    "value": "732 k for 5 V",
+    "rating": "1 percent",
+    "why": "sets the output",
+    "page": 12,
+    "candidates": []
+   },
+   {
+    "id": "r_bottom",
+    "role": "feedback bottom resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "max": 300000
+      }
+     }
+    },
+    "pins": [
+     "FB",
+     "GND"
+    ],
+    "value": "100 k",
+    "rating": "1 percent; below 300 k",
+    "why": "lower half of the divider",
+    "page": 12,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "VIN",
+     "VOUT",
+     "GND"
+    ],
+    "text": "Place the input and output capacitors close to the device with short wide traces.",
+    "page": 18
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps61023.pdf",
+  "revision": "SLVSF14B, revised August 2020",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    25,
+    26
+   ],
+   "application": [
+    12,
+    13
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Output current depends on input voltage; the datasheet example is 5 V at 1.5 A from 2.7 to 4.35 V.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 4, supply_voltage_max 4, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}

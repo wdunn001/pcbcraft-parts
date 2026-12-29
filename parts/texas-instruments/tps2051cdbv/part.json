@@ -1,0 +1,127 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TPS2051CDBV",
+ "description": "Current limited USB power switch, 0.5 A, active high enable, output discharge",
+ "category": "power",
+ "aliases": [
+  "TPS2051CDBVR",
+  "TPS2051CDBVRG4",
+  "TPS2051CDBVT"
+ ],
+ "package": {
+  "name": "SOT-23-5 DBV",
+  "distributor_strings": [
+   "SOT-23-5",
+   "SOT23-5",
+   "SC-74A",
+   "DBV0005A"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 1.6,
+   "height": 1.45
+  },
+  "pitch": 0.95,
+  "pins": 5,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.9,
+  "width": 1.6,
+  "height": 1.45
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 4.5,
+  "supply_voltage_max": 5.5,
+  "current_out_max": 0.5,
+  "topology": "switch",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "IN",
+     "GND"
+    ],
+    "value": "100 nF or larger",
+    "rating": "ceramic",
+    "why": "input decoupling",
+    "page": 4,
+    "candidates": []
+   },
+   {
+    "id": "r_flt",
+    "role": "fault pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "FLT",
+     "#vio"
+    ],
+    "value": "set by the logic level",
+    "rating": "any",
+    "why": "open drain fault output",
+    "page": 4,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "IN",
+     "GND"
+    ],
+    "text": "Connect the input ceramic capacitor close to the device.",
+    "page": 4
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps2051c.pdf",
+  "revision": "SLVSAU6I, revised May 2026",
+  "pages": {
+   "pinout": [
+    4
+   ],
+   "package": [
+    46,
+    47
+   ],
+   "application": [
+    17
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "A USB downstream port also needs bulk output capacitance set by the USB specification.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 5, supply_voltage_max 5, current_out_max 4, topology 1, temperature_min 5, temperature_max 5."
+ ]
+}

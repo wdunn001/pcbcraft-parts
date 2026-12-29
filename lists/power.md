@@ -47,7 +47,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Texas Instruments | TPS54302DDC | SOT-23-6 | wanted |
 | Texas Instruments | TPS5430DDA | HSOIC-8 | wanted |
 | Texas Instruments | TPS62130RGT | VQFN-16 | wanted |
-| Texas Instruments | TLV62569DBV | SOT-23-5 | wanted |
+| Texas Instruments | TLV62569DBV | SOT-23-5 | done |
 | Texas Instruments | LMR33630ADDA | HSOIC-8 | wanted |
 | Texas Instruments | LMR14020SDDA | HSOIC-8 | wanted |
 | Texas Instruments | LM2596S-5.0 | TO-263-5 | wanted |
@@ -79,7 +79,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
 | Aerosemi | MT3608 | SOT-23-6 | wanted |
-| Texas Instruments | TPS61023DRL | SOT-563 | wanted |
+| Texas Instruments | TPS61023DRL | SOT-563 | done |
 | Texas Instruments | TPS613222ADBV | SOT-23-5 | wanted |
 | Texas Instruments | TPS61200DRC | VSON-10 | wanted |
 | Texas Instruments | TPS61040DBV | SOT-23-5 | wanted |
@@ -111,9 +111,9 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | STMicroelectronics | USBLC6-2SC6 | SOT-23-6 | wanted |
 | Texas Instruments | TPS22918DBV | SOT-23-6 | done |
 | Texas Instruments | TPS22919DCK | SC-70-6 | wanted |
-| Texas Instruments | TPS2051CDBV | SOT-23-5 | wanted |
-| Texas Instruments | TPS2553DBV | SOT-23-6 | wanted |
-| Texas Instruments | LM66100DCK | SC-70-6 | wanted |
+| Texas Instruments | TPS2051CDBV | SOT-23-5 | done |
+| Texas Instruments | TPS2553DBV | SOT-23-6 | done |
+| Texas Instruments | LM66100DCK | SC-70-6 | done |
 | Texas Instruments | LM5050MK-1 | SOT-23-6 | wanted |
 | Texas Instruments | TPS259621DDA | HSOIC-8 | wanted |
 | Texas Instruments | TPS25940ARVC | WQFN-20 | wanted |
