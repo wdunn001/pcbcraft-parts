@@ -111,9 +111,8 @@
  "state": "generated",
  "notes": [
   "The tab is connected to ground with pin 2.",
-  "The voltage_out page 3 refers to the part number table and test circuit.",
   "The sloped corners of the recommended tab pad are drawn square.",
   "Temperature limits are junction temperature.",
-  "Datasheet pages for characteristics: supply_voltage_max 4, voltage_out 3, current_out_max 4, topology 1, temperature_min 4, temperature_max 4."
+  "Datasheet pages for characteristics: supply_voltage_max 4, voltage_out 33, current_out_max 4, topology 1, temperature_min 4, temperature_max 4."
  ]
 }
