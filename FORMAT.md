@@ -1,6 +1,6 @@
 # Part format
 
-One folder per part: `parts/<manufacturer>/<part-number>/` (lower case, only letters, digits, `.`, `_` and `-`).
+One folder per part: `parts/<manufacturer>/<part-number>/` (lower case, only letters, digits, `.`, `_` and `-`). The manufacturer folder is the full company name (`texas-instruments`, `stmicroelectronics`, `diodes-incorporated`), never a short form.
 
 | File | Content |
 |---|---|
