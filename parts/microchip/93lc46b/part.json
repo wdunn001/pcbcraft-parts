@@ -1,0 +1,67 @@
+{
+  "manufacturer": "Microchip",
+  "part_number": "93LC46B",
+  "description": "1 Kbit Microwire EEPROM, 16 bit words, 2.5 V to 5.5 V, SOIC-8",
+  "category": "memory",
+  "aliases": [
+    "93LC46B-I/SN",
+    "93LC46BT-I/SN"
+  ],
+  "package": {
+    "name": "SOIC-8 SN",
+    "distributor_strings": [
+      "SOIC-8",
+      "8-SOIC (0.154\", 3.90mm Width)",
+      "SOIC N-8"
+    ],
+    "body": {
+      "length": 4.9,
+      "width": 3.9,
+      "height": 1.75
+    },
+    "pitch": 1.27,
+    "pins": 8,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 4.9,
+    "width": 3.9,
+    "height": 1.75
+  },
+  "class": "ic.memory",
+  "characteristics": {
+    "capacity": 1024,
+    "interface": "Microwire",
+    "supply_voltage_min": 2.5,
+    "supply_voltage_max": 5.5
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/21749F.pdf",
+    "revision": "DS21749F",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        18
+      ],
+      "characteristics": [
+        1
+      ]
+    },
+    "generator": "pcbcraft-parts-gen",
+    "package_drawing_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/21203R.pdf"
+  },
+  "state": "generated",
+  "notes": [
+    "The land pattern is the one Microchip publishes for the same narrow SOIC (drawing C04-2057), read from the datasheet in package_drawing_url page 18; the page numbers under package refer to this part's own outline."
+  ]
+}

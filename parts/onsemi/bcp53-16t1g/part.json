@@ -1,0 +1,66 @@
+{
+  "manufacturer": "onsemi",
+  "part_number": "BCP53-16T1G",
+  "description": "PNP medium power transistor, 80 V, 1.5 A, SOT-223",
+  "category": "discrete",
+  "aliases": [],
+  "package": {
+    "name": "SOT-223",
+    "distributor_strings": [
+      "SOT-223",
+      "SOT-223-4",
+      "TO-261-4",
+      "TO-261AA",
+      "SOT223"
+    ],
+    "body": {
+      "length": 6.5,
+      "width": 3.5,
+      "height": 1.63
+    },
+    "pitch": 2.3,
+    "pins": 4,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "sot",
+    "length": 6.5,
+    "width": 3.5,
+    "height": 1.63
+  },
+  "class": "transistor",
+  "characteristics": {
+    "polarity": "pnp",
+    "voltage_max": 80,
+    "current_max": 1.5,
+    "temperature_min": -65,
+    "temperature_max": 150
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.onsemi.com/pdf/datasheet/bcp53t1-d.pdf",
+    "revision": "Rev. 15, November 2025",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        6
+      ],
+      "characteristics": [
+        1
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "Pin 4 is the tab and is connected to the collector."
+  ]
+}

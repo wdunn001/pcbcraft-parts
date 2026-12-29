@@ -17,7 +17,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | diodes | DMN2041L | SOT-23 | done |
 | vishay | SI2302CDS | SOT-23 | done |
 | vishay | SI2301CDS | SOT-23 | wanted |
-| vishay | SI2309CDS | SOT-23 | wanted |
+| vishay | SI2309CDS | SOT-23 | done |
 | infineon | IRLML6402 | SOT-23 | done |
 | infineon | IRLML2502 | SOT-23 | done |
 | infineon | IRLML6344 | SOT-23 | done |
@@ -35,12 +35,16 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | onsemi | MMBT3906 | SOT-23 | done |
 | onsemi | MMBT2222A | SOT-23 | done |
 | onsemi | BC847B | SOT-23 | done |
-| nexperia | BC857B | SOT-23 | wanted |
-| nexperia | BC817-40 | SOT-23 | wanted |
-| nexperia | BC807-40 | SOT-23 | wanted |
+| nexperia | BC857B | SOT-23 | blocked: datasheet download failed; onsemi BC857BLT1G is listed instead |
+| onsemi | BC857BLT1G | SOT-23 | done |
+| nexperia | BC817-40 | SOT-23 | blocked: datasheet download failed; onsemi BC817-40LT1G is listed instead |
+| onsemi | BC817-40LT1G | SOT-23 | done |
+| nexperia | BC807-40 | SOT-23 | blocked: datasheet download failed; onsemi BC807-40LT1G is listed instead |
+| onsemi | BC807-40LT1G | SOT-23 | done |
 | onsemi | PZT2222A | SOT-223 | done |
 | onsemi | BCP56 | SOT-223 | done |
-| nexperia | BCP53 | SOT-223 | wanted |
+| nexperia | BCP53 | SOT-223 | blocked: datasheet download failed; onsemi BCP53-16T1G is listed instead |
+| onsemi | BCP53-16T1G | SOT-223 | done |
 | diodes | FZT751 | SOT-223 | done |
 | diodes | MMDT3904 | SOT-363 | done |
 
@@ -86,7 +90,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | ti | UCC27517 | SOT-23-5 | done |
 | ti | UCC27524 | SOIC-8 | done |
 | microchip | TC4427A | SOIC-8 | done |
-| microchip | TC4420 | SOIC-8 | wanted |
+| microchip | TC4420 | SOIC-8 | done |
 | infineon | IR2104S | SOIC-8 | done |
 | infineon | IR2110S | SOIC-16W | done |
 | infineon | IR2184S | SOIC-8 | wanted |
@@ -110,7 +114,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | ti | DRV8313 | HTSSOP-28 EP | done |
 | ti | DRV8876 | HTSSOP-16 EP | done |
 | st | L298P | PowerSO-20 | wanted |
-| st | L293DD | SOIC-20W | wanted |
+| st | L293DD | SOIC-20W | done |
 | st | L6234PD | PowerSO-20 | wanted |
 | toshiba | TB6612FNG | SSOP-24 | wanted |
 | allegro | A4950ELJTR-T | SOIC-8 EP | done |
@@ -174,13 +178,13 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 |---|---|---|---|
 | microchip | 24LC256 | SOIC-8 | done |
 | microchip | 24AA02E48 | SOIC-8 | done |
-| microchip | 24LC02B | SOT-23-5 | wanted |
+| microchip | 24LC02B | SOT-23-5 | done |
 | microchip | AT24C32E | SOIC-8 | wanted |
 | st | M24C02 | SOIC-8 | done |
 | st | M24C64 | SOIC-8 | done |
 | st | M95256 | SOIC-8 | done |
 | onsemi | CAT24C32 | SOIC-8 | done |
-| microchip | 93LC46B | SOIC-8 | wanted |
+| microchip | 93LC46B | SOIC-8 | done |
 | microchip | 25LC256 | SOIC-8 | wanted |
 
 ## FRAM

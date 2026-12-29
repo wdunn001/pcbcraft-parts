@@ -1,0 +1,82 @@
+{
+  "manufacturer": "STMicroelectronics",
+  "part_number": "L293DD",
+  "description": "Quad half bridge driver with clamp diodes, up to 36 V, 600 mA, wide SO-20",
+  "category": "driver",
+  "aliases": [
+    "L293DD013TR"
+  ],
+  "package": {
+    "name": "SO-20",
+    "distributor_strings": [
+      "SO-20",
+      "SOIC-20W",
+      "20-SOIC (0.295\", 7.50mm Width)"
+    ],
+    "body": {
+      "length": 12.8,
+      "width": 7.5,
+      "height": 2.65
+    },
+    "pitch": 1.27,
+    "pins": 20,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 12.8,
+    "width": 7.5,
+    "height": 2.65
+  },
+  "class": "ic.driver",
+  "characteristics": {
+    "current_out_max": 0.6,
+    "supply_voltage_min": 4.5,
+    "supply_voltage_max": 36
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "other",
+        "pins": [
+          "GND",
+          "GND_2",
+          "GND_3",
+          "GND_4",
+          "GND_5",
+          "GND_6",
+          "GND_7",
+          "GND_8"
+        ],
+        "text": "The eight centre pins are ground and carry the heat away; give them a copper area.",
+        "page": 1
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.st.com/resource/en/datasheet/l293d.pdf",
+    "revision": "July 2003",
+    "pages": {
+      "pinout": [
+        2
+      ],
+      "package": [
+        6
+      ],
+      "characteristics": [
+        2,
+        3
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "The datasheet has no land pattern. Pads are calculated from the lead span (10.00 to 10.65) and foot length (0.40 to 1.27): 2.0 x 0.6 mm, rows 9.3 mm apart.",
+    "VS is the output supply and VSS is the logic supply."
+  ]
+}
