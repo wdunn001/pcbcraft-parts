@@ -1,0 +1,131 @@
+{
+ "manufacturer": "STMicroelectronics",
+ "part_number": "L7805CV",
+ "description": "Linear regulator, 5 V, up to 1.5 A, TO-220 through hole",
+ "category": "power",
+ "aliases": [],
+ "package": {
+  "name": "TO-220",
+  "distributor_strings": [
+   "TO-220",
+   "TO220",
+   "TO-220-3",
+   "TO-220AB"
+  ],
+  "body": {
+   "length": 10.2,
+   "width": 4.5,
+   "height": 15.5
+  },
+  "pitch": 2.54,
+  "pins": 3,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 10.2,
+  "width": 4.5,
+  "height": 15.5
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_max": 35,
+  "voltage_out": 5,
+  "current_out_max": 1.5,
+  "topology": "linear",
+  "temperature_min": 0,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 3.3e-07
+      }
+     }
+    },
+    "pins": [
+     "IN",
+     "GND"
+    ],
+    "value": "330 nF",
+    "rating": "low impedance type",
+    "why": "input decoupling",
+    "page": 4,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "OUT",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "transient response",
+    "page": 4,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "IN",
+     "GND"
+    ],
+    "text": "Place the input capacitor close to the regulator pins.",
+    "page": 22
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.st.com/resource/en/datasheet/l78.pdf",
+  "revision": "DS0422 Rev 38",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    34,
+    36
+   ],
+   "application": [
+    4
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The pin drawing gives names without numbers; input, ground, output are numbered 1, 2, 3 in the order the leads stand. Check before use.",
+  "The datasheet has no hole pattern: holes of 1.2 mm with 2.2 x 1.9 mm pads were calculated from a lead of at most 0.88 x 0.70 mm.",
+  "The body outline is centred on the lead row; the real body sits to one side of the leads.",
+  "The tab is connected to ground.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_max 4, voltage_out 13, current_out_max 1, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}

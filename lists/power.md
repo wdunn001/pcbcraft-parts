@@ -28,7 +28,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | onsemi | NCP1117ST33T3G | SOT-223 | done |
 | STMicroelectronics | LD1117S33TR | SOT-223 | done |
 | STMicroelectronics | LD39050PU33R | DFN-6 | wanted |
-| STMicroelectronics | L7805CV | TO-220 | wanted |
+| STMicroelectronics | L7805CV | TO-220 | done |
 | STMicroelectronics | L78L05ACUTR | SOT-89 | wanted |
 | Texas Instruments | LM337IMP | SOT-223 | wanted |
 | Analog Devices | LT3045EDD | DFN-10 | blocked: maker site did not answer automated datasheet requests |
