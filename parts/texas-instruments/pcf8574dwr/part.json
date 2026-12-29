@@ -1,0 +1,185 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "PCF8574DWR",
+  "description": "8 bit I/O expander for I2C with interrupt",
+  "category": "interfaces",
+  "aliases": [],
+  "package": {
+    "name": "SOIC-16 wide",
+    "distributor_strings": [
+      "SOIC-16W",
+      "16-SOIC (0.295\", 7.50mm Width)"
+    ],
+    "body": {
+      "length": 10.3,
+      "width": 7.5,
+      "height": 2.65
+    },
+    "pitch": 1.27,
+    "pins": 16,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 10.3,
+    "width": 7.5,
+    "height": 2.65
+  },
+  "class": "ic.interface",
+  "characteristics": {
+    "protocol": "I2C",
+    "isolated": false,
+    "supply_voltage_min": 2.5,
+    "supply_voltage_max": 6,
+    "temperature_min": -40,
+    "temperature_max": 85
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_vcc_small",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VCC",
+          "GND"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "supply bypass close to the pin; the datasheet asks for a larger and a smaller capacitor and gives no values",
+        "page": 20,
+        "candidates": []
+      },
+      {
+        "id": "c_vcc_bulk",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VCC",
+          "GND"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "supply bypass close to the pin; the datasheet asks for a larger and a smaller capacitor and gives no values",
+        "page": 20,
+        "candidates": []
+      },
+      {
+        "id": "r_scl",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "SCL",
+          "#VCC"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "bus pull-up resistor; value follows from the bus capacitance and current budget",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "r_sda",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "SDA",
+          "#VCC"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "bus pull-up resistor; value follows from the bus capacitance and current budget",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "r_int",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "INT",
+          "#VCC"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "interrupt output is open drain",
+        "page": 0,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "near",
+        "pins": [
+          "VCC",
+          "GND"
+        ],
+        "text": "Place the bypass capacitors as close to the device as possible.",
+        "page": 20
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/pcf8574.pdf",
+    "revision": "SCPS068K \u2013 JULY 2001 \u2013 REVISED SEPTEMBER 2024",
+    "pages": {
+      "pinout": [
+        3
+      ],
+      "package": [
+        35,
+        36
+      ],
+      "application": [
+        20
+      ],
+      "characteristics": [
+        4,
+        24
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing 4220721.",
+    "Body length and width are the middle of the outline drawing limits; height is the stated maximum.",
+    "supply_voltage_min is 2.5 V, from datasheet page 4.",
+    "supply_voltage_max is 6 V, from datasheet page 4.",
+    "temperature_min is -40 degC, from datasheet page 24.",
+    "temperature_max is 85 degC, from datasheet page 24."
+  ]
+}

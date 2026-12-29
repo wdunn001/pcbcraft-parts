@@ -1,0 +1,335 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "TCA9546APWR",
+  "description": "4 channel I2C switch with reset",
+  "category": "interfaces",
+  "aliases": [],
+  "package": {
+    "name": "TSSOP-16",
+    "distributor_strings": [
+      "TSSOP-16",
+      "16-TSSOP (0.173\", 4.40mm Width)"
+    ],
+    "body": {
+      "length": 5.0,
+      "width": 4.4,
+      "height": 1.2
+    },
+    "pitch": 0.65,
+    "pins": 16,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 5.0,
+    "width": 4.4,
+    "height": 1.2
+  },
+  "class": "ic.interface",
+  "characteristics": {
+    "protocol": "I2C",
+    "isolated": false,
+    "supply_voltage_min": 1.65,
+    "supply_voltage_max": 5.5,
+    "temperature_min": -40,
+    "temperature_max": 85
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_vcc_small",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VCC",
+          "GND"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "supply bypass close to the pin; the datasheet asks for a larger and a smaller capacitor and gives no values",
+        "page": 21,
+        "candidates": []
+      },
+      {
+        "id": "c_vcc_bulk",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VCC",
+          "GND"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "supply bypass close to the pin; the datasheet asks for a larger and a smaller capacitor and gives no values",
+        "page": 21,
+        "candidates": []
+      },
+      {
+        "id": "r_scl",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "SCL",
+          "#VCC"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "bus pull-up resistor; value follows from the bus capacitance and current budget",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "r_sda",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "SDA",
+          "#VCC"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "bus pull-up resistor; value follows from the bus capacitance and current budget",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "r_reset",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "RESET",
+          "#VCC"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "pull-up when nothing drives reset",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "r_sd0",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "SD0",
+          "#VDPU0"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "pull-up on each used downstream channel",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "r_sc0",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "SC0",
+          "#VDPU0"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "pull-up on each used downstream channel",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "r_sd1",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "SD1",
+          "#VDPU1"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "pull-up on each used downstream channel",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "r_sc1",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "SC1",
+          "#VDPU1"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "pull-up on each used downstream channel",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "r_sd2",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "SD2",
+          "#VDPU2"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "pull-up on each used downstream channel",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "r_sc2",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "SC2",
+          "#VDPU2"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "pull-up on each used downstream channel",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "r_sd3",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "SD3",
+          "#VDPU3"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "pull-up on each used downstream channel",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "r_sc3",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "SC3",
+          "#VDPU3"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "pull-up on each used downstream channel",
+        "page": 0,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/tca9546a.pdf",
+    "revision": "SCPS205B \u2013 APRIL 2014 \u2013 REVISED NOVEMBER 2019",
+    "pages": {
+      "pinout": [
+        3
+      ],
+      "package": [
+        28,
+        29
+      ],
+      "application": [
+        21
+      ],
+      "characteristics": [
+        4,
+        23
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing 4220204.",
+    "Body length and width are the middle of the outline drawing limits; height is the stated maximum.",
+    "supply_voltage_min is 1.65 V, from datasheet page 4.",
+    "supply_voltage_max is 5.5 V, from datasheet page 4.",
+    "temperature_min is -40 degC, from datasheet page 23.",
+    "temperature_max is 85 degC, from datasheet page 23."
+  ]
+}

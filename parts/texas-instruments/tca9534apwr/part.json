@@ -1,0 +1,134 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "TCA9534APWR",
+  "description": "8 bit I/O expander for I2C and SMBus with interrupt",
+  "category": "interfaces",
+  "aliases": [],
+  "package": {
+    "name": "TSSOP-16",
+    "distributor_strings": [
+      "TSSOP-16",
+      "16-TSSOP (0.173\", 4.40mm Width)"
+    ],
+    "body": {
+      "length": 5.0,
+      "width": 4.4,
+      "height": 1.2
+    },
+    "pitch": 0.65,
+    "pins": 16,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 5.0,
+    "width": 4.4,
+    "height": 1.2
+  },
+  "class": "ic.interface",
+  "characteristics": {
+    "protocol": "I2C",
+    "isolated": false,
+    "supply_voltage_min": 1.65,
+    "supply_voltage_max": 5.5,
+    "temperature_min": -40,
+    "temperature_max": 85
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "r_scl",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "SCL",
+          "#VCC"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "bus pull-up resistor; value follows from the bus capacitance and current budget",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "r_sda",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "SDA",
+          "#VCC"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "bus pull-up resistor; value follows from the bus capacitance and current budget",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "r_int",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "INT",
+          "#VCC"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "interrupt output is open drain",
+        "page": 0,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/tca9534a.pdf",
+    "revision": "SCPS198C \u2013 SEPTEMBER 2014 \u2013 REVISED FEBRUARY 2017",
+    "pages": {
+      "pinout": [
+        4
+      ],
+      "package": [
+        39,
+        40
+      ],
+      "application": [],
+      "characteristics": [
+        5,
+        31
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing 4220204.",
+    "Body length and width are the middle of the outline drawing limits; height is the stated maximum.",
+    "The datasheet text read gives no bypass capacitor value or placement rule, so none is listed.",
+    "supply_voltage_min is 1.65 V, from datasheet page 5.",
+    "supply_voltage_max is 5.5 V, from datasheet page 5.",
+    "temperature_min is -40 degC, from datasheet page 31.",
+    "temperature_max is 85 degC, from datasheet page 31."
+  ]
+}
