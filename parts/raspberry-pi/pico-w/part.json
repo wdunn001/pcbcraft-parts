@@ -1,0 +1,100 @@
+{
+ "manufacturer": "Raspberry Pi",
+ "part_number": "PICO-W",
+ "description": "Raspberry Pi Pico W board with RP2040 and CYW43439, 2 MB flash, castellated",
+ "category": "mcu-wireless",
+ "aliases": [],
+ "package": {
+  "name": "Pico board 21x51 mm",
+  "distributor_strings": [
+   "Module",
+   "Castellated Board",
+   "21mm x 51mm"
+  ],
+  "body": {
+   "length": 51,
+   "width": 21,
+   "height": 1.0
+  },
+  "pitch": 2.54,
+  "pins": 40,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 51,
+  "width": 21,
+  "height": 1.0
+ },
+ "class": "module.wireless",
+ "characteristics": {
+  "supply_voltage_min": 1.8,
+  "supply_voltage_max": 5.5,
+  "protocols": "2.4 GHz wireless (CYW43439)",
+  "flash": 2097152
+ },
+ "structure": {
+  "integral": [
+   {
+    "role": "microcontroller",
+    "class": "ic.microcontroller",
+    "quantity": 1
+   },
+   {
+    "role": "flash",
+    "class": "ic.memory",
+    "quantity": 1
+   },
+   {
+    "role": "crystal",
+    "class": "crystal",
+    "quantity": 1
+   }
+  ],
+  "positions": []
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "keep_out",
+    "pins": [],
+    "page": 11,
+    "area": [
+     -7,
+     16.5,
+     7,
+     25.5
+    ],
+    "text": "Keep a 14 mm by 9 mm cutout under the antenna free of copper, metal and parts."
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://datasheets.raspberrypi.com/picow/pico-w-datasheet.pdf",
+  "revision": "datasheet as published at the address above",
+  "pages": {
+   "pinout": [
+    5,
+    9
+   ],
+   "package": [
+    9,
+    10
+   ],
+   "application": []
+  },
+  "characteristic_pages": {
+   "supply_voltage_min": 5,
+   "supply_voltage_max": 5,
+   "protocols": 5,
+   "flash": 4
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The debug pads, the test points and the connector shell pads of the recommended footprint are not included.",
+  "The height is the board thickness only; the datasheet gives no overall height.",
+  "The datasheet read here gives no order code for this board, so it is listed by name."
+ ]
+}

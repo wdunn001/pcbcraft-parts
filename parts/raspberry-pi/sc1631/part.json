@@ -1,0 +1,82 @@
+{
+ "manufacturer": "Raspberry Pi",
+ "part_number": "SC1631",
+ "description": "Raspberry Pi Pico 2 board with RP2350A, 4 MB flash, castellated",
+ "category": "mcu-wireless",
+ "aliases": [],
+ "package": {
+  "name": "Pico board 21x51 mm",
+  "distributor_strings": [
+   "Module",
+   "Castellated Board",
+   "21mm x 51mm"
+  ],
+  "body": {
+   "length": 51,
+   "width": 21,
+   "height": 1.0
+  },
+  "pitch": 2.54,
+  "pins": 40,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 51,
+  "width": 21,
+  "height": 1.0
+ },
+ "class": "module",
+ "characteristics": {
+  "supply_voltage_min": 1.8,
+  "supply_voltage_max": 5.5
+ },
+ "structure": {
+  "integral": [
+   {
+    "role": "microcontroller",
+    "class": "ic.microcontroller",
+    "quantity": 1
+   },
+   {
+    "role": "flash",
+    "class": "ic.memory",
+    "quantity": 1
+   },
+   {
+    "role": "crystal",
+    "class": "crystal",
+    "quantity": 1
+   }
+  ],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://datasheets.raspberrypi.com/pico/pico-2-datasheet.pdf",
+  "revision": "datasheet as published at the address above",
+  "pages": {
+   "pinout": [
+    5,
+    8
+   ],
+   "package": [
+    8,
+    11
+   ],
+   "application": []
+  },
+  "characteristic_pages": {
+   "supply_voltage_min": 5,
+   "supply_voltage_max": 5
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The debug pads, the test points and the connector shell pads of the recommended footprint are not included.",
+  "The height is the board thickness only; the datasheet gives no overall height."
+ ]
+}

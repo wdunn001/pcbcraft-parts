@@ -164,3 +164,49 @@ b = ("5,15,24,29,41,50,60,76 IOVDD P; 10,32,51 DVDD P; 30 XIN I; 31 XOUT O; 33 S
 rp2350("RP2350B", 48, b, "5,15,24,29,41,50,60,76", "10,32,51", 20, 4.8965, 0.78, 0.22, 10,
        "qfn-80-10x10-p0.4-ep3.4", "QFN-80", ["QFN-80", "QFN80", "80-QFN", "QFN-80-EP"],
        [17, 1332, 1333, 1334], [1326, 1327], [], [])
+
+# Pico boards, placed as surface mount modules. Pins 1 to 40 only.
+PICO_PINS = ("1 GP0 B; 2 GP1 B; 3,8,13,18,23,28,38 GND P; 4 GP2 B; 5 GP3 B; 6 GP4 B; 7 GP5 B; 9 GP6 B; 10 GP7 B"
+             "; 11 GP8 B; 12 GP9 B; 14 GP10 B; 15 GP11 B; 16 GP12 B; 17 GP13 B; 19 GP14 B; 20 GP15 B; 21 GP16 B"
+             "; 22 GP17 B; 24 GP18 B; 25 GP19 B; 26 GP20 B; 27 GP21 B; 29 GP22 B; 30 RUN I; 31 GP26 B; 32 GP27 B"
+             "; 33 AGND P; 34 GP28 B; 35 ADC_VREF P; 36 3V3 W; 37 3V3_EN I; 39 VSYS P; 40 VBUS W")
+PICO_PADS = (row(1, -9.69, -24.13, 20, 2.54, 3.2, 1.6, "down")
+             + row(21, 9.69, 24.13, 20, 2.54, 3.2, 1.6, "up"))
+
+
+def pico(mpn, listed, title, url, chipname, flash, rf, pages, aliases, extra_rules=(), extra_notes=()):
+    values = {"supply_voltage_min": (1.8, pages["values"]), "supply_voltage_max": (5.5, pages["values"]),
+              }
+    if rf:
+        values["protocols"] = (rf, pages["values"])
+        values["flash"] = (flash * 1024 * 1024, pages["flash"])
+    parts.append({
+        "manufacturer": "Raspberry Pi", "part_number": mpn, "list_name": listed,
+        "description": f"{title} board with {chipname}, {flash} MB flash, castellated",
+        "aliases": aliases, "package_name": "Pico board 21x51 mm",
+        "distributor_strings": ["Module", "Castellated Board", "21mm x 51mm"],
+        "footprint": "pico-board-21x51-smt", "body": {"length": 51, "width": 21, "height": 1.0},
+        "pitch": 2.54, "exposed_pad": False, "model": "module",
+        "class": "module.wireless" if rf else "module", "values": values,
+        "integral": [{"role": "microcontroller", "class": "ic.microcontroller", "quantity": 1},
+                     {"role": "flash", "class": "ic.memory", "quantity": 1},
+                     {"role": "crystal", "class": "crystal", "quantity": 1}],
+        "positions": [], "rules": list(extra_rules), "url": url,
+        "revision": "datasheet as published at the address above",
+        "pages": {"pinout": pages["pinout"], "package": pages["package"], "application": []},
+        "pins": pins(PICO_PINS), "expect_pins": 40, "pads": PICO_PADS,
+        "notes": ["The debug pads, the test points and the connector shell pads of the recommended footprint are not included.",
+                  "The height is the board thickness only; the datasheet gives no overall height."] + list(extra_notes),
+    })
+
+
+pico("SC0915", "SC0915 (Pico)", "Raspberry Pi Pico", "https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf",
+     "RP2040", 2, "", {"pinout": [5, 7], "package": [7, 10], "values": 5, "flash": 4}, ["SC0916"])
+pico("SC1631", "SC1631 (Pico 2)", "Raspberry Pi Pico 2", "https://datasheets.raspberrypi.com/pico/pico-2-datasheet.pdf",
+     "RP2350A", 4, "", {"pinout": [5, 8], "package": [8, 11], "values": 5, "flash": 4}, [])
+pico("PICO-W", "Pico W", "Raspberry Pi Pico W", "https://datasheets.raspberrypi.com/picow/pico-w-datasheet.pdf",
+     "RP2040 and CYW43439", 2, "2.4 GHz wireless (CYW43439)",
+     {"pinout": [5, 9], "package": [9, 10], "values": 5, "flash": 4}, [],
+     extra_rules=[{"kind": "keep_out", "pins": [], "page": 11, "area": [-7, 16.5, 7, 25.5],
+                   "text": "Keep a 14 mm by 9 mm cutout under the antenna free of copper, metal and parts."}],
+     extra_notes=["The datasheet read here gives no order code for this board, so it is listed by name."])

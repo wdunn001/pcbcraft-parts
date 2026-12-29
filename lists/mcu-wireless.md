@@ -41,9 +41,9 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | Espressif | ESP8266EX | QFN-32 | wanted |
 | Espressif | ESP-WROOM-02 | SMD module | wanted |
 | Ai-Thinker | ESP-12F | SMD module | wanted |
-| Raspberry Pi | SC0915 (Pico) | castellated board | wanted |
-| Raspberry Pi | SC0918 (Pico W) | castellated board | wanted |
-| Raspberry Pi | SC1631 (Pico 2) | castellated board | wanted |
+| Raspberry Pi | SC0915 (Pico) | castellated board | done |
+| Raspberry Pi | Pico W | castellated board | done |
+| Raspberry Pi | SC1631 (Pico 2) | castellated board | done |
 | STMicroelectronics | STM32F103CBT6 | LQFP-48 | done |
 | STMicroelectronics | STM32F030F4P6 | TSSOP-20 | done |
 | STMicroelectronics | STM32F030C8T6 | LQFP-48 | done |
