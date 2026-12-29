@@ -1,0 +1,64 @@
+{
+  "manufacturer": "Vishay",
+  "part_number": "SS14",
+  "description": "Schottky rectifier, 40 V, 1 A, SMA",
+  "category": "discrete",
+  "aliases": [],
+  "package": {
+    "name": "SMA",
+    "distributor_strings": [
+      "SMA",
+      "DO-214AC",
+      "DO214AC"
+    ],
+    "body": {
+      "length": 4.25,
+      "width": 2.65,
+      "height": 2.1
+    },
+    "pitch": 0,
+    "pins": 2,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "module",
+    "length": 4.25,
+    "width": 2.65,
+    "height": 2.1
+  },
+  "class": "diode",
+  "characteristics": {
+    "voltage_reverse_max": 40,
+    "current_forward_max": 1.0,
+    "temperature_min": -65,
+    "temperature_max": 150
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.vishay.com/docs/88746/ss12.pdf",
+    "revision": "23-Apr-2020, document 88746",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        4
+      ],
+      "characteristics": [
+        1
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "Pin 1 is the cathode (banded end).",
+    "Pad length is taken from the overall width (REF) and the maximum gap of the mounting pad layout."
+  ]
+}

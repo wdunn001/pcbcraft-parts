@@ -15,7 +15,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | diodes | DMG2305UX | SOT-23 | done |
 | diodes | DMG3415U | SOT-23 | done |
 | diodes | DMN2041L | SOT-23 | done |
-| vishay | SI2302CDS | SOT-23 | wanted |
+| vishay | SI2302CDS | SOT-23 | done |
 | vishay | SI2301CDS | SOT-23 | wanted |
 | vishay | SI2309CDS | SOT-23 | wanted |
 | infineon | IRLML6402 | SOT-23 | done |
@@ -56,8 +56,8 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | diodes | B5819W | SOD-123 | blocked: datasheet download failed |
 | diodes | 1N5819HW | SOD-123 | done |
 | diodes | B340A | SMA | done |
-| vishay | SS14 | SMA | wanted |
-| vishay | SS34 | SMC | wanted |
+| vishay | SS14 | SMA | done |
+| vishay | SS34 | SMC | done |
 | diodes | S1M | SMA | done |
 | onsemi | MBR0520L | SOD-123 | done |
 | diodes | BZT52C3V3 | SOD-123 | done |
@@ -72,7 +72,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | littelfuse | SMAJ5.0A | SMA | wanted |
 | littelfuse | SMAJ12A | SMA | wanted |
 | littelfuse | SMCJ24A | SMC | wanted |
-| st | USBLC6-2SC6 | SOT-23-6 | wanted |
+| st | USBLC6-2SC6 | SOT-23-6 | done |
 | ti | TPD2E001 | SOT-5X3 | wanted |
 | ti | TPD4E05U06 | USON-10 | wanted |
 | nexperia | PESD5V0S1BA | SOD-323 | wanted |
@@ -101,7 +101,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | adi-trinamic | TMC2209-LA | QFN-28 EP | wanted |
 | adi-trinamic | TMC2130-LA | QFN-36 EP | wanted |
 | adi-trinamic | TMC5160A-TA | TQFP-48 EP | wanted |
-| allegro | A4988SETTR-T | QFN-28 EP | wanted |
+| allegro | A4988SETTR-T | QFN-28 EP | done |
 | ti | DRV8825 | HTSSOP-28 EP | done |
 | ti | DRV8833 | HTSSOP-16 EP | done |
 | ti | DRV8871 | HSOP-8 EP | done |
@@ -171,7 +171,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| microchip | 24LC256 | SOIC-8 | wanted |
+| microchip | 24LC256 | SOIC-8 | done |
 | microchip | 24AA02E48 | SOIC-8 | wanted |
 | microchip | 24LC02B | SOT-23-5 | wanted |
 | microchip | AT24C32E | SOIC-8 | wanted |
@@ -186,7 +186,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| infineon | FM24CL64B | SOIC-8 | wanted |
+| infineon | FM24CL64B | SOIC-8 | done |
 | infineon | FM24CL16B | SOIC-8 | wanted |
 | infineon | FM25V10 | SOIC-8 | wanted |
 | infineon | FM25CL64B | SOIC-8 | wanted |

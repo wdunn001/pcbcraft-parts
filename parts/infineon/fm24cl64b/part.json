@@ -1,0 +1,88 @@
+{
+  "manufacturer": "Infineon",
+  "part_number": "FM24CL64B",
+  "description": "64 Kbit I2C F-RAM, 2.7 V to 3.65 V, SOIC-8",
+  "category": "memory",
+  "aliases": [
+    "FM24CL64B-G",
+    "FM24CL64B-GTR"
+  ],
+  "package": {
+    "name": "SOIC-8",
+    "distributor_strings": [
+      "SOIC-8",
+      "8-SOIC (0.154\", 3.90mm Width)",
+      "SO-8"
+    ],
+    "body": {
+      "length": 4.9,
+      "width": 3.9,
+      "height": 1.73
+    },
+    "pitch": 1.27,
+    "pins": 8,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 4.9,
+    "width": 3.9,
+    "height": 1.73
+  },
+  "class": "ic.memory",
+  "characteristics": {
+    "capacity": 65536,
+    "interface": "I2C",
+    "supply_voltage_min": 2.7,
+    "supply_voltage_max": 3.65,
+    "temperature_min": -40,
+    "temperature_max": 85
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "pullup_sda",
+        "role": "data line pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor"
+        },
+        "pins": [
+          "SDA",
+          "VDD"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "the open drain data line needs an external pull-up",
+        "page": 3,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.infineon.com/assets/row/public/documents/10/49/infineon-fm24cl64b-64-kbit-8-k-8-serial-i2c-f-ram-datasheet-en.pdf",
+    "revision": "001-84458 Rev. *K",
+    "pages": {
+      "pinout": [
+        3
+      ],
+      "package": [
+        14
+      ],
+      "characteristics": [
+        1
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "The datasheet has no land pattern. Pads are calculated from the lead span (5.84 to 6.20) and foot length (0.41 to 0.89): 1.5 x 0.6 mm, rows 5.4 mm apart."
+  ]
+}

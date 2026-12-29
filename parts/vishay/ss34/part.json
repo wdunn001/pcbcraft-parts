@@ -1,0 +1,64 @@
+{
+  "manufacturer": "Vishay",
+  "part_number": "SS34",
+  "description": "Schottky rectifier, 40 V, 3 A, SMC",
+  "category": "discrete",
+  "aliases": [],
+  "package": {
+    "name": "SMC",
+    "distributor_strings": [
+      "SMC",
+      "DO-214AB",
+      "DO214AB"
+    ],
+    "body": {
+      "length": 6.85,
+      "width": 5.9,
+      "height": 2.3
+    },
+    "pitch": 0,
+    "pins": 2,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "module",
+    "length": 6.85,
+    "width": 5.9,
+    "height": 2.3
+  },
+  "class": "diode",
+  "characteristics": {
+    "voltage_reverse_max": 40,
+    "current_forward_max": 3.0,
+    "temperature_min": -55,
+    "temperature_max": 150
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.vishay.com/docs/88751/ss32.pdf",
+    "revision": "23-Apr-2020, document 88751",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        3
+      ],
+      "characteristics": [
+        1
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "Pin 1 is the cathode (banded end).",
+    "Pad length is taken from the overall width (REF) and the maximum gap of the mounting pad layout."
+  ]
+}

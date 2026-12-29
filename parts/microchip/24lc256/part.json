@@ -1,0 +1,70 @@
+{
+  "manufacturer": "Microchip",
+  "part_number": "24LC256",
+  "description": "256 Kbit I2C EEPROM, 2.5 V to 5.5 V, SOIC-8",
+  "category": "memory",
+  "aliases": [
+    "24LC256-I/SN",
+    "24LC256T-I/SN"
+  ],
+  "package": {
+    "name": "SOIC-8 SN",
+    "distributor_strings": [
+      "SOIC-8",
+      "8-SOIC (0.154\", 3.90mm Width)",
+      "SOIC N-8"
+    ],
+    "body": {
+      "length": 4.9,
+      "width": 3.9,
+      "height": 1.75
+    },
+    "pitch": 1.27,
+    "pins": 8,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 4.9,
+    "width": 3.9,
+    "height": 1.75
+  },
+  "class": "ic.memory",
+  "characteristics": {
+    "capacity": 262144,
+    "interface": "I2C",
+    "supply_voltage_min": 2.5,
+    "supply_voltage_max": 5.5,
+    "temperature_min": -40,
+    "temperature_max": 85
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/21203R.pdf",
+    "revision": "DS21203R",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        17,
+        18
+      ],
+      "characteristics": [
+        1
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "Only the narrow SN package is described; the 208 mil SM package needs its own footprint.",
+    "The automotive grade reaches 125 C."
+  ]
+}
