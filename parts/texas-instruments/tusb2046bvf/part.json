@@ -1,0 +1,210 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "TUSB2046BVF",
+  "description": "4 port full speed USB hub controller, 3.3 V",
+  "category": "interfaces",
+  "aliases": [
+    "TUSB2046BVFR"
+  ],
+  "package": {
+    "name": "LQFP-32 7 x 7 mm",
+    "distributor_strings": [
+      "LQFP-32",
+      "32-LQFP (7x7)"
+    ],
+    "body": {
+      "length": 7.0,
+      "width": 7.0,
+      "height": 1.6
+    },
+    "pitch": 0.8,
+    "pins": 32,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "qfp",
+    "length": 7.0,
+    "width": 7.0,
+    "height": 1.6
+  },
+  "class": "ic.interface",
+  "characteristics": {
+    "protocol": "USB 2.0 full speed hub",
+    "isolated": false,
+    "supply_voltage_min": 3.0,
+    "supply_voltage_max": 3.6,
+    "temperature_min": 0,
+    "temperature_max": 70
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "r_series",
+        "role": "series resistor",
+        "prefix": "R",
+        "quantity": 10,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "DP0",
+          "DM0",
+          "DP1",
+          "DM1",
+          "DP2",
+          "DM2",
+          "DP3",
+          "DM3",
+          "DP4",
+          "DM4"
+        ],
+        "value": "22",
+        "rating": "5 percent",
+        "why": "series resistor in every USB data line",
+        "page": 6,
+        "candidates": []
+      },
+      {
+        "id": "y1",
+        "role": "crystal",
+        "prefix": "Y",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "crystal",
+          "limits": {
+            "frequency": {
+              "min": 6000000,
+              "max": 6000000
+            }
+          }
+        },
+        "pins": [
+          "XTAL1",
+          "XTAL2"
+        ],
+        "value": "6 MHz",
+        "rating": "",
+        "why": "fundamental crystal, 20 pF load, shunt capacitance up to 7 pF, ESR up to 50 ohm",
+        "page": 11,
+        "candidates": []
+      },
+      {
+        "id": "c_x1",
+        "role": "load capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "XTAL1",
+          "GND"
+        ],
+        "value": "27 pF",
+        "rating": "",
+        "why": "crystal load capacitor",
+        "page": 11,
+        "candidates": []
+      },
+      {
+        "id": "c_x2",
+        "role": "load capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "#XTAL_OUT",
+          "GND"
+        ],
+        "value": "27 pF",
+        "rating": "",
+        "why": "crystal load capacitor on the crystal side of the damping resistor",
+        "page": 11,
+        "candidates": []
+      },
+      {
+        "id": "r_d",
+        "role": "damping resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "XTAL2",
+          "#XTAL_OUT"
+        ],
+        "value": "1.5 k",
+        "rating": "",
+        "why": "crystal drive trim resistor",
+        "page": 11,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "other",
+        "pins": [
+          "GND"
+        ],
+        "text": "Tie both ground pins to ground.",
+        "page": 4
+      },
+      {
+        "kind": "other",
+        "pins": [
+          "XTAL2"
+        ],
+        "text": "Leave XTAL2 open when a 48 MHz clock drives TSTPLL/48MCLK.",
+        "page": 4
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/tusb2046b.pdf",
+    "revision": "SLLS413L \u2013 FEBRUARY 2000 \u2013 REVISED JUNE 2017",
+    "pages": {
+      "pinout": [
+        4,
+        5
+      ],
+      "package": [
+        30,
+        31
+      ],
+      "application": [
+        6,
+        11
+      ],
+      "characteristics": [
+        6
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing 4219769.",
+    "Body length and width are the outline drawing nominal or mid values; height is the stated maximum.",
+    "The upstream and downstream pull-up and pull-down resistors and the supply decoupling follow the application figures and are not listed here.",
+    "The land pattern drawing shows a centre label 33 but no thermal pad in the outline; no centre pad is made.",
+    "supply_voltage_min is 3.0 V, from datasheet page 6.",
+    "supply_voltage_max is 3.6 V, from datasheet page 6.",
+    "temperature_min is 0 degC, from datasheet page 6.",
+    "temperature_max is 70 degC, from datasheet page 6."
+  ]
+}
