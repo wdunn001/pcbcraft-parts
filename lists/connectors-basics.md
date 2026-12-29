@@ -172,13 +172,13 @@ Status is `done`, `wanted` or `blocked` with the reason. Within a section the mo
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Worldsemi | WS2812B | 5050 | wanted |
-| Worldsemi | WS2812B-2020 | 2020 | wanted |
-| Worldsemi | WS2812C-2020 | 2020 | wanted |
-| Worldsemi | WS2813 | 5050 | wanted |
-| Opsco | SK6812 | 5050 | wanted |
-| Opsco | SK6812MINI-E | 3228 reverse mount | wanted |
-| Opsco | SK6805-EC15 | 1515 | wanted |
+| Worldsemi | WS2812B | 5050 | done |
+| Worldsemi | WS2812B-2020 | 2020 | blocked: no datasheet could be fetched |
+| Worldsemi | WS2812C-2020 | 2020 | blocked: no datasheet could be fetched |
+| Worldsemi | WS2813 | 5050 | blocked: no datasheet could be fetched |
+| LED Color | SK6812 | 5050 | done |
+| Opsco | SK6812MINI-E | 3228 reverse mount | blocked: the recommended layout does not dimension the board cutout or the space between pad columns |
+| Opsco | SK6805-EC15 | 1515 | blocked: only a reseller-branded datasheet was found |
 | APA | APA102-2020 | 2020 | wanted |
 | APA | APA102C | 5050 | wanted |
 | Wurth Elektronik | 1312121320437 | addressable 5050 | wanted |

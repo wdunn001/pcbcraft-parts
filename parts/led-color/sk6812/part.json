@@ -1,0 +1,89 @@
+{
+ "manufacturer": "LED Color",
+ "part_number": "SK6812",
+ "description": "Addressable RGB LED with built-in driver, 5050, single-wire data",
+ "category": "led",
+ "aliases": [],
+ "package": {
+  "name": "5050 addressable LED",
+  "distributor_strings": [
+   "5050",
+   "SK6812 5050"
+  ],
+  "body": {
+   "length": 5.0,
+   "width": 5.0,
+   "height": 1.6
+  },
+  "pitch": null,
+  "pins": 4,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 5.0,
+  "width": 5.0,
+  "height": 1.6
+ },
+ "class": "led",
+ "characteristics": {
+  "color": "red, green, blue",
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [
+   {
+    "role": "driver",
+    "class": "ic",
+    "quantity": 1
+   }
+  ],
+  "positions": [
+   {
+    "id": "decoupling",
+    "role": "decoupling capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "VDD",
+     "VSS"
+    ],
+    "value": "100 nF",
+    "rating": "",
+    "why": "the typical application circuit puts one at each LED supply pin",
+    "page": 7,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf",
+  "revision": "SPC / SK6812, Rev. 01",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    2
+   ],
+   "application": [
+    7
+   ]
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "Pin 1 is VSS at the chamfered corner (pages 2 and 3). This numbering is not the WS2812B numbering.",
+  "The application circuit on page 7 shows the WS2812B style numbers, which contradict the pin table; the table was used.",
+  "Pad width 1.5 mm and the 3.4 mm gap are from the drawing; pad height 1.0 mm and the 4.2 mm span are the part terminals."
+ ]
+}
