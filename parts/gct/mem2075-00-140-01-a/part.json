@@ -1,0 +1,75 @@
+{
+ "manufacturer": "GCT",
+ "part_number": "MEM2075-00-140-01-A",
+ "description": "microSD card connector, push-push, surface mount, normally open card detect",
+ "category": "connector",
+ "aliases": [],
+ "package": {
+  "name": "microSD push-push",
+  "distributor_strings": [
+   "microSD",
+   "TF push-push"
+  ],
+  "body": {
+   "length": 14.5,
+   "width": 15.05,
+   "height": 1.4
+  },
+  "pitch": 1.1,
+  "pins": 10,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 14.5,
+  "width": 15.05,
+  "height": 1.4
+ },
+ "class": "connector",
+ "characteristics": {
+  "positions_count": 8,
+  "pitch": 1.1,
+  "current_max": 0.5,
+  "temperature_min": -25,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "keep_out",
+    "pins": [],
+    "area": [
+     -9.63,
+     3.5,
+     0.57,
+     7.55
+    ],
+    "page": 1,
+    "text": "The maker marks this area under the connector as keep out."
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://gct.co/files/drawings/mem2075.pdf",
+  "revision": "A1, 10/09/20",
+  "pages": {
+   "pinout": [
+    1
+   ],
+   "package": [
+    1
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "The detect switch closes between DET and the shell when a card is in (page 1).",
+  "The card sticks out past the body on the +y side: 5.6 mm unlocked, by the top view on page 1."
+ ]
+}

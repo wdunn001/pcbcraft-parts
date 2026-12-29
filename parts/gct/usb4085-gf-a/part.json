@@ -1,0 +1,74 @@
+{
+ "manufacturer": "GCT",
+ "part_number": "USB4085-GF-A",
+ "description": "USB Type-C receptacle, USB 2.0, right angle, top mount, through hole",
+ "category": "connector",
+ "aliases": [
+  "USB4085-30-A"
+ ],
+ "package": {
+  "name": "USB4085",
+  "distributor_strings": [
+   "USB-C",
+   "Type-C 16P THT"
+  ],
+  "body": {
+   "length": 9.17,
+   "width": 8.94,
+   "height": 3.16
+  },
+  "pitch": 0.85,
+  "pins": 17,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 9.17,
+  "width": 8.94,
+  "height": 3.16
+ },
+ "class": "connector",
+ "characteristics": {
+  "positions_count": 16,
+  "pitch": 0.85,
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "other",
+    "pins": [
+     "SHELL"
+    ],
+    "value_mm": 1.74,
+    "page": 2,
+    "text": "Put the board edge 1.74 mm from the rear shell stake centres, as in the recommended layout."
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://gct.co/files/drawings/usb4085.pdf",
+  "revision": "B, 28/02/23",
+  "pages": {
+   "pinout": [
+    1
+   ],
+   "package": [
+    1,
+    2
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "The body overhangs the board edge by about 2.5 mm.",
+  "Ratings from page 1: 5 A in total on VBUS, 6.25 A on GND, 1.25 A on each CC pin, 48 V DC."
+ ]
+}

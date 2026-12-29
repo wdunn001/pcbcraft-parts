@@ -8,15 +8,15 @@ Status is `done`, `wanted` or `blocked` with the reason. Within a section the mo
 |---|---|---|---|
 | GCT | USB4105-GF-A | USB-C 2.0, 16 pin, right angle SMT | done |
 | HRO | TYPE-C-31-M-12 | USB-C 2.0, 16 pin SMT | wanted |
-| GCT | USB4085-GF-A | USB-C 2.0, right angle THT | wanted |
-| GCT | USB4125-GF-A | USB-C power only, 6 pin | wanted |
-| GCT | USB4135-GF-A | USB-C power only, 6 pin | wanted |
+| GCT | USB4085-GF-A | USB-C 2.0, right angle THT | done |
+| GCT | USB4125-GF-A | USB-C power only, 6 pin | done |
+| GCT | USB4135-GF-A | USB-C power only, 6 pin | blocked: the maker refused the automated drawing fetch |
 | Amphenol ICC | 12401610E4#2A | USB-C 3.1, 24 pin | wanted |
 | Molex | 105450-0101 | USB-C 3.1, 24 pin | wanted |
 | Amphenol ICC | 10118194-0001LF | Micro USB B SMT | wanted |
 | Amphenol ICC | 10103594-0001LF | Micro USB B SMT | wanted |
 | Molex | 47346-0001 | Micro USB B SMT | wanted |
-| GCT | USB3076-30-A | Micro USB B SMT | wanted |
+| GCT | USB3076-30-A | Micro USB B SMT | blocked: the maker refused the automated drawing fetch |
 | Wurth Elektronik | 629105150521 | Micro USB B SMT | wanted |
 
 ## JST connectors
@@ -102,12 +102,12 @@ Status is `done`, `wanted` or `blocked` with the reason. Within a section the mo
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| GCT | MEM2075 | microSD push-push SMT | wanted |
+| GCT | MEM2075-00-140-01-A | microSD push-push SMT | done |
 | Molex | 104031-0811 | microSD push-pull SMT | wanted |
 | Molex | 47219-2001 | microSD hinged SMT | wanted |
 | Hirose | DM3AT-SF-PEJM5 | microSD push-push SMT | wanted |
 | Wurth Elektronik | 693072010801 | microSD SMT | wanted |
-| GCT | MEM2067 | microSD SMT | wanted |
+| GCT | MEM2067 | microSD SMT | blocked: the maker refused the automated drawing fetch |
 
 ## FPC and FFC
 
