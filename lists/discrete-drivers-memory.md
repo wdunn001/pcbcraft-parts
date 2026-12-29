@@ -175,10 +175,10 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | microchip | 24AA02E48 | SOIC-8 | wanted |
 | microchip | 24LC02B | SOT-23-5 | wanted |
 | microchip | AT24C32E | SOIC-8 | wanted |
-| st | M24C02 | SOIC-8 | wanted |
-| st | M24C64 | SOIC-8 | wanted |
-| st | M95256 | SOIC-8 | wanted |
-| onsemi | CAT24C32 | SOIC-8 | wanted |
+| st | M24C02 | SOIC-8 | done |
+| st | M24C64 | SOIC-8 | done |
+| st | M95256 | SOIC-8 | done |
+| onsemi | CAT24C32 | SOIC-8 | done |
 | microchip | 93LC46B | SOIC-8 | wanted |
 | microchip | 25LC256 | SOIC-8 | wanted |
 
