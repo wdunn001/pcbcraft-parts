@@ -1,0 +1,185 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "LM2596S-5.0",
+ "description": "Step-down regulator, fixed 5 V, 3 A, 150 kHz, TO-263",
+ "category": "power",
+ "aliases": [
+  "LM2596S-5.0/NOPB"
+ ],
+ "package": {
+  "name": "TO-263-5 KTT",
+  "distributor_strings": [
+   "TO-263-5",
+   "TO263-5",
+   "DDPAK-5",
+   "D2PAK-5",
+   "KTT0005B"
+  ],
+  "body": {
+   "length": 10.16,
+   "width": 8.64,
+   "height": 4.57
+  },
+  "pitch": 1.7,
+  "pins": 6,
+  "exposed_pad": true
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 10.16,
+  "width": 8.64,
+  "height": 4.57
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_max": 40,
+  "voltage_out": 5,
+  "current_out_max": 3,
+  "topology": "buck",
+  "temperature_min": -40,
+  "temperature_max": 125,
+  "supply_voltage_min": 4.5
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "inductor",
+    "role": "output filter inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 3.3e-05
+      }
+     }
+    },
+    "pins": [
+     "OUT",
+     "#vout"
+    ],
+    "value": "33 uH",
+    "rating": "saturation above the peak current",
+    "why": "output filter",
+    "page": 1,
+    "candidates": []
+   },
+   {
+    "id": "diode",
+    "role": "catch diode",
+    "prefix": "D",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "diode"
+    },
+    "pins": [
+     "OUT",
+     "GND"
+    ],
+    "value": "1N5824",
+    "rating": "schottky as named",
+    "why": "conducts while the switch is off",
+    "page": 1,
+    "candidates": []
+   },
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 0.00068
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "680 uF",
+    "rating": "aluminum electrolytic, above the input voltage",
+    "why": "input decoupling",
+    "page": 1,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 0.00022
+      }
+     }
+    },
+    "pins": [
+     "#vout",
+     "GND"
+    ],
+    "value": "220 uF",
+    "rating": "low ESR electrolytic",
+    "why": "output filter and loop stability",
+    "page": 1,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "text": "Keep the input capacitor, diode and ground connections short.",
+    "page": 31
+   },
+   {
+    "kind": "other",
+    "pins": [
+     "OUT"
+    ],
+    "text": "Keep the copper area on the output pin small.",
+    "page": 4
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/lm2596.pdf",
+  "revision": "SNVS124G, revised March 2023",
+  "pages": {
+   "pinout": [
+    4
+   ],
+   "package": [
+    45
+   ],
+   "application": [
+    1
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The tab is numbered pad 6 and is ground; the drawing shows it as a stepped area made here of two overlapping pads.",
+  "Add solder paste windows on the tab as your process needs.",
+  "FB connects to the regulated output on the 5 V version.",
+  "ON/OFF tied to ground keeps the regulator on.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_max 1, voltage_out 1, current_out_max 1, topology 1, temperature_min 5, temperature_max 5, supply_voltage_min 5."
+ ]
+}
