@@ -3,7 +3,7 @@
 USB-UART bridges, USB hubs, CAN, RS-485 and RS-232, Ethernet, level shifters, I2C expanders, ESD arrays and isolators.
 Within each group the most used parts come first. The package of a `wanted` row is the intended variant and is confirmed against the datasheet when the part is derived.
 
-Total 90, done 52, blocked 1, wanted 37.
+Total 90, done 54, blocked 1, wanted 35.
 
 ## USB-UART bridges
 
@@ -71,7 +71,7 @@ Total 90, done 52, blocked 1, wanted 37.
 | Microchip | LAN8720A-CP | QFN-24 | done |
 | Microchip | KSZ8081RNACA | QFN-24 | wanted |
 | Microchip | ENC28J60/SS | SSOP-28 | wanted |
-| WIZnet | W5500 | LQFP-48 | wanted |
+| WIZnet | W5500 | LQFP-48 | done |
 | Texas Instruments | DP83848CVV | LQFP-48 | wanted |
 | Texas Instruments | DP83825I | WQFN-24 | wanted |
 | Microchip | KSZ8863RLL | LQFP-48 | wanted |
@@ -112,7 +112,7 @@ Total 90, done 52, blocked 1, wanted 37.
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| STMicroelectronics | USBLC6-2SC6 | SOT-23-6 | wanted |
+| STMicroelectronics | USBLC6-2SC6 | SOT-23-6 | done |
 | Texas Instruments | TPD4E05U06DQAR | USON-10 | done |
 | Texas Instruments | TPD2E001DRLR | SOT-5X3 | done |
 | Texas Instruments | TPD4E001DBVR | SOT-23-6 | done |

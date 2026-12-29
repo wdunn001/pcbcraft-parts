@@ -1,0 +1,273 @@
+{
+  "manufacturer": "WIZnet",
+  "part_number": "W5500",
+  "description": "Hardwired TCP/IP Ethernet controller with PHY and SPI interface",
+  "category": "interfaces",
+  "aliases": [],
+  "package": {
+    "name": "LQFP-48 7 x 7 mm",
+    "distributor_strings": [
+      "LQFP-48",
+      "48-LQFP (7x7)"
+    ],
+    "body": {
+      "length": 7.0,
+      "width": 7.0,
+      "height": 1.6
+    },
+    "pitch": 0.5,
+    "pins": 48,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "qfp",
+    "length": 7.0,
+    "width": 7.0,
+    "height": 1.6
+  },
+  "class": "ic.interface",
+  "characteristics": {
+    "protocol": "Ethernet SPI",
+    "isolated": false,
+    "supply_voltage_min": 2.97,
+    "supply_voltage_max": 3.63,
+    "temperature_min": -40,
+    "temperature_max": 85
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "r_exres",
+        "role": "bias resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "EXRES1",
+          "AGND"
+        ],
+        "value": "12.4 k",
+        "rating": "1 percent",
+        "why": "bias reference for the analog circuits",
+        "page": 11,
+        "candidates": []
+      },
+      {
+        "id": "c_tocap",
+        "role": "reference capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "TOCAP",
+          "AGND"
+        ],
+        "value": "4.7 uF",
+        "rating": "",
+        "why": "reference capacitor, short trace",
+        "page": 8,
+        "candidates": []
+      },
+      {
+        "id": "c_1v2",
+        "role": "regulator capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "1V2O",
+          "AGND"
+        ],
+        "value": "10 nF",
+        "rating": "",
+        "why": "1.2 V regulator output decoupling",
+        "page": 8,
+        "candidates": []
+      },
+      {
+        "id": "y1",
+        "role": "crystal",
+        "prefix": "Y",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "crystal",
+          "limits": {
+            "frequency": {
+              "min": 25000000,
+              "max": 25000000
+            }
+          }
+        },
+        "pins": [
+          "XI/CLKIN",
+          "XO"
+        ],
+        "value": "25 MHz",
+        "rating": "",
+        "why": "clock crystal; a 3.3 V oscillator on XI/CLKIN may be used instead",
+        "page": 11,
+        "candidates": []
+      },
+      {
+        "id": "c_xi",
+        "role": "load capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "XI/CLKIN",
+          "GND"
+        ],
+        "value": "18 pF",
+        "rating": "",
+        "why": "crystal load capacitor",
+        "page": 11,
+        "candidates": []
+      },
+      {
+        "id": "c_xo",
+        "role": "load capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "#XTAL_OUT",
+          "GND"
+        ],
+        "value": "18 pF",
+        "rating": "",
+        "why": "crystal load capacitor on the crystal side of the series resistor",
+        "page": 11,
+        "candidates": []
+      },
+      {
+        "id": "r_fb",
+        "role": "feedback resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "XI/CLKIN",
+          "XO"
+        ],
+        "value": "1 M",
+        "rating": "",
+        "why": "feedback resistor across the oscillator",
+        "page": 11,
+        "candidates": []
+      },
+      {
+        "id": "r_xo",
+        "role": "series resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "XO",
+          "#XTAL_OUT"
+        ],
+        "value": "0",
+        "rating": "",
+        "why": "series resistor between XO and the crystal",
+        "page": 11,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "near",
+        "pins": [
+          "TOCAP",
+          "AGND"
+        ],
+        "text": "Keep the trace to the reference capacitor short.",
+        "page": 8
+      },
+      {
+        "kind": "other",
+        "pins": [
+          "VBG"
+        ],
+        "text": "Leave VBG floating.",
+        "page": 8
+      },
+      {
+        "kind": "other",
+        "pins": [
+          "RSVD",
+          "GND"
+        ],
+        "text": "Tie pin 23 to ground; leave the other reserved pins unconnected.",
+        "page": 9
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://docs.wiznet.io/img/products/w5500/W5500_ds_v110e.pdf",
+    "revision": "Version 1.1.0",
+    "pages": {
+      "pinout": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "package": [
+        64,
+        65
+      ],
+      "application": [
+        11
+      ],
+      "characteristics": [
+        58,
+        59
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "The datasheet has no land pattern; the pads were calculated from the outline drawing as described below.",
+    "Body length and width are the outline drawing nominal or mid values; height is the stated maximum.",
+    "Pads were calculated: 0.28 mm wide (lead width maximum 0.27 mm), 1.5 mm long, centred 4.25 mm from the middle, giving 0.5 mm beyond the 9.00 mm lead span and 0.25 mm inside the longest 0.75 mm foot.",
+    "The line transformer, its terminations and the supply bypass capacitors are not in this datasheet and are not listed.",
+    "With the crystal, the XO net is split by the series resistor: the crystal joins XI/CLKIN and the far side of that resistor.",
+    "supply_voltage_min is 2.97 V, from datasheet page 59.",
+    "supply_voltage_max is 3.63 V, from datasheet page 59.",
+    "temperature_min is -40 degC, from datasheet page 58.",
+    "temperature_max is 85 degC, from datasheet page 58."
+  ]
+}
