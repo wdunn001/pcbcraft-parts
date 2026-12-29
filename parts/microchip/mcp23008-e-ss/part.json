@@ -1,0 +1,166 @@
+{
+  "manufacturer": "Microchip",
+  "part_number": "MCP23008-E/SS",
+  "description": "8 bit I/O expander for I2C with interrupt",
+  "category": "interfaces",
+  "aliases": [
+    "MCP23008T-E/SS"
+  ],
+  "package": {
+    "name": "SSOP-20",
+    "distributor_strings": [
+      "SSOP-20",
+      "20-SSOP (0.209\", 5.30mm Width)"
+    ],
+    "body": {
+      "length": 7.2,
+      "width": 5.3,
+      "height": 2.0
+    },
+    "pitch": 0.65,
+    "pins": 20,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 7.2,
+    "width": 5.3,
+    "height": 2.0
+  },
+  "class": "ic.interface",
+  "characteristics": {
+    "protocol": "I2C",
+    "isolated": false,
+    "supply_voltage_min": 1.8,
+    "supply_voltage_max": 5.5,
+    "temperature_min": -40,
+    "temperature_max": 85
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_vcc",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VDD",
+          "VSS"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "supply bypass; the datasheet text read gives no value",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "r_scl",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "SCL",
+          "#VDD"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "bus pull-up resistor; value from the bus capacitance and current budget",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "r_sda",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "SDA",
+          "#VDD"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "bus pull-up resistor; value from the bus capacitance and current budget",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "r_reset",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "RESET",
+          "#VDD"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "reset must be biased externally",
+        "page": 5,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "other",
+        "pins": [
+          "A0",
+          "A1",
+          "A2",
+          "RESET"
+        ],
+        "text": "Address and reset pins must be biased externally.",
+        "page": 5
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/21919e.pdf",
+    "revision": "DS21919E",
+    "pages": {
+      "pinout": [
+        5
+      ],
+      "package": [
+        37
+      ],
+      "application": [],
+      "characteristics": [
+        1
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "The datasheet has no land pattern; the pads were calculated from the outline drawing as described below.",
+    "Body length and width are the outline drawing nominal or mid values; height is the stated maximum.",
+    "Pads were calculated: 0.45 mm by 1.75 mm, centred 3.6 mm from the middle, for the 7.80 mm lead span, 0.55 to 0.95 mm foot and 0.65 mm pitch of drawing C04-072B.",
+    "supply_voltage_min is 1.8 V, from datasheet page 1.",
+    "supply_voltage_max is 5.5 V, from datasheet page 1.",
+    "temperature_min is -40 degC, from datasheet page 1.",
+    "temperature_max is 85 degC, from datasheet page 1."
+  ]
+}

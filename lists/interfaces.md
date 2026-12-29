@@ -3,7 +3,7 @@
 USB-UART bridges, USB hubs, CAN, RS-485 and RS-232, Ethernet, level shifters, I2C expanders, ESD arrays and isolators.
 Within each group the most used parts come first. The package of a `wanted` row is the intended variant and is confirmed against the datasheet when the part is derived.
 
-Total 90, done 56, blocked 1, wanted 33.
+Total 90, done 59, blocked 1, wanted 30.
 
 ## USB-UART bridges
 
@@ -19,7 +19,7 @@ Total 90, done 56, blocked 1, wanted 33.
 | FTDI | FT232RL | SSOP-28 | wanted |
 | FTDI | FT231XS | SSOP-20 | wanted |
 | FTDI | FT2232HL | LQFP-64 | wanted |
-| Microchip | MCP2221A-I/SL | SOIC-14 | wanted |
+| Microchip | MCP2221A-I/SL | SOIC-14 | done |
 
 ## USB hubs
 
@@ -45,7 +45,7 @@ Total 90, done 56, blocked 1, wanted 33.
 | Microchip | MCP2551-I/SN | SOIC-8 | done |
 | Microchip | MCP2562FD-E/SN | SOIC-8 | done |
 | Microchip | MCP2515-I/SO | SOIC-18 | done |
-| Microchip | MCP2518FDT-E/SL | SOIC-14 | wanted |
+| Microchip | MCP2518FDT-E/SL | SOIC-14 | done |
 
 ## RS-485 and RS-232
 
@@ -104,7 +104,7 @@ Total 90, done 56, blocked 1, wanted 33.
 | Texas Instruments | TCA6408APWR | TSSOP-16 | done |
 | Texas Instruments | TCA9546APWR | TSSOP-16 | done |
 | Microchip | MCP23017-E/SS | SSOP-28 | done |
-| Microchip | MCP23008-E/SS | SSOP-20 | wanted |
+| Microchip | MCP23008-E/SS | SSOP-20 | done |
 | NXP | PCA9685PW | TSSOP-28 | wanted |
 | Texas Instruments | P82B96DR | SOIC-8 | done |
 

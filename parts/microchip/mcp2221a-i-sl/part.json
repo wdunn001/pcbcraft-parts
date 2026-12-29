@@ -1,0 +1,168 @@
+{
+  "manufacturer": "Microchip",
+  "part_number": "MCP2221A-I/SL",
+  "description": "USB 2.0 to I2C and UART converter with four GPIO pins",
+  "category": "interfaces",
+  "aliases": [
+    "MCP2221AT-I/SL"
+  ],
+  "package": {
+    "name": "SOIC-14 narrow",
+    "distributor_strings": [
+      "SOIC-14",
+      "14-SOIC (0.154\", 3.90mm Width)"
+    ],
+    "body": {
+      "length": 8.65,
+      "width": 3.9,
+      "height": 1.75
+    },
+    "pitch": 1.27,
+    "pins": 14,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 8.65,
+    "width": 3.9,
+    "height": 1.75
+  },
+  "class": "ic.interface",
+  "characteristics": {
+    "protocol": "USB to UART and I2C",
+    "isolated": false,
+    "supply_voltage_min": 3.0,
+    "supply_voltage_max": 5.5,
+    "temperature_min": -40,
+    "temperature_max": 85
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_vusb",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VUSB",
+          "VSS"
+        ],
+        "value": "0.33 uF",
+        "rating": "",
+        "why": "internal 3.3 V supply bypass, 0.22 to 0.47 uF ceramic",
+        "page": 17,
+        "candidates": []
+      },
+      {
+        "id": "c_vcc",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VDD",
+          "VSS"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "supply bypass; the datasheet text read gives no value",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "r_sda",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "SDA",
+          "#VDD"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "bus pull-up resistor; value from the bus capacitance and current budget",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "r_scl",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "SCL",
+          "#VDD"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "bus pull-up resistor; value from the bus capacitance and current budget",
+        "page": 0,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "near",
+        "pins": [
+          "VUSB",
+          "VSS"
+        ],
+        "text": "Bypass VUSB locally with a ceramic capacitor.",
+        "page": 15
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/20005565B.pdf",
+    "revision": "DS20005565B",
+    "pages": {
+      "pinout": [
+        3
+      ],
+      "package": [
+        66,
+        67
+      ],
+      "application": [
+        17
+      ],
+      "characteristics": [
+        1,
+        58
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing C04-2065.",
+    "Body length and width are the outline drawing nominal or mid values; height is the stated maximum.",
+    "USB termination resistors and the oscillator are inside the device.",
+    "supply_voltage_min is 3.0 V, from datasheet page 58.",
+    "supply_voltage_max is 5.5 V, from datasheet page 58.",
+    "temperature_min is -40 degC, from datasheet page 1.",
+    "temperature_max is 85 degC, from datasheet page 1."
+  ]
+}
