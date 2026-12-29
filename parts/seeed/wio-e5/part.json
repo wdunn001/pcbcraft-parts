@@ -1,0 +1,115 @@
+{
+ "manufacturer": "Seeed",
+ "part_number": "Wio-E5",
+ "description": "LoRaWAN radio module with a built-in microcontroller",
+ "category": "mcu-wireless",
+ "aliases": [
+  "LoRa-E5",
+  "317990687"
+ ],
+ "package": {
+  "name": "Wio-E5 module 12x12 mm",
+  "distributor_strings": [
+   "Module",
+   "SMD Module",
+   "SMD,12x12mm"
+  ],
+  "body": {
+   "length": 12,
+   "width": 12,
+   "height": 2.5
+  },
+  "pitch": 1.25,
+  "pins": 28,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 12,
+  "width": 12,
+  "height": 2.5
+ },
+ "class": "module.wireless",
+ "characteristics": {
+  "supply_voltage_min": 1.8,
+  "supply_voltage_max": 3.6,
+  "protocols": "LoRaWAN, LoRa",
+  "flash": 262144
+ },
+ "structure": {
+  "integral": [
+   {
+    "role": "system on chip",
+    "class": "ic.microcontroller",
+    "quantity": 1
+   }
+  ],
+  "positions": [
+   {
+    "id": "c-vcc",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 4.7e-06,
+       "max": 4.7e-06
+      }
+     }
+    },
+    "pins": [
+     "VCC",
+     "GND"
+    ],
+    "value": "4.7uF",
+    "rating": "",
+    "why": "drawn on the supply in the reference design",
+    "page": 15,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "other",
+    "pins": [
+     "RFIO"
+    ],
+    "text": "Run RFIO to the antenna or connector as a 50 ohm trace.",
+    "page": 15
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://files.seeedstudio.com/products/317990687/res/LoRa-E5%20module%20datasheet_V1.0.pdf",
+  "revision": "1.0",
+  "pages": {
+   "pinout": [
+    5
+   ],
+   "package": [
+    13,
+    14
+   ],
+   "application": [
+    15
+   ]
+  },
+  "characteristic_pages": {
+   "supply_voltage_min": 6,
+   "supply_voltage_max": 6,
+   "protocols": 3,
+   "flash": 16
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Leave PB0 unconnected.",
+  "Pad width 1.0 mm, length 2.3 mm and pitch 1.25 mm are read from the layout figure."
+ ]
+}

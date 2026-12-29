@@ -68,7 +68,7 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | Microchip | ATMEGA1284P-AU | TQFP-44 | done |
 | Microchip | ATMEGA4809-AF | TQFP-48 | wanted |
 | Microchip | ATTINY84A-SSU | SOIC-14 | done |
-| Microchip | ATTINY13A-SSU | SOIC-8 | wanted |
+| Microchip | ATTINY13A-SSU | SOIC-8 | done |
 | Microchip | ATTINY402-SSNR | SOIC-8 | done |
 | Microchip | ATTINY1616-MNR | VQFN-20 | done |
 | Microchip | ATSAMD21G18A-AU | TQFP-48 | wanted |
@@ -85,7 +85,7 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | Nordic Semiconductor | NRF24L01P | QFN-20 | done |
 | Seeed | XIAO ESP32C3 | castellated board | wanted |
 | Seeed | XIAO RP2040 | castellated board | wanted |
-| Seeed | Wio-E5 | SMD module | wanted |
+| Seeed | Wio-E5 | SMD module | done |
 | WCH | CH32V003F4P6 | TSSOP-20 | wanted |
 | WCH | CH32V003J4M6 | SOP-8 | wanted |
 | WCH | CH552G | SOP-16 | wanted |

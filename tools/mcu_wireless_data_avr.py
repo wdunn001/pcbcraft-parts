@@ -220,3 +220,14 @@ chip("ATMEGA328PB-AU", 32768, 2048, 20e6, 1.8, 5.5, (1, 1, 1, 1),
      url="https://ww1.microchip.com/downloads/en/DeviceDoc/40001906A.pdf",
      revision="DS40001906A", pages={"pinout": [14], "package": [397], "application": []},
      notes=nodecouple("The datasheet has no land pattern; the pads are calculated from the package table."))
+
+# ATtiny13A
+chip("ATTINY13A-SSU", 1024, 64, 20e6, 1.8, 5.5, (1, 1, 1, 1),
+     description="8-bit AVR microcontroller, 1 KB flash, SOIC-8", aliases=["ATTINY13A-SSUR"],
+     package_name="SOIC-8 3.9 mm", distributor_strings=["SOIC-8", "8-SOIC (0.154\", 3.90mm Width)", "SOIC-8-150mil"],
+     footprint="soic-8-3.9x4.9-p1.27", body={"length": 4.9, "width": 3.9, "height": 1.75}, pitch=1.27, model="soic",
+     expect_pins=8, pads=two_rows(4, 1.27, 2.7, 1.55, 0.6),
+     pins=pins("1 PB5/RESET B; 2 PB3 B; 3 PB4 B; 4 GND P; 5 PB0 B; 6 PB1 B; 7 PB2 B; 8 VCC P"),
+     url="https://ww1.microchip.com/downloads/en/DeviceDoc/ATtiny13A-Data-Sheet-DS40002307A.pdf",
+     revision="DS40002307A", pages={"pinout": [8], "package": [174, 175, 176], "application": []},
+     notes=nodecouple("Height is the maximum from the package table."))

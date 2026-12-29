@@ -81,3 +81,26 @@ parts.append({
     "notes": ["The datasheet prints no land pattern. Each pad is calculated as 2 mm by 1.2 mm centred on the castellation.",
               "Pads are numbered down the left side and up the right side, as in the pin diagram."],
 })
+
+e5_pads = (row(1, -6.0, -3.75, 7, 1.25, 2.3, 1.0, "down") + row(8, -3.75, 6.0, 7, 1.25, 1.0, 2.3, "right")
+           + row(15, 6.0, 3.75, 7, 1.25, 2.3, 1.0, "up") + row(22, 3.75, -6.0, 7, 1.25, 1.0, 2.3, "left"))
+parts.append({
+    "manufacturer": "Seeed", "part_number": "Wio-E5", "list_name": "Wio-E5",
+    "class": "module.wireless", "description": "LoRaWAN radio module with a built-in microcontroller",
+    "aliases": ["LoRa-E5", "317990687"], "package_name": "Wio-E5 module 12x12 mm",
+    "distributor_strings": ["Module", "SMD Module", "SMD,12x12mm"],
+    "footprint": "wio-e5", "body": {"length": 12, "width": 12, "height": 2.5},
+    "pitch": 1.25, "exposed_pad": False, "model": "module",
+    "values": {"supply_voltage_min": (1.8, 6), "supply_voltage_max": (3.6, 6), "protocols": ("LoRaWAN, LoRa", 3), "flash": (262144, 16)},
+    "integral": [{"role": "system on chip", "class": "ic.microcontroller", "quantity": 1}],
+    "positions": [{"id": "c-vcc", "role": "supply capacitor", "prefix": "C", "quantity": 1, "required": True,
+                   "requirement": {"class": "capacitor", "limits": {"capacitance": {"min": 4.7e-6, "max": 4.7e-6}}},
+                   "pins": ["VCC", "GND"], "value": "4.7uF", "rating": "",
+                   "why": "drawn on the supply in the reference design", "page": 15, "candidates": []}],
+    "rules": [{"kind": "other", "pins": ["RFIO"], "text": "Run RFIO to the antenna or connector as a 50 ohm trace.", "page": 15}],
+    "url": "https://files.seeedstudio.com/products/317990687/res/LoRa-E5%20module%20datasheet_V1.0.pdf", "revision": "1.0",
+    "pages": {"pinout": [5], "package": [13, 14], "application": [15]},
+    "pins": pins("1 VCC P; 2,14,16,22 GND P; 3 PA13 B; 4 PA14 B; 5 PB15 B; 6 PA15 B; 7 PB4 B; 8 PB3 B; 9 PB7 B; 10 PB6 B; 11 PB5 B; 12 PC1 B; 13 PC0 B; 15 RFIO B; 17 RST B; 18 PA3 B; 19 PA2 B; 20 PB10 B; 21 PA9 B; 23 PA0 B; 24 PB13 B; 25 PB9 B; 26 PB14 B; 27 PA10 B; 28 PB0 N"),
+    "expect_pins": 28, "pads": e5_pads,
+    "notes": ["Leave PB0 unconnected.", "Pad width 1.0 mm, length 2.3 mm and pitch 1.25 mm are read from the layout figure."],
+})
