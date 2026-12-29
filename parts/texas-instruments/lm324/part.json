@@ -1,0 +1,101 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "LM324",
+ "description": "Quad operational amplifier, SOIC-14",
+ "category": "sensing-analog",
+ "aliases": [
+  "LM324ADR",
+  "LM324DR",
+  "LM324DRE4",
+  "LM324DRG4"
+ ],
+ "package": {
+  "name": "SOIC-14 D",
+  "distributor_strings": [
+   "SOIC-14",
+   "SO-14",
+   "SOP-14",
+   "D0014A"
+  ],
+  "body": {
+   "length": 8.65,
+   "width": 3.9,
+   "height": 1.75
+  },
+  "pitch": 1.27,
+  "pins": 14,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 8.65,
+  "width": 3.9,
+  "height": 1.75
+ },
+ "class": "ic.amplifier",
+ "characteristics": {},
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cbypass",
+    "role": "supply bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "V+",
+     "V-"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "supply decoupling",
+    "page": 25,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "V+",
+     "V-"
+    ],
+    "text": "Place the bypass capacitor as close as possible to V+ and V-.",
+    "page": 25
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/lm324.pdf",
+  "revision": "SLOS066AE, revised September 2025",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    49,
+    50
+   ],
+   "application": [
+    25
+   ],
+   "characteristics": {}
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": [
+  "Supply limits differ between versions (B versions 3 to 36 V)."
+ ]
+}

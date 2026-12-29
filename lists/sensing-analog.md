@@ -79,17 +79,17 @@ Package is the one wanted; the part folder states what the datasheet shows.
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Texas Instruments | LM358 | SOIC-8 | wanted |
-| Texas Instruments | LM324 | SOIC-14 | wanted |
-| Texas Instruments | TLV9001 | SOT-23-5, SC70-5 | wanted |
-| Texas Instruments | TLV9002 | SOIC-8, VSSOP-8 | wanted |
-| Texas Instruments | TLV9004 | SOIC-14, TSSOP-14 | wanted |
-| Texas Instruments | OPA333 | SOT-23-5 | wanted |
-| Texas Instruments | OPA2333 | SOIC-8 | wanted |
-| Texas Instruments | OPA340 | SOT-23-5 | wanted |
-| Texas Instruments | TL072 | SOIC-8 | wanted |
-| Texas Instruments | NE5532 | SOIC-8 | wanted |
-| Texas Instruments | LMV321 | SOT-23-5 | wanted |
+| Texas Instruments | LM358 | SOIC-8 | done |
+| Texas Instruments | LM324 | SOIC-14 | done |
+| Texas Instruments | TLV9001 | SOT-23-5, SC70-5 | done |
+| Texas Instruments | TLV9002 | SOIC-8, VSSOP-8 | done |
+| Texas Instruments | TLV9004 | SOIC-14, TSSOP-14 | done |
+| Texas Instruments | OPA333 | SOT-23-5 | done |
+| Texas Instruments | OPA2333 | SOIC-8 | done |
+| Texas Instruments | OPA340 | SOT-23-5 | done |
+| Texas Instruments | TL072 | SOIC-8 | done |
+| Texas Instruments | NE5532 | SOIC-8 | done |
+| Texas Instruments | LMV321 | SOT-23-5 | done |
 | Microchip | MCP6001 | SOT-23-5 | wanted |
 | Microchip | MCP6002 | SOIC-8 | wanted |
 | Analog Devices | AD8605 | SOT-23-5 | wanted |
@@ -98,10 +98,10 @@ Package is the one wanted; the part folder states what the datasheet shows.
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Texas Instruments | LM393 | SOIC-8 | wanted |
-| Texas Instruments | LM339 | SOIC-14 | wanted |
-| Texas Instruments | TLV3201 | SOT-23-5 | wanted |
-| Texas Instruments | TLV7011 | SOT-23-5 | wanted |
+| Texas Instruments | LM393 | SOIC-8 | done |
+| Texas Instruments | LM339 | SOIC-14 | done |
+| Texas Instruments | TLV3201 | SOT-23-5 | done |
+| Texas Instruments | TLV7011 | SOT-23-5 | done |
 
 ## Temperature and humidity
 

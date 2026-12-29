@@ -1,0 +1,104 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TL072",
+ "description": "Dual JFET input operational amplifier, SOIC-8",
+ "category": "sensing-analog",
+ "aliases": [
+  "TL072ACDR",
+  "TL072ACDRE4",
+  "TL072ACDRG4",
+  "TL072BCDR",
+  "TL072CDR",
+  "TL072HIDR",
+  "TL072IDR"
+ ],
+ "package": {
+  "name": "SOIC-8 D",
+  "distributor_strings": [
+   "SOIC-8",
+   "SO-8",
+   "SOP-8",
+   "D0008A"
+  ],
+  "body": {
+   "length": 4.9,
+   "width": 3.9,
+   "height": 1.75
+  },
+  "pitch": 1.27,
+  "pins": 8,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 4.9,
+  "width": 3.9,
+  "height": 1.75
+ },
+ "class": "ic.amplifier",
+ "characteristics": {},
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cbypass",
+    "role": "supply bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "V+",
+     "V-"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "supply decoupling",
+    "page": 32,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "V+",
+     "V-"
+    ],
+    "text": "Place the bypass capacitor as close as possible to V+ and V-.",
+    "page": 32
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tl072.pdf",
+  "revision": "SLOS080W, revised July 2025",
+  "pages": {
+   "pinout": [
+    5
+   ],
+   "package": [
+    76,
+    77
+   ],
+   "application": [
+    32
+   ],
+   "characteristics": {}
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": [
+  "Supply limits differ between versions; read the datasheet table for the ordered suffix."
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "LM393",
+ "description": "Dual open collector comparator, SOIC-8",
+ "category": "sensing-analog",
+ "aliases": [
+  "LM393ADR",
+  "LM393BIDR",
+  "LM393BIDRG4",
+  "LM393DR",
+  "LM393DRG3"
+ ],
+ "package": {
+  "name": "SOIC-8 D",
+  "distributor_strings": [
+   "SOIC-8",
+   "SO-8",
+   "SOP-8",
+   "D0008A"
+  ],
+  "body": {
+   "length": 4.9,
+   "width": 3.9,
+   "height": 1.75
+  },
+  "pitch": 1.27,
+  "pins": 8,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 4.9,
+  "width": 3.9,
+  "height": 1.75
+ },
+ "class": "ic",
+ "characteristics": {},
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cbypass",
+    "role": "supply bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VCC",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "supply decoupling",
+    "page": 20,
+    "candidates": []
+   },
+   {
+    "id": "rpull_out1",
+    "role": "OUT1 pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "OUT1"
+    ],
+    "value": "",
+    "rating": "",
+    "why": "open collector output",
+    "page": 1,
+    "candidates": []
+   },
+   {
+    "id": "rpull_out2",
+    "role": "OUT2 pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "OUT2"
+    ],
+    "value": "",
+    "rating": "",
+    "why": "open collector output",
+    "page": 1,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "VCC",
+     "GND"
+    ],
+    "text": "Place the bypass capacitor as close as possible to VCC and GND.",
+    "page": 20
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/lm393.pdf",
+  "revision": "SLCS005AH, revised April 2025",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    43,
+    44
+   ],
+   "application": [
+    20
+   ],
+   "characteristics": {}
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": [
+  "Supply limits differ between versions."
+ ]
+}
