@@ -1,0 +1,63 @@
+{
+ "manufacturer": "Same Sky",
+ "part_number": "PJ-102A",
+ "description": "DC power jack, right angle, through hole, 2.0 mm centre pin, 2.5 A",
+ "category": "connector",
+ "aliases": [],
+ "package": {
+  "name": "DC jack 2.0 mm",
+  "distributor_strings": [
+   "DC jack 5.5x2.0",
+   "barrel jack"
+  ],
+  "body": {
+   "length": 14.4,
+   "width": 9.0,
+   "height": 11.0
+  },
+  "pitch": null,
+  "pins": 3,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 14.4,
+  "width": 9.0,
+  "height": 11.0
+ },
+ "class": "connector",
+ "characteristics": {
+  "positions_count": 3,
+  "current_max": 2.5,
+  "temperature_min": -25,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.sameskydevices.com/product/resource/pj-102a.pdf",
+  "revision": "03/11/2025",
+  "pages": {
+   "pinout": [
+    2
+   ],
+   "package": [
+    2
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "Rated 24 V DC, mating plug outer diameter 5.5 mm (pages 1 and 2).",
+  "The socket opening faces -x.",
+  "Pin 3 is the switch contact that rests on the sleeve contact.",
+  "Slots are 1.0 x 1.6 mm. The pin 3 pad is 3.0 mm long, after the 3.00 mm dimension at that slot; the other copper sizes were chosen."
+ ]
+}

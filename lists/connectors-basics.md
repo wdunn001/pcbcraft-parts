@@ -80,10 +80,10 @@ Status is `done`, `wanted` or `blocked` with the reason. Within a section the mo
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Same Sky | PJ-102A | 2.1 mm THT | wanted |
-| Same Sky | PJ-102AH | 2.1 mm THT | wanted |
-| Same Sky | PJ-102B | 2.5 mm THT | wanted |
-| Same Sky | PJ-002A | 2.0 mm THT | wanted |
+| Same Sky | PJ-102A | 2.1 mm THT | done |
+| Same Sky | PJ-102AH | 2.1 mm THT | done |
+| Same Sky | PJ-102B | 2.5 mm THT | done |
+| Same Sky | PJ-002A | 2.0 mm THT | done |
 | Wurth Elektronik | 694106301002 | 2.1 mm THT | wanted |
 
 ## Terminal blocks
