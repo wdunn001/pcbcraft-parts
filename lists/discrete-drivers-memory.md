@@ -6,8 +6,8 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| alpha-omega | AO3400A | SOT-23 | wanted |
-| alpha-omega | AO3401A | SOT-23 | wanted |
+| alpha-omega | AO3400A | SOT-23 | done |
+| alpha-omega | AO3401A | SOT-23 | done |
 | onsemi | 2N7002 | SOT-23 | wanted |
 | onsemi | BSS138 | SOT-23 | wanted |
 | onsemi | BSS84 | SOT-23 | wanted |
@@ -23,8 +23,8 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | infineon | IRLML6344 | SOT-23 | wanted |
 | infineon | IRLZ44N | TO-220 | wanted |
 | infineon | IRF540N | TO-220 | wanted |
-| alpha-omega | AO4407A | SOIC-8 | wanted |
-| alpha-omega | AO3407A | SOT-23 | wanted |
+| alpha-omega | AO4407A | SOIC-8 | done |
+| alpha-omega | AO3407A | SOT-23 | done |
 | nexperia | PMV16XN | SOT-23 | wanted |
 
 ## BJTs

@@ -1,0 +1,71 @@
+{
+  "manufacturer": "Alpha & Omega Semiconductor",
+  "part_number": "AO4407A",
+  "description": "P-channel MOSFET, 30 V, 12 A, SOIC-8",
+  "category": "discrete",
+  "aliases": [],
+  "package": {
+    "name": "SOIC-8",
+    "distributor_strings": [
+      "SOIC-8",
+      "SO-8",
+      "8-SOIC (0.154\", 3.90mm Width)",
+      "SOP-8"
+    ],
+    "body": {
+      "length": 4.9,
+      "width": 3.9,
+      "height": 1.65
+    },
+    "pitch": 1.27,
+    "pins": 8,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 4.9,
+    "width": 3.9,
+    "height": 1.65
+  },
+  "class": "transistor.mosfet",
+  "characteristics": {
+    "polarity": "p",
+    "voltage_max": 30,
+    "current_max": 12,
+    "resistance_on": 0.013,
+    "gate_charge": 3e-08,
+    "temperature_min": -55,
+    "temperature_max": 150
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.aosmd.com/pdfs/datasheet/AO4407A.pdf",
+    "revision": "Rev 11.1, March 2024",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        1
+      ],
+      "characteristics": [
+        1,
+        2
+      ]
+    },
+    "generator": "pcbcraft-parts-gen",
+    "package_drawing_url": "https://www.aosmd.com/res/packaging_information/SO8.pdf"
+  },
+  "state": "generated",
+  "notes": [
+    "Package dimensions and land pattern come from the manufacturer SO8 outline drawing PO-00004 version L.",
+    "The datasheet picture shows the dot next to the first source pin; numbers are counted from the dot.",
+    "On resistance is the maximum at -10 V gate; gate charge is typical."
+  ]
+}
