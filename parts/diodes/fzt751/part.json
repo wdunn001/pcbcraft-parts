@@ -1,0 +1,69 @@
+{
+  "manufacturer": "Diodes Incorporated",
+  "part_number": "FZT751",
+  "description": "PNP medium power transistor, 60 V, 3 A, SOT-223",
+  "category": "discrete",
+  "aliases": [
+    "FZT751TA",
+    "FZT751TC"
+  ],
+  "package": {
+    "name": "SOT-223",
+    "distributor_strings": [
+      "SOT-223",
+      "SOT223",
+      "TO-261-4",
+      "TO-261AA"
+    ],
+    "body": {
+      "length": 6.5,
+      "width": 3.5,
+      "height": 1.7
+    },
+    "pitch": 2.3,
+    "pins": 4,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "sot",
+    "length": 6.5,
+    "width": 3.5,
+    "height": 1.7
+  },
+  "class": "transistor",
+  "characteristics": {
+    "polarity": "pnp",
+    "voltage_max": 60,
+    "current_max": 3,
+    "temperature_min": -55,
+    "temperature_max": 150
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.diodes.com/datasheet/download/FZT751.pdf",
+    "revision": "DS32208 Rev. 10-2, January 2023",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        6
+      ],
+      "characteristics": [
+        1,
+        2
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "Pin 4 is the tab and is connected to the collector."
+  ]
+}

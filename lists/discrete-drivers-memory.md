@@ -11,10 +11,10 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | onsemi | 2N7002 | SOT-23 | done |
 | onsemi | BSS138 | SOT-23 | done |
 | onsemi | BSS84 | SOT-23 | done |
-| diodes | 2N7002K | SOT-23 | wanted |
-| diodes | DMG2305UX | SOT-23 | wanted |
-| diodes | DMG3415U | SOT-23 | wanted |
-| diodes | DMN2041L | SOT-23 | wanted |
+| diodes | 2N7002K | SOT-23 | done |
+| diodes | DMG2305UX | SOT-23 | done |
+| diodes | DMG3415U | SOT-23 | done |
+| diodes | DMN2041L | SOT-23 | done |
 | vishay | SI2302CDS | SOT-23 | wanted |
 | vishay | SI2301CDS | SOT-23 | wanted |
 | vishay | SI2309CDS | SOT-23 | wanted |
@@ -41,27 +41,27 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | onsemi | PZT2222A | SOT-223 | done |
 | onsemi | BCP56 | SOT-223 | done |
 | nexperia | BCP53 | SOT-223 | wanted |
-| diodes | FZT751 | SOT-223 | wanted |
-| diodes | MMDT3904 | SOT-363 | wanted |
+| diodes | FZT751 | SOT-223 | done |
+| diodes | MMDT3904 | SOT-363 | done |
 
 ## Diodes and Schottky
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| diodes | 1N4148W | SOD-123 | wanted |
-| diodes | BAT54 | SOT-23 | wanted |
-| diodes | BAT54S | SOT-23 | wanted |
-| diodes | BAT54C | SOT-23 | wanted |
-| diodes | BAV99 | SOT-23 | wanted |
-| diodes | B5819W | SOD-123 | wanted |
-| diodes | 1N5819HW | SOD-123 | wanted |
-| diodes | B340A | SMA | wanted |
+| diodes | 1N4148W | SOD-123 | done |
+| diodes | BAT54 | SOT-23 | done |
+| diodes | BAT54S | SOT-23 | done |
+| diodes | BAT54C | SOT-23 | done |
+| diodes | BAV99 | SOT-23 | done |
+| diodes | B5819W | SOD-123 | blocked: datasheet download failed |
+| diodes | 1N5819HW | SOD-123 | done |
+| diodes | B340A | SMA | done |
 | vishay | SS14 | SMA | wanted |
 | vishay | SS34 | SMC | wanted |
-| diodes | S1M | SMA | wanted |
+| diodes | S1M | SMA | done |
 | onsemi | MBR0520L | SOD-123 | done |
-| diodes | BZT52C3V3 | SOD-123 | wanted |
-| diodes | BZT52C5V1 | SOD-123 | wanted |
+| diodes | BZT52C3V3 | SOD-123 | blocked: datasheet download failed |
+| diodes | BZT52C5V1 | SOD-123 | blocked: datasheet download failed |
 
 ## TVS and ESD protection
 

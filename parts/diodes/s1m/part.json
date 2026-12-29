@@ -1,0 +1,67 @@
+{
+  "manufacturer": "Diodes Incorporated",
+  "part_number": "S1M",
+  "description": "Glass passivated rectifier, 1000 V, 1 A, SMA",
+  "category": "discrete",
+  "aliases": [
+    "S1M-13-F"
+  ],
+  "package": {
+    "name": "SMA",
+    "distributor_strings": [
+      "SMA",
+      "DO-214AC",
+      "DO214AC"
+    ],
+    "body": {
+      "length": 4.3,
+      "width": 2.6,
+      "height": 2.2
+    },
+    "pitch": 0,
+    "pins": 2,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "module",
+    "length": 4.3,
+    "width": 2.6,
+    "height": 2.2
+  },
+  "class": "diode",
+  "characteristics": {
+    "voltage_reverse_max": 1000,
+    "current_forward_max": 1.0,
+    "temperature_min": -65,
+    "temperature_max": 150
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.diodes.com/datasheet/download/S1A.pdf",
+    "revision": "DS16003 Rev. 24-2, December 2014",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        4
+      ],
+      "characteristics": [
+        1,
+        2
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "Pin 1 is the cathode (banded end).",
+    "The S1A to S1M datasheet gives the SMA pad layout but no body table; body size is taken from the SMA outline on page 6 of the B340A datasheet."
+  ]
+}

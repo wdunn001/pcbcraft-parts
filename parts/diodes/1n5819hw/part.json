@@ -1,0 +1,65 @@
+{
+  "manufacturer": "Diodes Incorporated",
+  "part_number": "1N5819HW",
+  "description": "Schottky rectifier, 40 V, 1 A, SOD-123",
+  "category": "discrete",
+  "aliases": [
+    "1N5819HW-7-F"
+  ],
+  "package": {
+    "name": "SOD-123",
+    "distributor_strings": [
+      "SOD-123",
+      "SOD123"
+    ],
+    "body": {
+      "length": 2.65,
+      "width": 1.55,
+      "height": 1.05
+    },
+    "pitch": 0,
+    "pins": 2,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "module",
+    "length": 2.65,
+    "width": 1.55,
+    "height": 1.05
+  },
+  "class": "diode",
+  "characteristics": {
+    "voltage_reverse_max": 40,
+    "current_forward_max": 1.0,
+    "temperature_min": -65,
+    "temperature_max": 150
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.diodes.com/datasheet/download/1N5819HW.pdf",
+    "revision": "DS30217 Rev. 23-2, October 2026",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        4
+      ],
+      "characteristics": [
+        1,
+        2
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "Pin 1 is the cathode (banded end)."
+  ]
+}

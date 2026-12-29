@@ -1,0 +1,67 @@
+{
+  "manufacturer": "Diodes Incorporated",
+  "part_number": "B340A",
+  "description": "Schottky rectifier, 40 V, 3 A, SMA",
+  "category": "discrete",
+  "aliases": [
+    "B340A-13-F"
+  ],
+  "package": {
+    "name": "SMA",
+    "distributor_strings": [
+      "SMA",
+      "DO-214AC",
+      "DO214AC"
+    ],
+    "body": {
+      "length": 4.3,
+      "width": 2.6,
+      "height": 2.2
+    },
+    "pitch": 0,
+    "pins": 2,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "module",
+    "length": 4.3,
+    "width": 2.6,
+    "height": 2.2
+  },
+  "class": "diode",
+  "characteristics": {
+    "voltage_reverse_max": 40,
+    "current_forward_max": 3.0,
+    "temperature_min": -55,
+    "temperature_max": 150
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.diodes.com/datasheet/download/B340A.pdf",
+    "revision": "DS30891 Rev. 20-2, October 2026",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        6
+      ],
+      "characteristics": [
+        1,
+        2
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "Pin 1 is the cathode (banded end).",
+    "Body dimensions are the middle of the min and max in the outline table (B x A x J)."
+  ]
+}

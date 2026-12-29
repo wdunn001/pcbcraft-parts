@@ -1,0 +1,73 @@
+{
+  "manufacturer": "Diodes Incorporated",
+  "part_number": "2N7002K",
+  "description": "N-channel MOSFET, 60 V, 0.38 A, SOT-23",
+  "category": "discrete",
+  "aliases": [
+    "2N7002K-7",
+    "2N7002K-13"
+  ],
+  "package": {
+    "name": "SOT-23",
+    "distributor_strings": [
+      "SOT-23",
+      "SOT-23-3",
+      "SOT23",
+      "TO-236-3",
+      "TO-236AB"
+    ],
+    "body": {
+      "length": 2.9,
+      "width": 1.3,
+      "height": 1.03
+    },
+    "pitch": 0.95,
+    "pins": 3,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "sot",
+    "length": 2.9,
+    "width": 1.3,
+    "height": 1.03
+  },
+  "class": "transistor.mosfet",
+  "characteristics": {
+    "polarity": "n",
+    "voltage_max": 60,
+    "current_max": 0.38,
+    "resistance_on": 2.0,
+    "temperature_min": -55,
+    "temperature_max": 150,
+    "gate_charge": 3e-10
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.diodes.com/datasheet/download/2N7002K.pdf",
+    "revision": "DS30896 Rev. 20-2, July 2024",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        7
+      ],
+      "characteristics": [
+        1,
+        2
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "The datasheet shows G, S and D on a top view without numbers; numbers follow the SOT-23 order (G 1, S 2, D 3).",
+    "On resistance is the maximum at 10 V gate; gate charge is typical."
+  ]
+}
