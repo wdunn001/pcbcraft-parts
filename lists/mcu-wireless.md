@@ -14,12 +14,12 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | Raspberry Pi | RP2350A | QFN-60 | done |
 | Microchip | ATMEGA328P-AU | TQFP-32 | done |
 | Microchip | ATMEGA328P-PU | PDIP-28 | done |
-| STMicroelectronics | STM32F103C8T6 | LQFP-48 | wanted |
+| STMicroelectronics | STM32F103C8T6 | LQFP-48 | done |
 | Microchip | ATTINY85-20SU | SOIC-8 | done |
 | Espressif | ESP32-S3 | QFN-56 | wanted |
 | Espressif | ESP32-C3 | QFN-32 | wanted |
-| STMicroelectronics | STM32G031F6P6 | TSSOP-20 | wanted |
-| STMicroelectronics | STM32F411CEU6 | UFQFPN-48 | wanted |
+| STMicroelectronics | STM32G031F6P6 | TSSOP-20 | done |
+| STMicroelectronics | STM32F411CEU6 | UFQFPN-48 | done |
 | Raspberry Pi | RP2350B | QFN-80 | done |
 | Espressif | ESP32-C6-MINI-1 | SMD module, LGA | done |
 | Nordic Semiconductor | NRF52840 | aQFN-73 | wanted |
@@ -44,13 +44,13 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | Raspberry Pi | SC0915 (Pico) | castellated board | wanted |
 | Raspberry Pi | SC0918 (Pico W) | castellated board | wanted |
 | Raspberry Pi | SC1631 (Pico 2) | castellated board | wanted |
-| STMicroelectronics | STM32F103CBT6 | LQFP-48 | wanted |
-| STMicroelectronics | STM32F030F4P6 | TSSOP-20 | wanted |
-| STMicroelectronics | STM32F030C8T6 | LQFP-48 | wanted |
-| STMicroelectronics | STM32G030F6P6 | TSSOP-20 | wanted |
-| STMicroelectronics | STM32G030K6T6 | LQFP-32 | wanted |
-| STMicroelectronics | STM32G031K8T6 | LQFP-32 | wanted |
-| STMicroelectronics | STM32G031J6M6 | SO-8 | wanted |
+| STMicroelectronics | STM32F103CBT6 | LQFP-48 | done |
+| STMicroelectronics | STM32F030F4P6 | TSSOP-20 | done |
+| STMicroelectronics | STM32F030C8T6 | LQFP-48 | done |
+| STMicroelectronics | STM32G030F6P6 | TSSOP-20 | done |
+| STMicroelectronics | STM32G030K6T6 | LQFP-32 | done |
+| STMicroelectronics | STM32G031K8T6 | LQFP-32 | done |
+| STMicroelectronics | STM32G031J6M6 | SO-8 | done |
 | STMicroelectronics | STM32G0B1CBT6 | LQFP-48 | wanted |
 | STMicroelectronics | STM32C011F6P6 | TSSOP-20 | wanted |
 | STMicroelectronics | STM32F042F6P6 | TSSOP-20 | wanted |

@@ -1,0 +1,158 @@
+{
+ "manufacturer": "STMicroelectronics",
+ "part_number": "STM32G031K8T6",
+ "description": "Arm Cortex-M0+ microcontroller, 64 KB flash, 8 KB SRAM, LQFP-32",
+ "category": "mcu-wireless",
+ "aliases": [
+  "STM32G031K8T6TR"
+ ],
+ "package": {
+  "name": "LQFP-32 7x7 mm",
+  "distributor_strings": [
+   "LQFP-32",
+   "32-LQFP",
+   "LQFP32",
+   "32-LQFP (7x7)"
+  ],
+  "body": {
+   "length": 7,
+   "width": 7,
+   "height": 1.6
+  },
+  "pitch": 0.8,
+  "pins": 32,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "qfp",
+  "length": 7,
+  "width": 7,
+  "height": 1.6
+ },
+ "class": "ic.microcontroller",
+ "characteristics": {
+  "flash": 65536,
+  "ram": 8192,
+  "clock_max": 64000000.0,
+  "supply_voltage_min": 1.7,
+  "supply_voltage_max": 3.6
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "c-vdd",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VDD/VDDA",
+     "VSS/VSSA"
+    ],
+    "value": "100nF",
+    "rating": "",
+    "why": "supply decoupling",
+    "page": 44,
+    "candidates": []
+   },
+   {
+    "id": "c-bulk",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 4.7e-06,
+       "max": 4.7e-06
+      }
+     }
+    },
+    "pins": [
+     "VDD/VDDA",
+     "VSS/VSSA"
+    ],
+    "value": "4.7uF",
+    "rating": "",
+    "why": "bulk capacitor",
+    "page": 44,
+    "candidates": []
+   },
+   {
+    "id": "c-nrst",
+    "role": "reset capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "PF2-NRST",
+     "VSS/VSSA"
+    ],
+    "value": "100nF",
+    "rating": "",
+    "why": "protects the reset pin against noise",
+    "page": 77,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [],
+    "text": "Place each supply capacitor close to its supply pin.",
+    "page": 44
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.st.com/resource/en/datasheet/stm32g031f6.pdf",
+  "revision": "DS12992 Rev 4",
+  "pages": {
+   "pinout": [
+    33
+   ],
+   "package": [
+    109
+   ],
+   "application": [
+    44,
+    77
+   ]
+  },
+  "characteristic_pages": {
+   "flash": 1,
+   "ram": 1,
+   "clock_max": 1,
+   "supply_voltage_min": 1,
+   "supply_voltage_max": 1
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Height is the maximum from the package table."
+ ]
+}

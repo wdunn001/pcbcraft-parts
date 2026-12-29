@@ -51,7 +51,7 @@ m328_positions = [
     pos("c-xtal", "crystal load capacitor", "C", "capacitor", "capacitance", "12 to 22 pF", ["PB6", "PB7", "GND"],
         "one from each crystal pin to ground", 39, 12e-12, 22e-12, quantity=2, required=False),
 ]
-m328_rules = [{"kind": "other", "pins": ["AVCC", "VCC"], "text": "AVCC must stay within 0.3 V of VCC.", "page": 313}]
+m328_rules = [{"kind": "other", "pins": ["AVCC", "VCC"], "text": "AVCC must stay within 0.3 V of VCC.", "page": 303}]
 
 tq = ("1 PD3 B; 2 PD4 B; 3,5,21 GND P; 4,6 VCC P; 7 PB6 B; 8 PB7 B; 9 PD5 B; 10 PD6 B; 11 PD7 B; 12 PB0 B"
       "; 13 PB1 B; 14 PB2 B; 15 PB3 B; 16 PB4 B; 17 PB5 B; 18 AVCC P; 19 ADC6 I; 20 AREF P; 22 ADC7 I"

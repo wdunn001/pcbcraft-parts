@@ -1,0 +1,208 @@
+{
+ "manufacturer": "STMicroelectronics",
+ "part_number": "STM32F103CBT6",
+ "description": "Arm Cortex-M3 microcontroller, 128 KB flash, 20 KB SRAM, LQFP-48",
+ "category": "mcu-wireless",
+ "aliases": [
+  "STM32F103CBT6TR"
+ ],
+ "package": {
+  "name": "LQFP-48 7x7 mm",
+  "distributor_strings": [
+   "LQFP-48",
+   "48-LQFP",
+   "LQFP48",
+   "48-LQFP (7x7)"
+  ],
+  "body": {
+   "length": 7,
+   "width": 7,
+   "height": 1.6
+  },
+  "pitch": 0.5,
+  "pins": 48,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "qfp",
+  "length": 7,
+  "width": 7,
+  "height": 1.6
+ },
+ "class": "ic.microcontroller",
+ "characteristics": {
+  "flash": 131072,
+  "ram": 20480,
+  "clock_max": 72000000.0,
+  "supply_voltage_min": 2.0,
+  "supply_voltage_max": 3.6
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "c-vdd",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 3,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VDD",
+     "VSS"
+    ],
+    "value": "100nF",
+    "rating": "",
+    "why": "one for each VDD pin",
+    "page": 36,
+    "candidates": []
+   },
+   {
+    "id": "c-bulk",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 4.7e-06,
+       "max": 4.7e-06
+      }
+     }
+    },
+    "pins": [
+     "VDD",
+     "VSS"
+    ],
+    "value": "4.7uF",
+    "rating": "",
+    "why": "bulk capacitor, connected at the pin 48 supply",
+    "page": 36,
+    "candidates": []
+   },
+   {
+    "id": "c-vdda-hf",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-08,
+       "max": 1e-08
+      }
+     }
+    },
+    "pins": [
+     "VDDA",
+     "VSSA"
+    ],
+    "value": "10nF",
+    "rating": "",
+    "why": "analog supply decoupling",
+    "page": 36,
+    "candidates": []
+   },
+   {
+    "id": "c-vdda",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06,
+       "max": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "VDDA",
+     "VSSA"
+    ],
+    "value": "1uF",
+    "rating": "",
+    "why": "analog supply decoupling",
+    "page": 36,
+    "candidates": []
+   },
+   {
+    "id": "c-nrst",
+    "role": "reset capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "NRST",
+     "VSS"
+    ],
+    "value": "100nF",
+    "rating": "",
+    "why": "protects the reset pin against noise",
+    "page": 67,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [],
+    "text": "Place each supply capacitor close to its supply pin.",
+    "page": 36
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.st.com/resource/en/datasheet/stm32f103c8.pdf",
+  "revision": "DS5319 Rev 20",
+  "pages": {
+   "pinout": [
+    26
+   ],
+   "package": [
+    100
+   ],
+   "application": [
+    36,
+    67
+   ]
+  },
+  "characteristic_pages": {
+   "flash": 1,
+   "ram": 1,
+   "clock_max": 1,
+   "supply_voltage_min": 1,
+   "supply_voltage_max": 1
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Height is the maximum from the package table."
+ ]
+}

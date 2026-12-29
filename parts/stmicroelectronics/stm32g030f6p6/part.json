@@ -1,0 +1,158 @@
+{
+ "manufacturer": "STMicroelectronics",
+ "part_number": "STM32G030F6P6",
+ "description": "Arm Cortex-M0+ microcontroller, 32 KB flash, 8 KB SRAM, TSSOP-20",
+ "category": "mcu-wireless",
+ "aliases": [
+  "STM32G030F6P6TR"
+ ],
+ "package": {
+  "name": "TSSOP-20 6.5x4.4 mm",
+  "distributor_strings": [
+   "TSSOP-20",
+   "20-TSSOP",
+   "TSSOP20",
+   "20-TSSOP (0.173\", 4.40mm Width)"
+  ],
+  "body": {
+   "length": 6.5,
+   "width": 4.4,
+   "height": 1.2
+  },
+  "pitch": 0.65,
+  "pins": 20,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 6.5,
+  "width": 4.4,
+  "height": 1.2
+ },
+ "class": "ic.microcontroller",
+ "characteristics": {
+  "flash": 32768,
+  "ram": 8192,
+  "clock_max": 64000000.0,
+  "supply_voltage_min": 2.0,
+  "supply_voltage_max": 3.6
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "c-vdd",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VDD/VDDA",
+     "VSS/VSSA"
+    ],
+    "value": "100nF",
+    "rating": "",
+    "why": "supply decoupling",
+    "page": 39,
+    "candidates": []
+   },
+   {
+    "id": "c-bulk",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 4.7e-06,
+       "max": 4.7e-06
+      }
+     }
+    },
+    "pins": [
+     "VDD/VDDA",
+     "VSS/VSSA"
+    ],
+    "value": "4.7uF",
+    "rating": "",
+    "why": "bulk capacitor",
+    "page": 39,
+    "candidates": []
+   },
+   {
+    "id": "c-nrst",
+    "role": "reset capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "NRST",
+     "VSS/VSSA"
+    ],
+    "value": "100nF",
+    "rating": "",
+    "why": "protects the reset pin against noise",
+    "page": 67,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [],
+    "text": "Place each supply capacitor close to its supply pin.",
+    "page": 39
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.st.com/resource/en/datasheet/stm32g030f6.pdf",
+  "revision": "DS12991 Rev 6",
+  "pages": {
+   "pinout": [
+    29
+   ],
+   "package": [
+    87
+   ],
+   "application": [
+    39,
+    67
+   ]
+  },
+  "characteristic_pages": {
+   "flash": 1,
+   "ram": 1,
+   "clock_max": 1,
+   "supply_voltage_min": 1,
+   "supply_voltage_max": 1
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Height is the maximum from the package table."
+ ]
+}
