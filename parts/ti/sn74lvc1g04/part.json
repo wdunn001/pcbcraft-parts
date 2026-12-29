@@ -1,0 +1,105 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "SN74LVC1G04",
+  "description": "Single inverter, 1.65 V to 5.5 V",
+  "category": "logic",
+  "aliases": [
+    "SN74LVC1G04DBVR",
+    "SN74LVC1G04DBVT"
+  ],
+  "package": {
+    "name": "SOT-23-5 DBV",
+    "distributor_strings": [
+      "SOT-23-5",
+      "SOT23-5",
+      "SC-74A",
+      "SOT-753",
+      "DBV0005A"
+    ],
+    "body": {
+      "length": 2.9,
+      "width": 1.6,
+      "height": 1.45
+    },
+    "pitch": 0.95,
+    "pins": 5,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "sot",
+    "length": 2.9,
+    "width": 1.6,
+    "height": 1.45
+  },
+  "class": "ic.logic",
+  "characteristics": {
+    "function": "inverter",
+    "supply_voltage_min": 1.65,
+    "supply_voltage_max": 5.5,
+    "temperature_min": -40,
+    "temperature_max": 125
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "decoupling_vcc",
+        "role": "supply decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-07
+            }
+          }
+        },
+        "pins": [
+          "VCC",
+          "GND"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "the datasheet asks for a bypass capacitor at the supply pin",
+        "page": 12,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "near",
+        "pins": [
+          "VCC"
+        ],
+        "text": "Place the bypass capacitor as close to the supply pin as possible.",
+        "page": 12
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf",
+    "revision": "SCES214AF, October 2025",
+    "pages": {
+      "pinout": [
+        3
+      ],
+      "package": [
+        34,
+        35
+      ],
+      "application": [
+        12
+      ],
+      "characteristics": [
+        5
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": []
+}

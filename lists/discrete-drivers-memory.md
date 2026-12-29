@@ -121,12 +121,12 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| ti | SN74LVC1G00 | SOT-23-5 | wanted |
-| ti | SN74LVC1G04 | SOT-23-5 | wanted |
-| ti | SN74LVC1G08 | SOT-23-5 | wanted |
-| ti | SN74LVC1G14 | SOT-23-5 | wanted |
-| ti | SN74LVC1G17 | SOT-23-5 | wanted |
-| ti | SN74LVC1G32 | SOT-23-5 | wanted |
+| ti | SN74LVC1G00 | SOT-23-5 | done |
+| ti | SN74LVC1G04 | SOT-23-5 | done |
+| ti | SN74LVC1G08 | SOT-23-5 | done |
+| ti | SN74LVC1G14 | SOT-23-5 | done |
+| ti | SN74LVC1G17 | SOT-23-5 | done |
+| ti | SN74LVC1G32 | SOT-23-5 | done |
 | ti | SN74LVC1T45 | SOT-23-6 | wanted |
 | ti | SN74LVC2T45 | VSSOP-8 | wanted |
 | ti | SN74LVC245A | TSSOP-20 | wanted |
