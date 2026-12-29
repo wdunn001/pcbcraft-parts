@@ -1,0 +1,59 @@
+{
+ "manufacturer": "Omron",
+ "part_number": "B3F-1000",
+ "description": "Tactile switch, top actuated, through hole, 6 x 6 x 4.3 mm",
+ "category": "switch",
+ "aliases": [],
+ "package": {
+  "name": "B3F 6x6",
+  "distributor_strings": [
+   "6x6 tact THT"
+  ],
+  "body": {
+   "length": 6.0,
+   "width": 6.0,
+   "height": 4.3
+  },
+  "pitch": null,
+  "pins": 4,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 6.0,
+  "width": 6.0,
+  "height": 4.3
+ },
+ "class": "switch",
+ "characteristics": {
+  "current_max": 0.05,
+  "temperature_min": -25,
+  "temperature_max": 70
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3f.pdf",
+  "revision": "Cat. No. A070-E1-08",
+  "pages": {
+   "pinout": [
+    4
+   ],
+   "package": [
+    4
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "Pins 1 and 2 are one terminal and pins 3 and 4 the other; the switch closes between the two pairs (page 4).",
+  "Rated 50 mA at 24 V DC. The 1.8 mm copper size was chosen; the drawing gives only the 1 mm holes."
+ ]
+}

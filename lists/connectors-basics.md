@@ -161,9 +161,9 @@ Status is `done`, `wanted` or `blocked` with the reason. Within a section the mo
 | Alps Alpine | SKQGABE010 | 5.2x5.2 mm SMT | wanted |
 | Alps Alpine | SKRPACE010 | 4.2x3.2 mm SMT | wanted |
 | Panasonic | EVQPUJ02K | side push SMT | wanted |
-| Panasonic | EVQP7C01P | side push SMT | wanted |
-| Omron | B3F-1000 | 6x6 mm THT | wanted |
-| Omron | B3U-1000P | 3x2.5 mm SMT | wanted |
+| Panasonic | EVQP7C01P | side push SMT | done |
+| Omron | B3F-1000 | 6x6 mm THT | done |
+| Omron | B3U-1000P | 3x2.5 mm SMT | done |
 | TE Connectivity | FSM4JH | 6x6 mm THT | wanted |
 | Wurth Elektronik | 430182043816 | 6x6 mm SMT | wanted |
 | XKB | TS-1187A-B-A-B | 5.1x5.1 mm SMT | wanted |

@@ -1,0 +1,63 @@
+{
+ "manufacturer": "Omron",
+ "part_number": "B3U-1000P",
+ "description": "Tactile switch, top actuated, surface mount, 3 x 2.5 x 1.6 mm, 1.5 N",
+ "category": "switch",
+ "aliases": [
+  "B3U-1000PM"
+ ],
+ "package": {
+  "name": "B3U",
+  "distributor_strings": [
+   "B3U",
+   "3x2.5 SMD tact"
+  ],
+  "body": {
+   "length": 2.5,
+   "width": 3.0,
+   "height": 1.6
+  },
+  "pitch": null,
+  "pins": 2,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 2.5,
+  "width": 3.0,
+  "height": 1.6
+ },
+ "class": "switch",
+ "characteristics": {
+  "current_max": 0.05,
+  "temperature_min": -25,
+  "temperature_max": 70
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf",
+  "revision": "catalogue pages 1 and 2, no revision read",
+  "pages": {
+   "pinout": [
+    2
+   ],
+   "package": [
+    2
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "Rated 50 mA at 12 V DC (page 1).",
+  "The switch carries no terminal numbers; they follow the diagram on page 2.",
+  "Body length and width are listed as 2.5 x 3 mm; the terminals reach 4 mm."
+ ]
+}

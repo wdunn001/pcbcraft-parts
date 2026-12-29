@@ -1,0 +1,60 @@
+{
+ "manufacturer": "Panasonic",
+ "part_number": "EVQP7C01P",
+ "description": "Side operated light touch switch, surface mount, with bosses, 2.2 N",
+ "category": "switch",
+ "aliases": [],
+ "package": {
+  "name": "EVQP7C",
+  "distributor_strings": [
+   "EVQP7",
+   "side push tact"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 3.5,
+   "height": 1.35
+  },
+  "pitch": null,
+  "pins": 2,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 2.9,
+  "width": 3.5,
+  "height": 1.35
+ },
+ "class": "switch",
+ "characteristics": {
+  "current_max": 0.05
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://industrial.panasonic.com/cdbs/www-data/pdf/ATK0000/ATK0000C378.pdf",
+  "revision": "ANCTB21E 201903-Fd",
+  "pages": {
+   "pinout": [
+    2
+   ],
+   "package": [
+    1,
+    2
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "The actuator points toward +y and reaches 0.65 mm past the body outline.",
+  "The drawing is not to scale and does not dimension the body against the land pattern; the body is drawn centred.",
+  "Rated 50 mA at 12 V DC (page 1)."
+ ]
+}
