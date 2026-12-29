@@ -1,0 +1,96 @@
+{
+ "manufacturer": "Advanced Monolithic Systems",
+ "part_number": "AMS1117-3.3",
+ "description": "Linear regulator, 3.3 V, 1 A, SOT-223",
+ "category": "power",
+ "aliases": [],
+ "package": {
+  "name": "SOT-223",
+  "distributor_strings": [
+   "SOT-223",
+   "SOT223",
+   "SOT-223-3",
+   "TO-261"
+  ],
+  "body": {
+   "length": 6.5,
+   "width": 3.5,
+   "height": 1.8
+  },
+  "pitch": 2.29,
+  "pins": 4,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 6.5,
+  "width": 3.5,
+  "height": 1.8
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_max": 15,
+  "voltage_out": 3.3,
+  "current_out_max": 1,
+  "topology": "linear",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2.2e-05
+      }
+     }
+    },
+    "pins": [
+     "VOUT",
+     "GND"
+    ],
+    "value": "22 uF",
+    "rating": "solid tantalum in the datasheet",
+    "why": "part of the frequency compensation",
+    "page": 4,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "http://www.advanced-monolithic.com/pdf/ds1117.pdf",
+  "revision": "not stated in the datasheet",
+  "pages": {
+   "pinout": [
+    1
+   ],
+   "package": [
+    7
+   ],
+   "application": [
+    4
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The datasheet has no land pattern. Pads were calculated from the outline: 2.0 x 1.0 mm lead pads and a 2.0 x 3.5 mm tab pad, centres 6.3 mm apart, so the outer pad edges reach past the largest lead span of 7.29 mm.",
+  "The tab is pad 4 and is taken to be the output, as in the TO-252 view; the SOT-223 view does not label it.",
+  "The 15 V input figure is an absolute maximum.",
+  "No input capacitor value is given.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_max 3, voltage_out 1, current_out_max 1, topology 1, temperature_min 1, temperature_max 1."
+ ]
+}

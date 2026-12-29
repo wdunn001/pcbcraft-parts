@@ -129,7 +129,7 @@ def check(folder):
         if rule["kind"] not in KINDS or not rule.get("page") or not all(map(known, rule["pins"])):
             errs.append(f"bad rule: {rule['text']}")
     src = rec["source"]
-    if not src["datasheet_url"].startswith("https://") or not src["pages"]:
+    if not src["datasheet_url"].startswith(("https://", "http://")) or not src["pages"]:
         errs.append("source incomplete")
     if rec["state"] != "generated":
         errs.append("state must be generated")

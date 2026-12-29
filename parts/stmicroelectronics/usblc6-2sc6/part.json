@@ -1,0 +1,84 @@
+{
+ "manufacturer": "STMicroelectronics",
+ "part_number": "USBLC6-2SC6",
+ "description": "Low capacitance ESD protection for two data lines and VBUS",
+ "category": "power",
+ "aliases": [],
+ "package": {
+  "name": "SOT23-6L",
+  "distributor_strings": [
+   "SOT23-6L",
+   "SOT-23-6",
+   "SOT23-6"
+  ],
+  "body": {
+   "length": 2.93,
+   "width": 1.63,
+   "height": 1.45
+  },
+  "pitch": 0.95,
+  "pins": 6,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.93,
+  "width": 1.63,
+  "height": 1.45
+ },
+ "class": "diode",
+ "characteristics": {
+  "voltage_reverse_max": 5.25,
+  "temperature_min": -40,
+  "temperature_max": 150
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "other",
+    "pins": [
+     "IO1",
+     "IO2"
+    ],
+    "text": "Route each data line into one pad of its pair and out of the other so the protection sits in the signal path.",
+    "page": 1
+   },
+   {
+    "kind": "near",
+    "pins": [
+     "VBUS",
+     "GND"
+    ],
+    "text": "Place the device close to the connector with a short ground connection.",
+    "page": 1
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf",
+  "revision": "DS4260 Rev 7, December 2021",
+  "pages": {
+   "pinout": [
+    1
+   ],
+   "package": [
+    12,
+    13
+   ],
+   "application": [
+    1
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Body length and width are midpoints of the datasheet minimum and maximum.",
+  "The routing rule follows the functional diagram; check the layout section before relying on it.",
+  "Datasheet pages for characteristics: voltage_reverse_max 2, temperature_min 2, temperature_max 2."
+ ]
+}

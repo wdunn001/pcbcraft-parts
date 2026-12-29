@@ -7,7 +7,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Advanced Monolithic Systems | AMS1117-3.3 | SOT-223 | wanted |
+| Advanced Monolithic Systems | AMS1117-3.3 | SOT-223 | done |
 | Texas Instruments | LM1117MPX-3.3 | SOT-223 | done |
 | Texas Instruments | LM317DCY | SOT-223 | done |
 | Diodes Incorporated | AP2112K-3.3 | SOT-25 | done |
@@ -108,7 +108,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| STMicroelectronics | USBLC6-2SC6 | SOT-23-6 | wanted |
+| STMicroelectronics | USBLC6-2SC6 | SOT-23-6 | done |
 | Texas Instruments | TPS22918DBV | SOT-23-6 | done |
 | Texas Instruments | TPS22919DCK | SC-70-6 | wanted |
 | Texas Instruments | TPS2051CDBV | SOT-23-5 | done |
