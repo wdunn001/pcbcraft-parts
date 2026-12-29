@@ -12,12 +12,15 @@ One folder per part: `parts/<manufacturer>/<part-number>/` (lower case, only let
 
 - `manufacturer`, `part_number`, `description`, `category`
 - `aliases`: orderable part numbers that share this symbol and footprint
-- `package`: `name`, `distributor_strings` (package text as distributors write it), `body` (length, width, height in mm), `pitch`, `pins`, `exposed_pad`
-- `model_3d`: shape type and its dimensions in mm
-- `design`: `required_parts` (role, value, rating, which pins, why, datasheet page), `rules` (for example decoupling distance, keep-out, current-carrying track width, Kelvin sensing)
-- `source`: `datasheet_url`, `revision`, `pages` used for pinout, package and application circuit, `generator`
+- `package`: `name`, `distributor_strings` (package text as distributors write it), `body` (`{"length", "width", "height"}` in mm), `pitch`, `pins` (number of pads including the exposed pad), `exposed_pad` (true or false)
+- `model_3d`: `{"type": "sot|soic|qfp|qfn|dip|module", "length", "width", "height"}`
+- `class`, `characteristics`, `structure`: see STRUCTURE.md
+- `design.rules[]`: `{"kind": "near|kelvin|matched|keep_out|track_width|other", "pins": [..], "value_mm": 3.0, "text": "one sentence", "page": 27}`; a `keep_out` adds `"area": [x1, y1, x2, y2]` in footprint coordinates
+- `source`: `datasheet_url`, `revision`, `pages` (`{"pinout": [..], "package": [..], "application": [..]}`), `generator`
 - `state`: `generated` or `checked`
-- `notes`: anything uncertain
+- `notes`: a list of sentences about anything uncertain
+
+`index.json` at the root is written by a tool from the part folders. Do not edit it by hand.
 
 ## Rules
 
