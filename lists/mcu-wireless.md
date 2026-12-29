@@ -78,7 +78,7 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | Raytac | MDBT50Q-1MV2 | SMD module | wanted |
 | Raytac | MDBT42Q-512KV2 | SMD module | wanted |
 | u-blox | NINA-B306 | SMD module | wanted |
-| HopeRF | RFM95W | SMD module, 16 pads | wanted |
+| HopeRF | RFM95W | SMD module, 16 pads | done |
 | HopeRF | RFM69HCW | SMD module | wanted |
 | Ai-Thinker | Ra-02 | SMD module, 16 pads | wanted |
 | Ebyte | E22-900M22S | SMD module | wanted |

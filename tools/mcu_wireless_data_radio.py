@@ -53,3 +53,31 @@ parts.append({
               "Pad 21 is the die attach pad; the specification recommends keeping it unconnected.",
               "The datasheet prints no land pattern. Pads are calculated from the package table."],
 })
+
+
+def side_pads(count, pitch, x, length, width):
+    y = pitch * (count - 1) / 2
+    return (row(1, -x, -y, count, pitch, length, width, "down")
+            + row(count + 1, x, y, count, pitch, length, width, "up"))
+
+parts.append({
+    "manufacturer": "HopeRF", "part_number": "RFM95W", "list_name": "RFM95W",
+    "class": "module.wireless", "description": "LoRa radio module for 868 and 915 MHz with SPI interface",
+    "aliases": ["RFM95W-868S2", "RFM95W-915S2"], "package_name": "RFM95W module 16x16 mm",
+    "distributor_strings": ["Module", "SMD Module", "SMD,16x16mm"],
+    "footprint": "rfm95w", "body": {"length": 16, "width": 16, "height": 1.8},
+    "pitch": 2.0, "exposed_pad": False, "model": "module",
+    "values": {"supply_voltage_min": (1.8, 12), "supply_voltage_max": (3.7, 12), "protocols": ("LoRa, FSK", 10)},
+    "integral": [],
+    "positions": [{"id": "c-vcc", "role": "supply capacitor", "prefix": "C", "quantity": 1, "required": True,
+                   "requirement": {"class": "capacitor", "limits": {"capacitance": {"min": 1e-7, "max": 1e-7}}},
+                   "pins": ["3.3V", "GND"], "value": "100nF", "rating": "",
+                   "why": "drawn on the supply in the reference schematic", "page": 121, "candidates": []}],
+    "rules": [{"kind": "other", "pins": ["ANT"], "text": "Run the antenna pad to the antenna or connector as a 50 ohm trace.", "page": 11}],
+    "url": "https://www.hoperf.com/uploads/RFM96W-V2.0_1695351477.pdf", "revision": "2.0",
+    "pages": {"pinout": [10, 11], "package": [122], "application": [121]},
+    "pins": pins("1,8,10 GND P; 2 MISO O; 3 MOSI I; 4 SCK I; 5 NSS I; 6 RESET I; 7 DIO5 B; 9 ANT B; 11 DIO3 B; 12 DIO4 B; 13 3.3V P; 14 DIO0 B; 15 DIO1 B; 16 DIO2 B"),
+    "expect_pins": 16, "pads": side_pads(8, 2.0, 8.0, 2.0, 1.2),
+    "notes": ["The datasheet prints no land pattern. Each pad is calculated as 2 mm by 1.2 mm centred on the castellation.",
+              "Pads are numbered down the left side and up the right side, as in the pin diagram."],
+})
