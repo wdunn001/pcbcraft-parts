@@ -70,7 +70,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Texas Instruments | LM5145RGY | VQFN-20 | wanted |
 | Texas Instruments | TPS40057PWP | HTSSOP-16 | wanted |
 | Texas Instruments | LM25116MH | HTSSOP-20 | wanted |
-| Texas Instruments | TPS63000DRC | VSON-10 | wanted |
+| Texas Instruments | TPS63000DRC | VSON-10 | done |
 | Texas Instruments | TPS63020DSJ | VSON-14 | wanted |
 | Texas Instruments | TPS63802DLA | VSON-10 | wanted |
 

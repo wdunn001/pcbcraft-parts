@@ -1,0 +1,229 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TPS63000DRC",
+ "description": "Buck-boost converter, 1.8 to 5.5 V in, adjustable output, single inductor",
+ "category": "power",
+ "aliases": [
+  "TPS63000DRCR",
+  "TPS63000DRCRG4",
+  "TPS63000DRCT",
+  "TPS63000DRCTG4"
+ ],
+ "package": {
+  "name": "VSON-10 DRC",
+  "distributor_strings": [
+   "VSON-10",
+   "SON-10",
+   "QFN-10 3x3",
+   "DRC0010J"
+  ],
+  "body": {
+   "length": 3.0,
+   "width": 3.0,
+   "height": 1.0
+  },
+  "pitch": 0.5,
+  "pins": 11,
+  "exposed_pad": true
+ },
+ "model_3d": {
+  "type": "qfn",
+  "length": 3.0,
+  "width": 3.0,
+  "height": 1.0
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 1.8,
+  "supply_voltage_max": 5.5,
+  "topology": "buck_boost",
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "inductor",
+    "role": "power inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 2.2e-06
+      }
+     }
+    },
+    "pins": [
+     "L1",
+     "L2"
+    ],
+    "value": "2.2 uH",
+    "rating": "saturation above the switch current limit",
+    "why": "energy storage",
+    "page": 10,
+    "candidates": []
+   },
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "PGND"
+    ],
+    "value": "10 uF, 6.3 V",
+    "rating": "ceramic",
+    "why": "input decoupling",
+    "page": 10,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 2,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "VOUT",
+     "PGND"
+    ],
+    "value": "10 uF, two, 6.3 V",
+    "rating": "ceramic",
+    "why": "output filter",
+    "page": 10,
+    "candidates": []
+   },
+   {
+    "id": "r3",
+    "role": "control supply resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 100,
+       "max": 100
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "VINA"
+    ],
+    "value": "100 ohm",
+    "rating": "any",
+    "why": "filters the control supply",
+    "page": 10,
+    "candidates": []
+   },
+   {
+    "id": "c3",
+    "role": "control supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "VINA",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "X7R ceramic",
+    "why": "filters the control supply",
+    "page": 10,
+    "candidates": []
+   },
+   {
+    "id": "r_top",
+    "role": "feedback top resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "VOUT",
+     "FB"
+    ],
+    "value": "set by the output voltage",
+    "rating": "1 percent",
+    "why": "sets the output",
+    "page": 10,
+    "candidates": []
+   },
+   {
+    "id": "r_bottom",
+    "role": "feedback bottom resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "FB",
+     "GND"
+    ],
+    "value": "set by the output voltage",
+    "rating": "1 percent",
+    "why": "lower half of the divider",
+    "page": 10,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps63000.pdf",
+  "revision": "SLVS520C, revised October 2015",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    23,
+    24
+   ],
+   "application": [
+    10
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The datasheet land pattern adds two short tabs to the thermal pad; only the 1.65 x 2.4 mm rectangle is drawn here.",
+  "Connect the thermal pad to the power ground.",
+  "Temperature limits are ambient temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 4, supply_voltage_max 4, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}
