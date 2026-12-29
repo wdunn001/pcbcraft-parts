@@ -1,0 +1,155 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TPS22918DBV",
+ "description": "Load switch, 5.5 V, 2 A, adjustable rise time and output discharge",
+ "category": "power",
+ "aliases": [
+  "TPS22918DBVR",
+  "TPS22918DBVT",
+  "TPS22918DBVTG4"
+ ],
+ "package": {
+  "name": "SOT-23-6 DBV",
+  "distributor_strings": [
+   "SOT-23-6",
+   "SOT23-6",
+   "SOT-26",
+   "DBV0006A"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 1.6,
+   "height": 1.45
+  },
+  "pitch": 0.95,
+  "pins": 6,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.9,
+  "width": 1.6,
+  "height": 1.45
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 0,
+  "supply_voltage_max": 5.5,
+  "current_out_max": 2,
+  "topology": "switch",
+  "temperature_min": -40,
+  "temperature_max": 105
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "1 uF",
+    "rating": "ceramic",
+    "why": "input decoupling",
+    "page": 4,
+    "candidates": []
+   },
+   {
+    "id": "ct",
+    "role": "rise time capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "CT",
+     "GND"
+    ],
+    "value": "set by the required rise time",
+    "rating": "see the datasheet rating table",
+    "why": "sets the output slew rate; CT may float",
+    "page": 3,
+    "candidates": []
+   },
+   {
+    "id": "r_qod",
+    "role": "output discharge resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "QOD",
+     "VOUT"
+    ],
+    "value": "set by the required fall time",
+    "rating": "any",
+    "why": "enables quick output discharge; QOD may tie to VOUT or float",
+    "page": 3,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "text": "Place the input bypass capacitor as close to the device pins as possible.",
+    "page": 20
+   },
+   {
+    "kind": "track_width",
+    "pins": [
+     "VIN",
+     "VOUT"
+    ],
+    "text": "Keep the input and output traces short and wide.",
+    "page": 20
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps22918.pdf",
+  "revision": "SLVSD76C, revised July 2017",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    27,
+    28
+   ],
+   "application": [
+    16,
+    17
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Temperature limits are ambient temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 4, supply_voltage_max 4, current_out_max 1, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}

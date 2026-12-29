@@ -11,9 +11,9 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Texas Instruments | LM1117MPX-3.3 | SOT-223 | wanted |
 | Texas Instruments | LM317DCY | SOT-223 | wanted |
 | Diodes Incorporated | AP2112K-3.3 | SOT-25 | wanted |
-| Texas Instruments | TLV75533PDBV | SOT-23-5 | wanted |
-| Texas Instruments | TLV70033DDC | SOT-23-5 | wanted |
-| Texas Instruments | LP5907MFX-3.3 | SOT-23-5 | wanted |
+| Texas Instruments | TLV75533PDBV | SOT-23-5 | done |
+| Texas Instruments | TLV70233DBV | SOT-23-5 | done |
+| Texas Instruments | LP5907MFX-3.3 | SOT-23-5 | done |
 | Microchip | MIC5504-3.3YM5 | SOT-23-5 | wanted |
 | Microchip | MIC5219-3.3YM5 | SOT-23-5 | wanted |
 | Microchip | MCP1700T-3302E/TT | SOT-23-3 | wanted |
@@ -40,7 +40,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Texas Instruments | TPS54331DR | SOIC-8 | wanted |
+| Texas Instruments | TPS54331DR | SOIC-8 | done |
 | Texas Instruments | TPS563201DDC | SOT-23-6 | done |
 | Texas Instruments | TPS562201DDC | SOT-23-6 | done |
 | Texas Instruments | TPS54202DDC | SOT-23-6 | done |
@@ -109,7 +109,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
 | STMicroelectronics | USBLC6-2SC6 | SOT-23-6 | wanted |
-| Texas Instruments | TPS22918DBV | SOT-23-6 | wanted |
+| Texas Instruments | TPS22918DBV | SOT-23-6 | done |
 | Texas Instruments | TPS22919DCK | SC-70-6 | wanted |
 | Texas Instruments | TPS2051CDBV | SOT-23-5 | wanted |
 | Texas Instruments | TPS2553DBV | SOT-23-6 | wanted |

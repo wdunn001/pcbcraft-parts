@@ -1,0 +1,382 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TPS54331DR",
+ "description": "Step-down regulator with catch diode, 3.5 to 28 V in, 3 A, 570 kHz, adjustable 0.8 V reference, externally compensated",
+ "category": "power",
+ "aliases": [
+  "TPS54331D",
+  "TPS54331DG4",
+  "TPS54331DRG4"
+ ],
+ "package": {
+  "name": "SOIC-8 D",
+  "distributor_strings": [
+   "SOIC-8",
+   "SOP-8",
+   "SO-8",
+   "D0008A"
+  ],
+  "body": {
+   "length": 4.9,
+   "width": 3.9,
+   "height": 1.75
+  },
+  "pitch": 1.27,
+  "pins": 8,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 4.9,
+  "width": 3.9,
+  "height": 1.75
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 3.5,
+  "supply_voltage_max": 28,
+  "current_out_max": 3,
+  "topology": "buck",
+  "temperature_min": -40,
+  "temperature_max": 150
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "inductor",
+    "role": "output filter inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 6.8e-06
+      }
+     }
+    },
+    "pins": [
+     "PH",
+     "#vout"
+    ],
+    "value": "6.8 uH for 3.3 V out, 3 A",
+    "rating": "saturation above 3.47 A in the design example",
+    "why": "output filter",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "diode",
+    "role": "catch diode",
+    "prefix": "D",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "diode"
+    },
+    "pins": [
+     "PH",
+     "GND"
+    ],
+    "value": "B340A",
+    "rating": "40 V, 3 A schottky class as named",
+    "why": "conducts while the high side switch is off",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "bootstrap",
+    "role": "bootstrap capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "BOOT",
+     "PH"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "supplies the high side gate driver",
+    "page": 3,
+    "candidates": []
+   },
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 2,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 4.7e-06
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "4.7 uF, two",
+    "rating": "ceramic",
+    "why": "input decoupling",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "cin_hf",
+    "role": "high frequency input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "10 nF",
+    "rating": "ceramic",
+    "why": "high frequency filtering",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 2,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 4.7e-05
+      }
+     }
+    },
+    "pins": [
+     "#vout",
+     "GND"
+    ],
+    "value": "47 uF, two",
+    "rating": "ceramic",
+    "why": "output filter",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "r_top",
+    "role": "feedback top resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "#vout",
+     "VSENSE"
+    ],
+    "value": "10.2 k for 3.3 V",
+    "rating": "1 percent",
+    "why": "sets the output with the 0.8 V reference",
+    "page": 15,
+    "candidates": []
+   },
+   {
+    "id": "r_bottom",
+    "role": "feedback bottom resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "VSENSE",
+     "GND"
+    ],
+    "value": "3.24 k for 3.3 V",
+    "rating": "1 percent",
+    "why": "lower half of the divider",
+    "page": 15,
+    "candidates": []
+   },
+   {
+    "id": "r_uv_top",
+    "role": "undervoltage lockout top resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "VIN",
+     "EN"
+    ],
+    "value": "332 k",
+    "rating": "1 percent",
+    "why": "sets the input lockout; EN may float",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "r_uv_bottom",
+    "role": "undervoltage lockout bottom resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "EN",
+     "GND"
+    ],
+    "value": "68.1 k",
+    "rating": "1 percent",
+    "why": "sets the input lockout",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "css",
+    "role": "slow start capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "SS",
+     "GND"
+    ],
+    "value": "10 nF",
+    "rating": "ceramic",
+    "why": "sets the output rise time",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "r_comp",
+    "role": "compensation resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "COMP",
+     "#comp"
+    ],
+    "value": "29.4 k",
+    "rating": "1 percent",
+    "why": "loop compensation, in series with the compensation capacitor",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "c_comp",
+    "role": "compensation capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "#comp",
+     "GND"
+    ],
+    "value": "1000 pF",
+    "rating": "ceramic",
+    "why": "loop compensation",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "c_comp_hf",
+    "role": "compensation high frequency capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "COMP",
+     "GND"
+    ],
+    "value": "47 pF",
+    "rating": "ceramic",
+    "why": "loop compensation",
+    "page": 14,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "text": "Bypass VIN with a ceramic capacitor close to the pin and keep the loop through the catch diode anode small.",
+    "page": 25
+   },
+   {
+    "kind": "other",
+    "pins": [
+     "GND"
+    ],
+    "text": "Tie the ground pin to the ground plane at the pin and join the diode anode and capacitor grounds on the top layer.",
+    "page": 25
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps54331.pdf",
+  "revision": "SLVS839H, revised October 2023",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    38,
+    39
+   ],
+   "application": [
+    14,
+    15,
+    16
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Temperature limits are junction temperature.",
+  "Values are for the 7 to 28 V in, 3.3 V out, 3 A design example.",
+  "The DDA package with an exposed pad is a different part and is not covered.",
+  "Datasheet pages for characteristics: supply_voltage_min 4, supply_voltage_max 4, current_out_max 1, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}
