@@ -1,0 +1,175 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "TCAN1051VDRQ1",
+  "description": "Automotive CAN FD transceiver with I/O supply pin and silent mode",
+  "category": "interfaces",
+  "aliases": [],
+  "package": {
+    "name": "SOIC-8",
+    "distributor_strings": [
+      "SOIC-8",
+      "8-SOIC (0.154\", 3.90mm Width)"
+    ],
+    "body": {
+      "length": 4.9,
+      "width": 3.9,
+      "height": 1.75
+    },
+    "pitch": 1.27,
+    "pins": 8,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 4.9,
+    "width": 3.9,
+    "height": 1.75
+  },
+  "class": "ic.interface",
+  "characteristics": {
+    "protocol": "CAN",
+    "isolated": false,
+    "supply_voltage_min": 4.5,
+    "supply_voltage_max": 5.5,
+    "temperature_min": -55,
+    "temperature_max": 125
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_vcc",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VCC",
+          "GND"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "supply bypass close to the pin",
+        "page": 28,
+        "candidates": []
+      },
+      {
+        "id": "c_vcc_bulk",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VCC",
+          "GND"
+        ],
+        "value": "4.7 uF",
+        "rating": "",
+        "why": "bulk capacitance near the VCC supply",
+        "page": 28,
+        "candidates": []
+      },
+      {
+        "id": "c_vio",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VIO",
+          "GND"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "I/O supply bypass close to the pin",
+        "page": 28,
+        "candidates": []
+      },
+      {
+        "id": "r_term",
+        "role": "termination resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "CANH",
+          "CANL"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "bus termination, fitted only at the two ends of the cable",
+        "page": 0,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "near",
+        "pins": [
+          "VCC",
+          "GND"
+        ],
+        "text": "Place the bypass capacitor as close to the supply terminal as possible.",
+        "page": 28
+      },
+      {
+        "kind": "near",
+        "pins": [
+          "VIO",
+          "GND"
+        ],
+        "text": "Place the bypass capacitor as close to the supply terminal as possible.",
+        "page": 28
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/tcan1051.pdf",
+    "revision": "SLLSET0D \u2013 MARCH 2016 \u2013 REVISED APRIL 2021",
+    "pages": {
+      "pinout": [
+        5
+      ],
+      "package": [
+        41,
+        42
+      ],
+      "application": [
+        28
+      ],
+      "characteristics": [
+        6,
+        34
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing 4214825.",
+    "Body length and width are the outline drawing nominal or mid values; height is the stated maximum.",
+    "VIO accepts 2.8 V to 5.5 V (datasheet page 6).",
+    "supply_voltage_min is 4.5 V, from datasheet page 6.",
+    "supply_voltage_max is 5.5 V, from datasheet page 6.",
+    "temperature_min is -55 degC, from datasheet page 34.",
+    "temperature_max is 125 degC, from datasheet page 34."
+  ]
+}

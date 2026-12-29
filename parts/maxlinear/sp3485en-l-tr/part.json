@@ -1,0 +1,77 @@
+{
+  "manufacturer": "MaxLinear",
+  "part_number": "SP3485EN-L/TR",
+  "description": "3.3 V half duplex RS-485 and RS-422 transceiver, 10 Mbps",
+  "category": "interfaces",
+  "aliases": [
+    "SP3485EN-L"
+  ],
+  "package": {
+    "name": "NSOIC-8",
+    "distributor_strings": [
+      "SOIC-8",
+      "8-SOIC (0.154\", 3.90mm Width)",
+      "NSOIC-8"
+    ],
+    "body": {
+      "length": 4.9,
+      "width": 3.9,
+      "height": 1.75
+    },
+    "pitch": 1.27,
+    "pins": 8,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 4.9,
+    "width": 3.9,
+    "height": 1.75
+  },
+  "class": "ic.interface",
+  "characteristics": {
+    "protocol": "RS-485",
+    "isolated": false,
+    "supply_voltage_min": 3.135,
+    "supply_voltage_max": 3.465,
+    "temperature_min": -40,
+    "temperature_max": 85
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.maxlinear.com/ds/sp3485.pdf",
+    "revision": "Rev. 2.0.2, August 2021",
+    "pages": {
+      "pinout": [
+        4
+      ],
+      "package": [
+        8
+      ],
+      "application": [],
+      "characteristics": [
+        2,
+        9
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "The datasheet has no land pattern; the pads were calculated from the outline drawing as described below.",
+    "Body length and width are the outline drawing nominal or mid values; height is the stated maximum.",
+    "Pads were calculated: 0.6 mm by 1.55 mm, centred 2.7 mm from the middle, for the 6.00 mm lead span, 0.40 to 1.27 mm foot and 1.27 mm pitch of the outline drawing.",
+    "The supply range is 3.3 V plus or minus 5 percent, the condition of the electrical tables.",
+    "The datasheet gives no decoupling or termination values, so no companion positions are listed.",
+    "supply_voltage_min is 3.135 V, from datasheet page 2.",
+    "supply_voltage_max is 3.465 V, from datasheet page 2.",
+    "temperature_min is -40 degC, from datasheet page 9.",
+    "temperature_max is 85 degC, from datasheet page 9."
+  ]
+}
