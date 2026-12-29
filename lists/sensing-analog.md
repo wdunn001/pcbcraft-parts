@@ -114,7 +114,7 @@ Package is the one wanted; the part folder states what the datasheet shows.
 | Analog Devices | TMP36 | SOT-23-5, SOIC-8 | wanted |
 | Analog Devices | MAX31855 | SOIC-8 | wanted |
 | Analog Devices | MAX31865 | SSOP-20 | wanted |
-| Microchip | MCP9808 | MSOP-8 | wanted |
+| Microchip | MCP9808 | MSOP-8 | done |
 | Sensirion | SHT31-DIS | DFN-8 | wanted |
 | Sensirion | SHT40 | DFN-4 | wanted |
 | ASAIR | AHT20 | SMD-6 | wanted |
@@ -137,8 +137,8 @@ Package is the one wanted; the part folder states what the datasheet shows.
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Bosch Sensortec | BMP280 | LGA-8 | wanted |
-| Bosch Sensortec | BME280 | LGA-8 | wanted |
+| Bosch Sensortec | BMP280 | LGA-8 | done |
+| Bosch Sensortec | BME280 | LGA-8 | done |
 | Bosch Sensortec | BMP390 | LGA-10 | wanted |
 | Infineon | DPS310 | LGA-8 | wanted |
 | TE Connectivity | MS5611-01BA03 | QFN-8 | wanted |
@@ -151,16 +151,16 @@ Package is the one wanted; the part folder states what the datasheet shows.
 | Texas Instruments | ADS1015 | VSSOP-10 | done |
 | Texas Instruments | ADS1220 | TSSOP-16 | done |
 | Texas Instruments | ADS1232 | TSSOP-24 | done |
-| Microchip | MCP3008 | SOIC-16 | wanted |
+| Microchip | MCP3008 | SOIC-16 | done |
 | Microchip | MCP3208 | SOIC-16 | wanted |
-| Microchip | MCP3421 | SOT-23-6 | wanted |
+| Microchip | MCP3421 | SOT-23-6 | done |
 | Avia Semiconductor | HX711 | SOP-16 | wanted |
 
 ## Digital to analog converters and references
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Microchip | MCP4725 | SOT-23-6 | wanted |
+| Microchip | MCP4725 | SOT-23-6 | done |
 | Microchip | MCP4728 | MSOP-10 | wanted |
 | Texas Instruments | DAC8571 | VSSOP-8 | done |
 | Texas Instruments | DAC60501 | WSON-10 | done |

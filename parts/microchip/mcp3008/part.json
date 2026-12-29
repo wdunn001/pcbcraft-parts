@@ -1,0 +1,99 @@
+{
+ "manufacturer": "Microchip",
+ "part_number": "MCP3008",
+ "description": "8-channel 10-bit ADC with SPI, 2.7 to 5.5 V, SOIC-16",
+ "category": "sensing-analog",
+ "aliases": [
+  "MCP3008-I/SL"
+ ],
+ "package": {
+  "name": "SOIC-16 SL",
+  "distributor_strings": [
+   "SOIC-16",
+   "SO-16",
+   "SOP-16",
+   "16-SOIC"
+  ],
+  "body": {
+   "length": 9.9,
+   "width": 3.9,
+   "height": 1.75
+  },
+  "pitch": 1.27,
+  "pins": 16,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 9.9,
+  "width": 3.9,
+  "height": 1.75
+ },
+ "class": "ic",
+ "characteristics": {
+  "supply_voltage_min": 2.7,
+  "supply_voltage_max": 5.5
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cbypass",
+    "role": "supply bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "VDD",
+     "AGND"
+    ],
+    "value": "1 uF",
+    "rating": "ceramic",
+    "why": "supply decoupling",
+    "page": 24,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "VDD",
+     "AGND"
+    ],
+    "text": "Place the bypass capacitor as close as possible to VDD and AGND.",
+    "page": 24
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/21295d.pdf",
+  "revision": "DS21295D",
+  "pages": {
+   "pinout": [
+    15
+   ],
+   "package": [
+    32,
+    33
+   ],
+   "application": [
+    24
+   ],
+   "characteristics": {
+    "supply_voltage_min": 1,
+    "supply_voltage_max": 1
+   }
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": [
+  "Other packages are not covered."
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "manufacturer": "Bosch Sensortec",
+ "part_number": "BME280",
+ "description": "Humidity, pressure and temperature sensor, LGA-8 2.5 x 2.5",
+ "category": "sensing-analog",
+ "aliases": [],
+ "package": {
+  "name": "LGA-8",
+  "distributor_strings": [
+   "LGA-8",
+   "2.5x2.5"
+  ],
+  "body": {
+   "length": 2.5,
+   "width": 2.5,
+   "height": 0.93
+  },
+  "pitch": 0.65,
+  "pins": 8,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 2.5,
+  "width": 2.5,
+  "height": 0.93
+ },
+ "class": "ic.sensor",
+ "characteristics": {
+  "supply_voltage_min": 1.71,
+  "supply_voltage_max": 3.6,
+  "temperature_min": -40,
+  "temperature_max": 85,
+  "quantity_measured": "humidity, pressure, temperature",
+  "interface": "I2C or SPI"
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cvdd",
+    "role": "supply bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VDD",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "supply decoupling",
+    "page": 39,
+    "candidates": []
+   },
+   {
+    "id": "cvddio",
+    "role": "interface supply bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VDDIO",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "supply decoupling",
+    "page": 39,
+    "candidates": []
+   },
+   {
+    "id": "rpull_sdi",
+    "role": "SDI pull-up resistor (I2C)",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "SDI"
+    ],
+    "value": "4.7 kohm",
+    "rating": "",
+    "why": "needed on the I2C bus",
+    "page": 39,
+    "candidates": []
+   },
+   {
+    "id": "rpull_sck",
+    "role": "SCK pull-up resistor (I2C)",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "SCK"
+    ],
+    "value": "4.7 kohm",
+    "rating": "",
+    "why": "needed on the I2C bus",
+    "page": 39,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "VDD",
+     "GND"
+    ],
+    "text": "Place the bypass capacitor as close as possible to VDD and GND.",
+    "page": 39
+   },
+   {
+    "kind": "other",
+    "pins": [
+     "SDO"
+    ],
+    "text": "On I2C, tie SDO to GND or VDDIO to select the address; on I2C connect CSB to VDDIO.",
+    "page": 39
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf",
+  "revision": "BST-BME280-DS001-23 Revision 1.23",
+  "pages": {
+   "pinout": [
+    38
+   ],
+   "package": [
+    42,
+    43
+   ],
+   "application": [
+    39
+   ],
+   "characteristics": {
+    "supply_voltage_min": 20,
+    "supply_voltage_max": 20,
+    "temperature_min": 20,
+    "temperature_max": 20,
+    "quantity_measured": 1,
+    "interface": 1
+   }
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": [
+  "Pin 1 is at the top right and numbering runs clockwise seen from above.",
+  "Keep the vent hole clear; do not coat or cover it."
+ ]
+}
