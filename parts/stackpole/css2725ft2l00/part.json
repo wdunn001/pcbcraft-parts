@@ -12,7 +12,7 @@
   "body": {
    "length": 6.45,
    "width": 6.81,
-   "height": 0.99
+   "height": 0.89
   },
   "pitch": 4.5,
   "pins": 2,
@@ -22,7 +22,7 @@
   "type": "module",
   "length": 6.45,
   "width": 6.81,
-  "height": 0.99
+  "height": 0.89
  },
  "class": "resistor.shunt",
  "characteristics": {
@@ -89,6 +89,6 @@
  "state": "generated",
  "notes": [
   "Part number built from the ordering table on page 15; confirm the value is stocked.",
-  "Body height and terminal length differ by value; the common table row is used."
+  "Body height is the table value for this resistance."
  ]
 }
