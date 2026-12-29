@@ -6,7 +6,7 @@ Status is `done`, `wanted` or `blocked` with the reason. Within a section the mo
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| GCT | USB4105-GF-A | USB-C 2.0, 16 pin, right angle SMT | wanted |
+| GCT | USB4105-GF-A | USB-C 2.0, 16 pin, right angle SMT | done |
 | HRO | TYPE-C-31-M-12 | USB-C 2.0, 16 pin SMT | wanted |
 | GCT | USB4085-GF-A | USB-C 2.0, right angle THT | wanted |
 | GCT | USB4125-GF-A | USB-C power only, 6 pin | wanted |
@@ -23,12 +23,12 @@ Status is `done`, `wanted` or `blocked` with the reason. Within a section the mo
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| JST | B2B-PH-K-S | PH 2.0 mm top entry THT, 2 pin | wanted |
-| JST | B3B-PH-K-S | PH 2.0 mm top entry THT, 3 pin | wanted |
-| JST | B4B-PH-K-S | PH 2.0 mm top entry THT, 4 pin | wanted |
-| JST | B5B-PH-K-S | PH 2.0 mm top entry THT, 5 pin | wanted |
-| JST | B6B-PH-K-S | PH 2.0 mm top entry THT, 6 pin | wanted |
-| JST | B8B-PH-K-S | PH 2.0 mm top entry THT, 8 pin | wanted |
+| JST | B2B-PH-K-S | PH 2.0 mm top entry THT, 2 pin | done |
+| JST | B3B-PH-K-S | PH 2.0 mm top entry THT, 3 pin | done |
+| JST | B4B-PH-K-S | PH 2.0 mm top entry THT, 4 pin | done |
+| JST | B5B-PH-K-S | PH 2.0 mm top entry THT, 5 pin | done |
+| JST | B6B-PH-K-S | PH 2.0 mm top entry THT, 6 pin | done |
+| JST | B8B-PH-K-S | PH 2.0 mm top entry THT, 8 pin | done |
 | JST | B2B-XH-A | XH 2.5 mm top entry THT, 2 pin | wanted |
 | JST | B3B-XH-A | XH 2.5 mm top entry THT, 3 pin | wanted |
 | JST | B4B-XH-A | XH 2.5 mm top entry THT, 4 pin | wanted |
@@ -41,10 +41,10 @@ Status is `done`, `wanted` or `blocked` with the reason. Within a section the mo
 | JST | SM05B-SRSS-TB | SH 1.0 mm side entry SMT, 5 pin | wanted |
 | JST | SM06B-SRSS-TB | SH 1.0 mm side entry SMT, 6 pin | wanted |
 | JST | SM08B-SRSS-TB | SH 1.0 mm side entry SMT, 8 pin | wanted |
-| JST | S2B-PH-K-S | PH 2.0 mm side entry THT, 2 pin | wanted |
-| JST | S3B-PH-K-S | PH 2.0 mm side entry THT, 3 pin | wanted |
-| JST | S4B-PH-K-S | PH 2.0 mm side entry THT, 4 pin | wanted |
-| JST | S2B-PH-SM4-TB | PH 2.0 mm side entry SMT, 2 pin | wanted |
+| JST | S2B-PH-K-S | PH 2.0 mm side entry THT, 2 pin | done |
+| JST | S3B-PH-K-S | PH 2.0 mm side entry THT, 3 pin | done |
+| JST | S4B-PH-K-S | PH 2.0 mm side entry THT, 4 pin | done |
+| JST | S2B-PH-SM4-TB | PH 2.0 mm side entry SMT, 2 pin | done |
 | JST | SM02B-GHS-TB | GH 1.25 mm side entry SMT, 2 pin | wanted |
 | JST | SM04B-GHS-TB | GH 1.25 mm side entry SMT, 4 pin | wanted |
 | JST | SM06B-GHS-TB | GH 1.25 mm side entry SMT, 6 pin | wanted |

@@ -1,0 +1,67 @@
+{
+ "manufacturer": "JST",
+ "part_number": "S2B-PH-SM4-TB",
+ "description": "PH series shrouded header, side entry, 2.0 mm pitch, 2 circuits, surface mount",
+ "category": "connector",
+ "aliases": [
+  "S2B-PH-SM4-TB(LF)(SN)"
+ ],
+ "package": {
+  "name": "PH SM4 side entry 2P",
+  "distributor_strings": [
+   "JST PH 2P SMD right angle"
+  ],
+  "body": {
+   "length": 7.6,
+   "width": 7.9,
+   "height": 5.5
+  },
+  "pitch": 2.0,
+  "pins": 3,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 7.6,
+  "width": 7.9,
+  "height": 5.5
+ },
+ "class": "connector",
+ "characteristics": {
+  "pitch": 2.0,
+  "current_max": 2,
+  "temperature_min": -25,
+  "temperature_max": 85,
+  "positions_count": 2
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://cdn.sparkfun.com/assets/0/e/f/7/2/ePH.pdf",
+  "revision": "JST PH catalogue section, catalogue pages 21 to 23, no revision printed",
+  "pages": {
+   "pinout": [
+    1,
+    3
+   ],
+   "package": [
+    1,
+    3
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "Drawing is the JST catalogue section, read from a copy hosted on a distributor site.",
+  "Ratings from page 1: 2 A with AWG 24 wire, 100 V.",
+  "MP is the pair of solder tabs; they are not circuits.",
+  "Signal pads use the 1.0 mm minimum width and run from the 5.5 mm maximum to the 9.0 mm minimum distance behind the mating face."
+ ]
+}

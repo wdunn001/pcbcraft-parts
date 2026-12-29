@@ -1,0 +1,67 @@
+{
+ "manufacturer": "JST",
+ "part_number": "S2B-PH-K-S",
+ "description": "PH series shrouded header, side entry, 2.0 mm pitch, 2 circuits, through hole",
+ "category": "connector",
+ "aliases": [
+  "S2B-PH-K-S(LF)(SN)"
+ ],
+ "package": {
+  "name": "PH side entry 2P",
+  "distributor_strings": [
+   "JST PH 2P right angle",
+   "PH 2.0mm 2P side entry"
+  ],
+  "body": {
+   "length": 7.6,
+   "width": 5.9,
+   "height": 4.8
+  },
+  "pitch": 2.0,
+  "pins": 2,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 7.6,
+  "width": 5.9,
+  "height": 4.8
+ },
+ "class": "connector",
+ "characteristics": {
+  "pitch": 2.0,
+  "current_max": 2,
+  "temperature_min": -25,
+  "temperature_max": 85,
+  "positions_count": 2
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://cdn.sparkfun.com/assets/0/e/f/7/2/ePH.pdf",
+  "revision": "JST PH catalogue section, catalogue pages 21 to 23, no revision printed",
+  "pages": {
+   "pinout": [
+    2
+   ],
+   "package": [
+    1,
+    2
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "Drawing is the JST catalogue section, read from a copy hosted on a distributor site.",
+  "Ratings from page 1: 2 A with AWG 24 wire, 100 V.",
+  "Hole 0.75 mm, inside the drawn 0.7 mm +0.1. The drawing gives no copper size; the 1.2 x 1.75 mm pad was chosen.",
+  "The mating face is 6.25 mm from the pin row, toward +y."
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "manufacturer": "GCT",
+ "part_number": "USB4105-GF-A",
+ "description": "USB Type-C receptacle, USB 2.0, right angle, top mount SMT with through-hole shell stakes",
+ "category": "connector",
+ "aliases": [
+  "USB4105-GF-A-060",
+  "USB4105-GF-A-120",
+  "USB4105-15-A",
+  "USB4105-30-A"
+ ],
+ "package": {
+  "name": "USB4105",
+  "distributor_strings": [
+   "USB-C",
+   "USB Type-C 16P",
+   "Type-C 16Pin SMD"
+  ],
+  "body": {
+   "length": 7.35,
+   "width": 8.94,
+   "height": 3.31
+  },
+  "pitch": 0.5,
+  "pins": 17,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 7.35,
+  "width": 8.94,
+  "height": 3.31
+ },
+ "class": "connector",
+ "characteristics": {
+  "positions_count": 16,
+  "pitch": 0.5,
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "other",
+    "pins": [
+     "SHELL"
+    ],
+    "value_mm": 6.78,
+    "page": 1,
+    "text": "Put the board edge 6.78 mm from the front shell stake centres, on the side away from the contact pads."
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://gct.co/files/drawings/usb4105.pdf",
+  "revision": "B4, 18/12/23",
+  "pages": {
+   "pinout": [
+    1
+   ],
+   "package": [
+    1
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "A1/B12, A4/B9, B4/A9 and B1/A12 share one solder pad each, so two pads with different numbers are stacked.",
+  "The body outline ends at the board edge shown in the recommended layout.",
+  "Ratings from page 1: 5 A in total on VBUS, 6.25 A on GND, 1.25 A on each CC pin, 0.25 A on other pins, 48 V DC.",
+  "The stake length suffixes 060 and 120 change the shell stakes and keep the same layout."
+ ]
+}
