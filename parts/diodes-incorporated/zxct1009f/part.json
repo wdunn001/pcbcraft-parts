@@ -1,0 +1,127 @@
+{
+ "manufacturer": "Diodes Incorporated",
+ "part_number": "ZXCT1009F",
+ "description": "High side current monitor with current output, 2.5 to 20 V, SOT-23",
+ "category": "sensing-analog",
+ "aliases": [
+  "ZXCT1009FTA",
+  "ZXCT1009F-7"
+ ],
+ "package": {
+  "name": "SOT-23",
+  "distributor_strings": [
+   "SOT-23",
+   "SOT23",
+   "SOT-23-3"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 1.3,
+   "height": 1.1
+  },
+  "pitch": 0.915,
+  "pins": 3,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.9,
+  "width": 1.3,
+  "height": 1.1
+ },
+ "class": "ic.current_monitor",
+ "characteristics": {
+  "supply_voltage_min": 2.5,
+  "supply_voltage_max": 20,
+  "interface": "current output",
+  "temperature_min": -40,
+  "temperature_max": 85,
+  "common_mode_max": 20
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "shunt",
+    "role": "current shunt",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor.shunt"
+    },
+    "pins": [
+     "VSENSE+",
+     "VSENSE-"
+    ],
+    "value": "full scale sense voltage / maximum load current",
+    "rating": "power above current squared times resistance",
+    "why": "the monitor measures the voltage across it",
+    "page": 1,
+    "candidates": []
+   },
+   {
+    "id": "rload",
+    "role": "gain setting resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "IOUT",
+     "#GND"
+    ],
+    "value": "VOUT = 0.01 x VSENSE x ROUT",
+    "rating": "1 percent or better",
+    "why": "converts the output current to a voltage",
+    "page": 3,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "kelvin",
+    "pins": [
+     "VSENSE+",
+     "VSENSE-"
+    ],
+    "text": "Connect VSENSE+ and VSENSE- to the shunt with a Kelvin (four wire) connection so no load current copper is between them.",
+    "page": 1
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.diodes.com/assets/Datasheets/ZXCT1009.pdf",
+  "revision": "DS33441 Rev. 12-2, April 2011",
+  "pages": {
+   "pinout": [
+    1
+   ],
+   "package": [
+    7
+   ],
+   "application": [
+    1,
+    3
+   ],
+   "characteristics": {
+    "supply_voltage_min": 1,
+    "supply_voltage_max": 1,
+    "interface": 1,
+    "temperature_min": 1,
+    "temperature_max": 1,
+    "common_mode_max": 1
+   }
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": [
+  "No land pattern in the datasheet. Pads calculated from the outline: centre span = C typ 2.40 minus lead L typ 0.55 plus 0.2, pad 1.15 x 0.6.",
+  "The SM8 version is not covered."
+ ]
+}

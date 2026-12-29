@@ -26,14 +26,14 @@ Package is the one wanted; the part folder states what the datasheet shows.
 | Texas Instruments | INA238 | VSSOP-10 | done |
 | Texas Instruments | INA260 | TSSOP-16 | done |
 | Texas Instruments | INA3221 | VQFN-16 | done |
-| Analog Devices | AD8210 | SOIC-8 | wanted |
-| Analog Devices | AD8418A | SOIC-8, MSOP-8 | wanted |
-| Analog Devices | LT6105 | MSOP-8, DFN-6 | wanted |
-| Analog Devices | LTC6102 | MSOP-8, DFN-8 | wanted |
-| Diodes Incorporated | ZXCT1009 | SOT-23 | wanted |
-| Diodes Incorporated | ZXCT1107 | SOT-23 | wanted |
-| STMicroelectronics | TSC101 | SOT-23-5 | wanted |
-| onsemi | NCS199A2R | SC70-6 | wanted |
+| Analog Devices | AD8210 | SOIC-8 | blocked: manufacturer site refused the automated datasheet fetch |
+| Analog Devices | AD8418A | SOIC-8, MSOP-8 | blocked: manufacturer site refused the automated datasheet fetch |
+| Analog Devices | LT6105 | MSOP-8, DFN-6 | blocked: manufacturer site refused the automated datasheet fetch |
+| Analog Devices | LTC6102 | MSOP-8, DFN-8 | blocked: manufacturer site refused the automated datasheet fetch |
+| Diodes Incorporated | ZXCT1009 | SOT-23 | done |
+| Diodes Incorporated | ZXCT1107 | SOT-23 | done |
+| STMicroelectronics | TSC101 | SOT-23-5 | done |
+| onsemi | NCS199A2R | SC70-6 | blocked: manufacturer site returned a web page instead of the datasheet |
 | Microchip | MCP6C02 | SOT-23-6 | wanted |
 
 ## Current sense shunts and filter companions
@@ -55,11 +55,11 @@ Package is the one wanted; the part folder states what the datasheet shows.
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Allegro | ACS712 | SOIC-8 | wanted |
+| Allegro | ACS712 | SOIC-8 | done |
 | Allegro | ACS723 | SOIC-8 | wanted |
 | Allegro | ACS758 | CB | wanted |
 | Allegro | ACS770 | CB | wanted |
-| Texas Instruments | TMCS1108 | SOIC-8 | wanted |
+| Texas Instruments | TMCS1108 | SOIC-8 | done |
 | Texas Instruments | AMC1301 | SOIC-8 wide | wanted |
 | Texas Instruments | AMC1311 | SOIC-8 wide | wanted |
 

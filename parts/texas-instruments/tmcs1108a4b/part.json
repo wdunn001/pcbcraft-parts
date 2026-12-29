@@ -1,0 +1,126 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TMCS1108A4B",
+ "description": "Isolated Hall-effect current sensor, 400 mV/A, bidirectional",
+ "category": "sensing-analog",
+ "aliases": [
+  "TMCS1108A4BQDR"
+ ],
+ "package": {
+  "name": "SOIC-8 D0008B",
+  "distributor_strings": [
+   "SOIC-8",
+   "SO-8",
+   "D0008B"
+  ],
+  "body": {
+   "length": 4.9,
+   "width": 3.9,
+   "height": 1.75
+  },
+  "pitch": 1.27,
+  "pins": 8,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 4.9,
+  "width": 3.9,
+  "height": 1.75
+ },
+ "class": "ic.current_monitor",
+ "characteristics": {
+  "supply_voltage_min": 4.5,
+  "supply_voltage_max": 5.5,
+  "interface": "analog",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [
+   {
+    "role": "current conductor",
+    "class": "resistor.shunt",
+    "quantity": 1
+   }
+  ],
+  "positions": [
+   {
+    "id": "cbypass",
+    "role": "supply bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VS",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "low ESR",
+    "why": "supply decoupling",
+    "page": 29,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "VS",
+     "GND"
+    ],
+    "text": "Place the 100 nF decoupling capacitor as close as possible to VS and GND.",
+    "page": 29
+   },
+   {
+    "kind": "other",
+    "pins": [
+     "IN+",
+     "IN-"
+    ],
+    "text": "Use large copper planes for the current path; heavier copper and thermal vias raise the current rating.",
+    "page": 30
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tmcs1108.pdf",
+  "revision": "SBOSA36A, revised July 2021",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    33,
+    34
+   ],
+   "application": [
+    29,
+    30
+   ],
+   "characteristics": {
+    "supply_voltage_min": 7,
+    "supply_voltage_max": 7,
+    "interface": 7,
+    "temperature_min": 7,
+    "temperature_max": 7
+   }
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": [
+  "The current conductor is inside the package (1.8 mohm), so there is no shunt position.",
+  "Land pattern is the high voltage isolation option of the drawing."
+ ]
+}

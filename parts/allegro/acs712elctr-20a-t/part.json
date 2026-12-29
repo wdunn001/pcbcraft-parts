@@ -1,0 +1,140 @@
+{
+ "manufacturer": "Allegro",
+ "part_number": "ACS712ELCTR-20A-T",
+ "description": "Isolated Hall-effect linear current sensor, 20 A range, 100 mV/A",
+ "category": "sensing-analog",
+ "aliases": [
+  "ACS712ELCTR-20A-S"
+ ],
+ "package": {
+  "name": "SOIC-8 LC",
+  "distributor_strings": [
+   "SOIC-8",
+   "SO-8",
+   "SOIC8"
+  ],
+  "body": {
+   "length": 4.9,
+   "width": 3.9,
+   "height": 1.75
+  },
+  "pitch": 1.27,
+  "pins": 8,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 4.9,
+  "width": 3.9,
+  "height": 1.75
+ },
+ "class": "ic.current_monitor",
+ "characteristics": {
+  "supply_voltage_min": 4.5,
+  "supply_voltage_max": 5.5,
+  "interface": "analog",
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [
+   {
+    "role": "current conductor",
+    "class": "resistor.shunt",
+    "quantity": 1
+   }
+  ],
+  "positions": [
+   {
+    "id": "cbypass",
+    "role": "supply bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "VCC",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "supply decoupling",
+    "page": 1,
+    "candidates": []
+   },
+   {
+    "id": "cfilter",
+    "role": "bandwidth setting capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "FILTER",
+     "GND"
+    ],
+    "value": "1 nF",
+    "rating": "ceramic",
+    "why": "sets the output noise bandwidth",
+    "page": 1,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "other",
+    "pins": [
+     "IP+",
+     "IP-"
+    ],
+    "text": "Pins 1 and 2 (IP+) and pins 3 and 4 (IP-) carry the measured current; connect each pair with copper sized for the current.",
+    "page": 1
+   },
+   {
+    "kind": "other",
+    "pins": [
+     "IP+",
+     "IP-",
+     "GND"
+    ],
+    "text": "Keep isolation clearance between the current side (pins 1 to 4) and the signal side (pins 5 to 8).",
+    "page": 4
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.allegromicro.com/-/media/files/datasheets/acs712-datasheet.pdf",
+  "revision": "ACS712-DS Rev. 22, February 13, 2024",
+  "pages": {
+   "pinout": [
+    2,
+    3
+   ],
+   "package": [
+    15
+   ],
+   "application": [
+    1
+   ],
+   "characteristics": {
+    "supply_voltage_min": 1,
+    "supply_voltage_max": 1,
+    "interface": 1,
+    "temperature_min": 1,
+    "temperature_max": 1
+   }
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": [
+  "The current conductor is inside the package (1.2 mohm), so there is no shunt position.",
+  "Land pattern is the reference layout on the package drawing."
+ ]
+}
