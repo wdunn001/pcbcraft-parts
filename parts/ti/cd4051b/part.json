@@ -1,0 +1,106 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "CD4051B",
+  "description": "Single 8-channel analog multiplexer and demultiplexer, 3 V to 20 V",
+  "category": "logic",
+  "aliases": [
+    "CD4051BM96"
+  ],
+  "package": {
+    "name": "SOIC-16 D",
+    "distributor_strings": [
+      "SOIC-16",
+      "SO-16",
+      "16-SOIC (0.154\", 3.90mm Width)",
+      "D0016A"
+    ],
+    "body": {
+      "length": 9.9,
+      "width": 3.9,
+      "height": 1.75
+    },
+    "pitch": 1.27,
+    "pins": 16,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 9.9,
+    "width": 3.9,
+    "height": 1.75
+  },
+  "class": "ic.logic",
+  "characteristics": {
+    "function": "8:1 analog multiplexer",
+    "supply_voltage_min": 3,
+    "supply_voltage_max": 20,
+    "temperature_min": -55,
+    "temperature_max": 125
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "decoupling_vdd",
+        "role": "supply decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-07
+            }
+          }
+        },
+        "pins": [
+          "VDD",
+          "VSS"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "the datasheet asks for a bypass capacitor at the supply pin",
+        "page": 19,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "near",
+        "pins": [
+          "VDD"
+        ],
+        "text": "Place the bypass capacitor as close to the supply pin as possible.",
+        "page": 19
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/cd4051b.pdf",
+    "revision": "SCHS047O, May 2026",
+    "pages": {
+      "pinout": [
+        3
+      ],
+      "package": [
+        33
+      ],
+      "characteristics": [
+        5
+      ],
+      "application": [
+        19
+      ]
+    },
+    "generator": "pcbcraft-parts-gen",
+    "package_drawing_url": "https://www.ti.com/lit/ds/symlink/sn74lvc138a.pdf"
+  },
+  "state": "generated",
+  "notes": [
+    "This datasheet has no drawing of the D package: the body comes from the D (R-PDSO-G16) drawing 4040047/M on page 33 of the SN74LVC138A datasheet.",
+    "Pads reuse the TI example board layout for the 14 pin D package (1.55 x 0.6 mm, rows 5.4 mm apart) extended to 16 pins."
+  ]
+}

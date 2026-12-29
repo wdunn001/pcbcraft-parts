@@ -114,7 +114,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | st | L6234PD | PowerSO-20 | wanted |
 | toshiba | TB6612FNG | SSOP-24 | wanted |
 | allegro | A4950ELJTR-T | SOIC-8 EP | wanted |
-| ti | ULN2003A | SOIC-16 | wanted |
+| ti | ULN2003A | SOIC-16 | done |
 | ti | ULN2803A | SOIC-18W | wanted |
 
 ## Logic and level shifting
@@ -130,13 +130,13 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | ti | SN74LVC1T45 | SOT-23-6 | wanted |
 | ti | SN74LVC2T45 | VSSOP-8 | wanted |
 | ti | SN74LVC245A | TSSOP-20 | wanted |
-| ti | SN74HC595 | SOIC-16 | wanted |
-| ti | SN74HC165 | SOIC-16 | wanted |
+| ti | SN74HC595 | SOIC-16 | done |
+| ti | SN74HC165 | SOIC-16 | done |
 | ti | SN74HC14 | SOIC-14 | done |
 | ti | SN74HC04 | SOIC-14 | done |
 | ti | SN74AHCT125 | SOIC-14 | done |
 | ti | SN74HCT245 | SOIC-20W | wanted |
-| ti | CD4051B | SOIC-16 | wanted |
+| ti | CD4051B | SOIC-16 | done |
 | ti | CD74HC4067 | SOIC-24W | wanted |
 | ti | TXS0108E | TSSOP-20 | wanted |
 | ti | TXB0104 | TSSOP-14 | wanted |

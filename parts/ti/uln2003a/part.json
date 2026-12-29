@@ -1,0 +1,77 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "ULN2003A",
+  "description": "Seven channel Darlington transistor array, 50 V, 500 mA, with clamp diodes",
+  "category": "driver",
+  "aliases": [
+    "ULN2003ADR"
+  ],
+  "package": {
+    "name": "SOIC-16 D",
+    "distributor_strings": [
+      "SOIC-16",
+      "SO-16",
+      "16-SOIC (0.154\", 3.90mm Width)",
+      "D0016A"
+    ],
+    "body": {
+      "length": 9.9,
+      "width": 3.9,
+      "height": 1.75
+    },
+    "pitch": 1.27,
+    "pins": 16,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 9.9,
+    "width": 3.9,
+    "height": 1.75
+  },
+  "class": "ic.driver",
+  "characteristics": {
+    "current_out_max": 0.5,
+    "temperature_min": -40,
+    "temperature_max": 70
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "other",
+        "pins": [
+          "COM"
+        ],
+        "text": "Connect COM to the load supply when driving inductive loads so the internal diodes clamp the flyback voltage.",
+        "page": 3
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/uln2003a.pdf",
+    "revision": "SLRS027T, March 2025",
+    "pages": {
+      "pinout": [
+        3
+      ],
+      "package": [
+        33
+      ],
+      "characteristics": [
+        4
+      ]
+    },
+    "generator": "pcbcraft-parts-gen",
+    "package_drawing_url": "https://www.ti.com/lit/ds/symlink/sn74lvc138a.pdf"
+  },
+  "state": "generated",
+  "notes": [
+    "This datasheet has no drawing of the D package: the body comes from the D (R-PDSO-G16) drawing 4040047/M on page 33 of the SN74LVC138A datasheet.",
+    "Pads reuse the TI example board layout for the 14 pin D package (1.55 x 0.6 mm, rows 5.4 mm apart) extended to 16 pins.",
+    "The collector-emitter voltage limit is 50 V."
+  ]
+}
