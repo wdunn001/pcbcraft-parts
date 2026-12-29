@@ -1,0 +1,239 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "LM2733YMF",
+ "description": "Boost regulator, 2.7 to 14 V in, 40 V switch, 600 kHz, 1.23 V reference",
+ "category": "power",
+ "aliases": [
+  "LM2733YMF/NOPB",
+  "LM2733YMFX/NOPB"
+ ],
+ "package": {
+  "name": "SOT-23-5 DBV",
+  "distributor_strings": [
+   "SOT-23-5",
+   "SOT23-5",
+   "SC-74A",
+   "DBV0005A"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 1.6,
+   "height": 1.45
+  },
+  "pitch": 0.95,
+  "pins": 5,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.9,
+  "width": 1.6,
+  "height": 1.45
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 2.7,
+  "supply_voltage_max": 14,
+  "topology": "boost",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "inductor",
+    "role": "boost inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "SW"
+    ],
+    "value": "10 uH",
+    "rating": "saturation above the peak current",
+    "why": "energy storage",
+    "page": 12,
+    "candidates": []
+   },
+   {
+    "id": "diode",
+    "role": "output rectifier",
+    "prefix": "D",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "diode"
+    },
+    "pins": [
+     "SW",
+     "#vout"
+    ],
+    "value": "MBR0540",
+    "rating": "schottky, above the output voltage",
+    "why": "rectifies the switch node",
+    "page": 12,
+    "candidates": []
+   },
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2.2e-06
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "2.2 uF",
+    "rating": "X5R or X7R ceramic",
+    "why": "input decoupling",
+    "page": 12,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 4.7e-06
+      }
+     }
+    },
+    "pins": [
+     "#vout",
+     "GND"
+    ],
+    "value": "4.7 uF",
+    "rating": "X5R or X7R ceramic",
+    "why": "output filter",
+    "page": 12,
+    "candidates": []
+   },
+   {
+    "id": "r_top",
+    "role": "feedback top resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "#vout",
+     "FB"
+    ],
+    "value": "309 k for 30 V",
+    "rating": "1 percent",
+    "why": "VOUT = 1.23 x (1 + R1/R2)",
+    "page": 12,
+    "candidates": []
+   },
+   {
+    "id": "r_bottom",
+    "role": "feedback bottom resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "FB",
+     "GND"
+    ],
+    "value": "13.3 k",
+    "rating": "1 percent",
+    "why": "lower half of the divider",
+    "page": 12,
+    "candidates": []
+   },
+   {
+    "id": "cf",
+    "role": "feedforward capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "#vout",
+     "FB"
+    ],
+    "value": "82 pF for 30 V",
+    "rating": "ceramic",
+    "why": "across the top feedback resistor",
+    "page": 12,
+    "candidates": []
+   },
+   {
+    "id": "r_shdn",
+    "role": "shutdown pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "VIN",
+     "SHDN"
+    ],
+    "value": "47 k",
+    "rating": "any",
+    "why": "keeps the part on when the control is open",
+    "page": 12,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/lm2733.pdf",
+  "revision": "SNVS209G, revised May 2019",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    24,
+    25
+   ],
+   "application": [
+    12
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Values are the 30 V, 110 mA column of the circuit table for the 600 kHz version.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 1, supply_voltage_max 1, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}

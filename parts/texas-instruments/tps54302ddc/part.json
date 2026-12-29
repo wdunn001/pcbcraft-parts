@@ -1,0 +1,310 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TPS54302DDC",
+ "description": "Synchronous step-down regulator, 4.5 to 28 V in, 3 A, 400 kHz, adjustable 0.596 V reference",
+ "category": "power",
+ "aliases": [
+  "TPS54302DDCR",
+  "TPS54302DDCT"
+ ],
+ "package": {
+  "name": "SOT-23-6 DDC",
+  "distributor_strings": [
+   "SOT-23-6",
+   "TSOT-23-6",
+   "SOT23-6",
+   "SOT-23-THIN-6",
+   "DDC0006A"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 1.6,
+   "height": 1.1
+  },
+  "pitch": 0.95,
+  "pins": 6,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.9,
+  "width": 1.6,
+  "height": 1.1
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 4.5,
+  "supply_voltage_max": 28,
+  "current_out_max": 3,
+  "topology": "buck",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "inductor",
+    "role": "output filter inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "SW",
+     "#vout"
+    ],
+    "value": "10 uH for 5 V out",
+    "rating": "saturation above the peak current",
+    "why": "output filter",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "bootstrap",
+    "role": "bootstrap capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "BOOT",
+     "SW"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "supplies the high side gate driver",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "10 uF",
+    "rating": "ceramic",
+    "why": "input decoupling",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "cin_hf",
+    "role": "high frequency input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "high frequency filtering",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 2,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2.2e-05
+      }
+     }
+    },
+    "pins": [
+     "#vout",
+     "GND"
+    ],
+    "value": "22 uF, two",
+    "rating": "ceramic",
+    "why": "output filter",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "r_top",
+    "role": "feedback top resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "#vout",
+     "FB"
+    ],
+    "value": "100 k for 5 V",
+    "rating": "1 percent",
+    "why": "sets the output with the 0.596 V reference",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "r_bottom",
+    "role": "feedback bottom resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "FB",
+     "GND"
+    ],
+    "value": "13.3 k for 5 V",
+    "rating": "1 percent",
+    "why": "lower half of the divider",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "cff",
+    "role": "feedforward capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "#vout",
+     "FB"
+    ],
+    "value": "75 pF",
+    "rating": "ceramic",
+    "why": "across the top feedback resistor",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "r_uv_top",
+    "role": "undervoltage lockout top resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "VIN",
+     "EN"
+    ],
+    "value": "511 k",
+    "rating": "1 percent",
+    "why": "sets the lockout; EN may float",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "r_uv_bottom",
+    "role": "undervoltage lockout bottom resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "EN",
+     "GND"
+    ],
+    "value": "105 k",
+    "rating": "1 percent",
+    "why": "sets the lockout",
+    "page": 14,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "text": "Place the input and output capacitors as close to the device as possible.",
+    "page": 21
+   },
+   {
+    "kind": "kelvin",
+    "pins": [
+     "FB",
+     "GND"
+    ],
+    "text": "Make a Kelvin connection to the ground pin for the feedback path.",
+    "page": 21
+   },
+   {
+    "kind": "other",
+    "pins": [
+     "SW"
+    ],
+    "text": "Keep the switch trace short and wide.",
+    "page": 21
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps54302.pdf",
+  "revision": "SLVSDG6C, revised March 2026",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    29,
+    30
+   ],
+   "application": [
+    14
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 4, supply_voltage_max 4, current_out_max 1, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}

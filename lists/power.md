@@ -44,7 +44,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Texas Instruments | TPS563201DDC | SOT-23-6 | done |
 | Texas Instruments | TPS562201DDC | SOT-23-6 | done |
 | Texas Instruments | TPS54202DDC | SOT-23-6 | done |
-| Texas Instruments | TPS54302DDC | SOT-23-6 | wanted |
+| Texas Instruments | TPS54302DDC | SOT-23-6 | done |
 | Texas Instruments | TPS5430DDA | HSOIC-8 | wanted |
 | Texas Instruments | TPS62130RGT | VQFN-16 | wanted |
 | Texas Instruments | TLV62569DBV | SOT-23-5 | done |
@@ -54,7 +54,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Texas Instruments | LM2576S-5.0 | TO-263-5 | wanted |
 | Texas Instruments | LM5164DDA | HSOIC-8 | wanted |
 | Texas Instruments | TPS62840DLC | VSON-8 | wanted |
-| Texas Instruments | LMR51430XDDC | SOT-23-6 | wanted |
+| Texas Instruments | LMR51430XDDC | SOT-23-6 | done |
 | Diodes Incorporated | AP63203WU-7 | TSOT-26 | done |
 | Diodes Incorporated | AP63205WU-7 | TSOT-26 | done |
 | Diodes Incorporated | AP62300WU-7 | TSOT-26 | done |
@@ -82,11 +82,11 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Texas Instruments | TPS61023DRL | SOT-563 | done |
 | Texas Instruments | TPS613222ADBV | SOT-23-5 | wanted |
 | Texas Instruments | TPS61200DRC | VSON-10 | wanted |
-| Texas Instruments | TPS61040DBV | SOT-23-5 | wanted |
+| Texas Instruments | TPS61040DBV | SOT-23-5 | done |
 | Texas Instruments | LM2577S-ADJ | TO-263-5 | wanted |
 | Texas Instruments | MC34063ADR | SOIC-8 | wanted |
 | Texas Instruments | TPS55340RTE | WQFN-16 | wanted |
-| Texas Instruments | LM2733YMF | SOT-23-5 | wanted |
+| Texas Instruments | LM2733YMF | SOT-23-5 | done |
 
 ## Battery chargers and battery protection
 
