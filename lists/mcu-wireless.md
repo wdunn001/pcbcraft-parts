@@ -22,7 +22,7 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | STMicroelectronics | STM32F411CEU6 | UFQFPN-48 | done |
 | Raspberry Pi | RP2350B | QFN-80 | done |
 | Espressif | ESP32-C6-MINI-1 | SMD module, LGA | done |
-| Nordic Semiconductor | NRF52840 | aQFN-73 | wanted |
+| Nordic Semiconductor | NRF52840 | aQFN-73 | blocked: the manufacturer documentation site returned a web page, no datasheet file |
 | Microchip | ATTINY85-20PU | PDIP-8 | done |
 | Microchip | ATMEGA32U4-AU | TQFP-44 | done |
 | Microchip | ATTINY1614-SSNR | SOIC-14 | done |
@@ -40,7 +40,7 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | Espressif | ESP8684 | QFN-24 | wanted |
 | Espressif | ESP8266EX | QFN-32 | wanted |
 | Espressif | ESP-WROOM-02 | SMD module | wanted |
-| Ai-Thinker | ESP-12F | SMD module | wanted |
+| Ai-Thinker | ESP-12F | SMD module | blocked: datasheet download timed out |
 | Raspberry Pi | SC0915 (Pico) | castellated board | done |
 | Raspberry Pi | Pico W | castellated board | done |
 | Raspberry Pi | SC1631 (Pico 2) | castellated board | done |
@@ -66,26 +66,26 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | Microchip | ATMEGA328P-MU | QFN/MLF-32 | done |
 | Microchip | ATMEGA2560-16AU | TQFP-100 | done |
 | Microchip | ATMEGA1284P-AU | TQFP-44 | done |
-| Microchip | ATMEGA4809-AF | TQFP-48 | wanted |
+| Microchip | ATMEGA4809-AF | TQFP-48 | blocked: datasheet download refused or not found at the addresses tried |
 | Microchip | ATTINY84A-SSU | SOIC-14 | done |
 | Microchip | ATTINY13A-SSU | SOIC-8 | done |
 | Microchip | ATTINY402-SSNR | SOIC-8 | done |
 | Microchip | ATTINY1616-MNR | VQFN-20 | done |
-| Microchip | ATSAMD21G18A-AU | TQFP-48 | wanted |
-| Microchip | ATSAMD21E18A-AU | TQFP-32 | wanted |
-| Nordic Semiconductor | NRF52832 | QFN-48 | wanted |
-| Nordic Semiconductor | NRF52833 | aQFN-73 | wanted |
+| Microchip | ATSAMD21G18A-AU | TQFP-48 | blocked: datasheet download refused or not found at the addresses tried |
+| Microchip | ATSAMD21E18A-AU | TQFP-32 | blocked: datasheet download refused or not found at the addresses tried |
+| Nordic Semiconductor | NRF52832 | QFN-48 | blocked: the manufacturer documentation site returned a web page, no datasheet file |
+| Nordic Semiconductor | NRF52833 | aQFN-73 | blocked: the manufacturer documentation site returned a web page, no datasheet file |
 | Raytac | MDBT50Q-1MV2 | SMD module | wanted |
 | Raytac | MDBT42Q-512KV2 | SMD module | wanted |
 | u-blox | NINA-B306 | SMD module | wanted |
 | HopeRF | RFM95W | SMD module, 16 pads | done |
 | HopeRF | RFM69HCW | SMD module | wanted |
-| Ai-Thinker | Ra-02 | SMD module, 16 pads | wanted |
-| Ebyte | E22-900M22S | SMD module | wanted |
+| Ai-Thinker | Ra-02 | SMD module, 16 pads | blocked: datasheet download timed out |
+| Ebyte | E22-900M22S | SMD module | blocked: no datasheet file returned by the address tried |
 | Nordic Semiconductor | NRF24L01P | QFN-20 | done |
 | Seeed | XIAO ESP32C3 | castellated board | wanted |
 | Seeed | XIAO RP2040 | castellated board | wanted |
 | Seeed | Wio-E5 | SMD module | done |
-| WCH | CH32V003F4P6 | TSSOP-20 | wanted |
-| WCH | CH32V003J4M6 | SOP-8 | wanted |
-| WCH | CH552G | SOP-16 | wanted |
+| WCH | CH32V003F4P6 | TSSOP-20 | blocked: datasheet download timed out or not found at the addresses tried |
+| WCH | CH32V003J4M6 | SOP-8 | blocked: datasheet download timed out or not found at the addresses tried |
+| WCH | CH552G | SOP-16 | blocked: datasheet download timed out |
