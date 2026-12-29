@@ -1,0 +1,193 @@
+{
+ "manufacturer": "Fortune Semiconductor",
+ "part_number": "DW01A",
+ "description": "Single cell Li-ion protection: overcharge 4.3 V, overdischarge 2.4 V, overcurrent",
+ "category": "power",
+ "aliases": [],
+ "package": {
+  "name": "SOT-23-6",
+  "distributor_strings": [
+   "SOT-23-6",
+   "SOT23-6",
+   "SOT-26"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 1.6,
+   "height": 1.35
+  },
+  "pitch": 0.95,
+  "pins": 6,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.9,
+  "width": 1.6,
+  "height": 1.35
+ },
+ "class": "ic",
+ "characteristics": {
+  "supply_voltage_max": 10,
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "r1",
+    "role": "supply filter resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 100,
+       "max": 100
+      }
+     }
+    },
+    "pins": [
+     "#batt_pos",
+     "VCC"
+    ],
+    "value": "100 ohm",
+    "rating": "any",
+    "why": "filters charger ripple into VCC",
+    "page": 5,
+    "candidates": []
+   },
+   {
+    "id": "c1",
+    "role": "supply filter capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VCC",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "filters VCC",
+    "page": 5,
+    "candidates": []
+   },
+   {
+    "id": "r2",
+    "role": "current sense pin resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 1000,
+       "max": 1000
+      }
+     }
+    },
+    "pins": [
+     "CS",
+     "#pack_neg"
+    ],
+    "value": "1 k",
+    "rating": "any",
+    "why": "latch-up and reverse charger protection",
+    "page": 5,
+    "candidates": []
+   },
+   {
+    "id": "m1",
+    "role": "discharge control MOSFET",
+    "prefix": "Q",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "transistor.mosfet",
+     "limits": {
+      "polarity": {
+       "values": [
+        "n"
+       ]
+      }
+     }
+    },
+    "pins": [
+     "OD",
+     "GND"
+    ],
+    "value": "on resistance sets the overcurrent trip current",
+    "rating": "about 25 mohm each for a 3 A trip",
+    "why": "opens the discharge path",
+    "page": 5,
+    "candidates": []
+   },
+   {
+    "id": "m2",
+    "role": "charge control MOSFET",
+    "prefix": "Q",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "transistor.mosfet",
+     "limits": {
+      "polarity": {
+       "values": [
+        "n"
+       ]
+      }
+     }
+    },
+    "pins": [
+     "OC",
+     "#pack_neg"
+    ],
+    "value": "same as the discharge MOSFET",
+    "rating": "common drain with the discharge MOSFET",
+    "why": "opens the charge path",
+    "page": 5,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.ic-fortune.com/upload/Download/DW01A-DS-11_EN.pdf",
+  "revision": "REV. 1.1, June 2010",
+  "pages": {
+   "pinout": [
+    4
+   ],
+   "package": [
+    13
+   ],
+   "application": [
+    5,
+    9
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The datasheet has no land pattern. Pads of 1.1 x 0.6 mm with centres 2.6 mm apart were calculated from package A dimensions.",
+  "TD is a test pin and is left open in the application circuit.",
+  "The 10 V supply figure is an absolute maximum.",
+  "Datasheet pages for characteristics: supply_voltage_max 6, temperature_min 6, temperature_max 6."
+ ]
+}

@@ -78,7 +78,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Aerosemi | MT3608 | SOT-23-6 | wanted |
+| Aerosemi | MT3608 | SOT-23-6 | done |
 | Texas Instruments | TPS61023DRL | SOT-563 | done |
 | Texas Instruments | TPS613222ADBV | SOT-23-5 | wanted |
 | Texas Instruments | TPS61200DRC | VSON-10 | wanted |
@@ -101,7 +101,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Texas Instruments | BQ25895RTW | WQFN-24 | wanted |
 | Analog Devices | LTC4054ES5-4.2 | TSOT-23-5 | wanted |
 | Texas Instruments | BQ29700DSE | WSON-6 | wanted |
-| Fortune Semiconductor | DW01A | SOT-23-6 | wanted |
+| Fortune Semiconductor | DW01A | SOT-23-6 | done |
 | Fortune Semiconductor | FS8205A | TSSOP-8 | wanted |
 
 ## Protection, load switches, ideal diodes

@@ -1,0 +1,224 @@
+{
+ "manufacturer": "Aerosemi",
+ "part_number": "MT3608",
+ "description": "Step-up regulator, 2 to 24 V in, up to 28 V out, 1.2 MHz, 4 A switch, adjustable 0.6 V reference",
+ "category": "power",
+ "aliases": [],
+ "package": {
+  "name": "SOT-23-6",
+  "distributor_strings": [
+   "SOT-23-6",
+   "SOT23-6",
+   "TSOT23-6",
+   "SOT-26"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 1.6,
+   "height": 1.45
+  },
+  "pitch": 0.95,
+  "pins": 6,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.9,
+  "width": 1.6,
+  "height": 1.45
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 2,
+  "supply_voltage_max": 24,
+  "topology": "boost",
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "inductor",
+    "role": "boost inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 4.7e-06,
+       "max": 2.2e-05
+      }
+     }
+    },
+    "pins": [
+     "IN",
+     "SW"
+    ],
+    "value": "4.7 to 22 uH",
+    "rating": "saturation above the peak current",
+    "why": "energy storage",
+    "page": 6,
+    "candidates": []
+   },
+   {
+    "id": "diode",
+    "role": "output rectifier",
+    "prefix": "D",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "diode"
+    },
+    "pins": [
+     "SW",
+     "#vout"
+    ],
+    "value": "schottky",
+    "rating": "reverse voltage above the output voltage",
+    "why": "rectifies the switch node",
+    "page": 6,
+    "candidates": []
+   },
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2.2e-05
+      }
+     }
+    },
+    "pins": [
+     "IN",
+     "GND"
+    ],
+    "value": "22 uF",
+    "rating": "X5R or X7R ceramic",
+    "why": "input decoupling",
+    "page": 6,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2.2e-05
+      }
+     }
+    },
+    "pins": [
+     "#vout",
+     "GND"
+    ],
+    "value": "22 uF",
+    "rating": "X5R or X7R ceramic",
+    "why": "output filter",
+    "page": 6,
+    "candidates": []
+   },
+   {
+    "id": "r_top",
+    "role": "feedback top resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "#vout",
+     "FB"
+    ],
+    "value": "set by VOUT = 0.6 x (1 + R1/R2)",
+    "rating": "1 percent",
+    "why": "sets the output",
+    "page": 6,
+    "candidates": []
+   },
+   {
+    "id": "r_bottom",
+    "role": "feedback bottom resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "FB",
+     "GND"
+    ],
+    "value": "set with the top resistor",
+    "rating": "1 percent",
+    "why": "lower half of the divider",
+    "page": 6,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "IN",
+     "GND"
+    ],
+    "text": "Place the input and output capacitors close to the device on a ground plane.",
+    "page": 6
+   },
+   {
+    "kind": "other",
+    "pins": [
+     "SW"
+    ],
+    "text": "Keep the switch node area small and the power traces short and wide.",
+    "page": 6
+   },
+   {
+    "kind": "other",
+    "pins": [
+     "FB"
+    ],
+    "text": "Place the feedback parts close to the device and away from noisy parts.",
+    "page": 6
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.olimex.com/Products/Breadboarding/BB-PWR-3608/resources/MT3608.pdf",
+  "revision": "MT3608 V1.0",
+  "pages": {
+   "pinout": [
+    2
+   ],
+   "package": [
+    7
+   ],
+   "application": [
+    1,
+    6
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The datasheet copy was read from a board maker site that hosts the chip maker document.",
+  "Datasheet pages for characteristics: supply_voltage_min 3, supply_voltage_max 3, topology 1, temperature_min 2, temperature_max 2."
+ ]
+}
