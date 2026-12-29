@@ -6,12 +6,12 @@ Most used first. The package column of a `wanted` row is a label for finding the
 |---|---|---|---|
 | Espressif | ESP32-S3-WROOM-1 | SMD module, 40 pads + ground | done |
 | Espressif | ESP32-WROOM-32E | SMD module, 38 pads + ground | done |
-| Raspberry Pi | RP2040 | QFN-56 | wanted |
+| Raspberry Pi | RP2040 | QFN-56 | done |
 | Espressif | ESP32-C3-MINI-1 | SMD module, LGA | done |
 | Espressif | ESP32-C3-WROOM-02 | SMD module, 18 pads + ground | done |
 | Espressif | ESP32-S3-MINI-1 | SMD module, LGA | done |
 | Espressif | ESP32-C6-WROOM-1 | SMD module | done |
-| Raspberry Pi | RP2350A | QFN-60 | wanted |
+| Raspberry Pi | RP2350A | QFN-60 | done |
 | Microchip | ATMEGA328P-AU | TQFP-32 | wanted |
 | Microchip | ATMEGA328P-PU | PDIP-28 | wanted |
 | STMicroelectronics | STM32F103C8T6 | LQFP-48 | wanted |
@@ -20,7 +20,7 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | Espressif | ESP32-C3 | QFN-32 | wanted |
 | STMicroelectronics | STM32G031F6P6 | TSSOP-20 | wanted |
 | STMicroelectronics | STM32F411CEU6 | UFQFPN-48 | wanted |
-| Raspberry Pi | RP2350B | QFN-80 | wanted |
+| Raspberry Pi | RP2350B | QFN-80 | done |
 | Espressif | ESP32-C6-MINI-1 | SMD module, LGA | done |
 | Nordic Semiconductor | NRF52840 | aQFN-73 | wanted |
 | Microchip | ATTINY85-20PU | PDIP-8 | wanted |

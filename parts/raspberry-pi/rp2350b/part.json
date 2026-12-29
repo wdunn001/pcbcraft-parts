@@ -1,0 +1,549 @@
+{
+ "manufacturer": "Raspberry Pi",
+ "part_number": "RP2350B",
+ "description": "Dual Cortex-M33 or RISC-V microcontroller, 150 MHz, 520 KB SRAM, 48 GPIO, QFN-80",
+ "category": "mcu-wireless",
+ "aliases": [],
+ "package": {
+  "name": "QFN-80 10x10 mm",
+  "distributor_strings": [
+   "QFN-80",
+   "QFN80",
+   "80-QFN",
+   "QFN-80-EP"
+  ],
+  "body": {
+   "length": 10,
+   "width": 10,
+   "height": 0.85
+  },
+  "pitch": 0.4,
+  "pins": 81,
+  "exposed_pad": true
+ },
+ "model_3d": {
+  "type": "qfn",
+  "length": 10,
+  "width": 10,
+  "height": 0.85
+ },
+ "class": "ic.microcontroller",
+ "characteristics": {
+  "ram": 532480,
+  "clock_max": 150000000.0
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "c-iovdd",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 8,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "IOVDD",
+     "GND"
+    ],
+    "value": "100nF",
+    "rating": "",
+    "why": "one for each IOVDD pin",
+    "page": 9,
+    "candidates": []
+   },
+   {
+    "id": "c-dvdd",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 3,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "DVDD",
+     "GND"
+    ],
+    "value": "100nF",
+    "rating": "",
+    "why": "one for each DVDD pin",
+    "page": 9,
+    "candidates": []
+   },
+   {
+    "id": "c-qspi",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "QSPI_IOVDD",
+     "USB_OTP_VDD",
+     "GND"
+    ],
+    "value": "100nF",
+    "rating": "",
+    "why": "shared by the two neighbouring supply pins",
+    "page": 9,
+    "candidates": []
+   },
+   {
+    "id": "c-adc",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "ADC_AVDD",
+     "GND"
+    ],
+    "value": "100nF",
+    "rating": "",
+    "why": "decoupling of the ADC supply",
+    "page": 9,
+    "candidates": []
+   },
+   {
+    "id": "l-vreg",
+    "role": "regulator inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 3.3e-06,
+       "max": 3.3e-06
+      }
+     }
+    },
+    "pins": [
+     "VREG_LX",
+     "DVDD"
+    ],
+    "value": "3.3uH",
+    "rating": "",
+    "why": "switching regulator for the core supply; mount it in the marked direction",
+    "page": 8,
+    "candidates": [
+     "AOTA-B201610S3R3-101-T"
+    ]
+   },
+   {
+    "id": "c-vin",
+    "role": "regulator input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 4.7e-06,
+       "max": 4.7e-06
+      }
+     }
+    },
+    "pins": [
+     "VREG_VIN",
+     "VREG_PGND"
+    ],
+    "value": "4.7uF",
+    "rating": "",
+    "why": "input of the switching regulator",
+    "page": 8,
+    "candidates": []
+   },
+   {
+    "id": "c-vout",
+    "role": "regulator output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 4.7e-06,
+       "max": 4.7e-06
+      }
+     }
+    },
+    "pins": [
+     "DVDD",
+     "VREG_PGND"
+    ],
+    "value": "4.7uF",
+    "rating": "",
+    "why": "output of the switching regulator",
+    "page": 8,
+    "candidates": []
+   },
+   {
+    "id": "r-avdd",
+    "role": "regulator supply filter resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 33,
+       "max": 33
+      }
+     }
+    },
+    "pins": [
+     "#3v3",
+     "VREG_AVDD"
+    ],
+    "value": "33",
+    "rating": "",
+    "why": "RC filter for the sensitive regulator supply",
+    "page": 8,
+    "candidates": []
+   },
+   {
+    "id": "c-avdd",
+    "role": "regulator supply filter capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 4.7e-06,
+       "max": 4.7e-06
+      }
+     }
+    },
+    "pins": [
+     "VREG_AVDD",
+     "GND"
+    ],
+    "value": "4.7uF",
+    "rating": "",
+    "why": "RC filter for the sensitive regulator supply",
+    "page": 8,
+    "candidates": []
+   },
+   {
+    "id": "y1",
+    "role": "crystal",
+    "prefix": "Y",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "crystal",
+     "limits": {
+      "frequency": {
+       "min": 12000000.0,
+       "max": 12000000.0
+      }
+     }
+    },
+    "pins": [
+     "XIN",
+     "#xout"
+    ],
+    "value": "12 MHz, 10 pF load",
+    "rating": "50 ohm ESR at most",
+    "why": "clock source; the USB bootloader needs 12 MHz",
+    "page": 13,
+    "candidates": [
+     "ABM8-272-T3"
+    ]
+   },
+   {
+    "id": "c-xin",
+    "role": "crystal load capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1.5e-11,
+       "max": 1.5e-11
+      }
+     }
+    },
+    "pins": [
+     "XIN",
+     "GND"
+    ],
+    "value": "15pF",
+    "rating": "",
+    "why": "crystal load",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "c-xout",
+    "role": "crystal load capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1.5e-11,
+       "max": 1.5e-11
+      }
+     }
+    },
+    "pins": [
+     "#xout",
+     "GND"
+    ],
+    "value": "15pF",
+    "rating": "",
+    "why": "crystal load",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "r-xout",
+    "role": "crystal series resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 1000,
+       "max": 1000
+      }
+     }
+    },
+    "pins": [
+     "XOUT",
+     "#xout"
+    ],
+    "value": "1k",
+    "rating": "",
+    "why": "keeps the crystal from being over-driven at 3.3 V",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "u-flash",
+    "role": "program flash",
+    "prefix": "U",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "ic.memory",
+     "limits": {}
+    },
+    "pins": [
+     "QSPI_SCLK",
+     "QSPI_SD0",
+     "QSPI_SD1",
+     "QSPI_SD2",
+     "QSPI_SD3"
+    ],
+    "value": "QSPI NOR flash, up to 16 MB",
+    "rating": "",
+    "why": "the chip has no program flash of its own",
+    "page": 11,
+    "candidates": [
+     "W25Q128JVS"
+    ]
+   },
+   {
+    "id": "r-bootsel",
+    "role": "boot select resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 1000,
+       "max": 1000
+      }
+     }
+    },
+    "pins": [
+     "#bootsel",
+     "#button"
+    ],
+    "value": "1k",
+    "rating": "",
+    "why": "lets a button pull the flash chip select low to enter the USB bootloader",
+    "page": 11,
+    "candidates": []
+   },
+   {
+    "id": "r-usb-dp",
+    "role": "USB series resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 27,
+       "max": 27
+      }
+     }
+    },
+    "pins": [
+     "USB_DP",
+     "#usb_dp"
+    ],
+    "value": "27",
+    "rating": "",
+    "why": "USB series termination, placed close to the chip",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "r-usb-dm",
+    "role": "USB series resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 27,
+       "max": 27
+      }
+     }
+    },
+    "pins": [
+     "USB_DM",
+     "#usb_dm"
+    ],
+    "value": "27",
+    "rating": "",
+    "why": "USB series termination, placed close to the chip",
+    "page": 14,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "text": "Place each supply capacitor close to its supply pin.",
+    "pins": [
+     "IOVDD",
+     "DVDD"
+    ],
+    "page": 9
+   },
+   {
+    "kind": "other",
+    "pins": [
+     "VREG_LX",
+     "VREG_PGND",
+     "VREG_VIN",
+     "VREG_FB"
+    ],
+    "text": "Copy the regulator layout of the minimal board; keep its switching currents out of the ground.",
+    "page": 7
+   },
+   {
+    "kind": "other",
+    "pins": [
+     "VREG_FB",
+     "DVDD"
+    ],
+    "text": "VREG_FB senses the 1.1 V output and DVDD.",
+    "page": 5
+   },
+   {
+    "kind": "matched",
+    "pins": [
+     "USB_DP",
+     "USB_DM"
+    ],
+    "text": "Route the USB pair with about 90 ohm differential impedance.",
+    "page": 14
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf",
+  "revision": "RP2350 datasheet as published at the address above",
+  "pages": {
+   "pinout": [
+    17,
+    1332,
+    1333,
+    1334
+   ],
+   "package": [
+    1326,
+    1327
+   ],
+   "application": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "characteristics": [
+    797
+   ]
+  },
+  "characteristic_pages": {
+   "ram": 798,
+   "clock_max": 797
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Application page numbers and the position pages refer to https://datasheets.raspberrypi.com/rp2350/hardware-design-with-rp2350.pdf."
+ ]
+}
