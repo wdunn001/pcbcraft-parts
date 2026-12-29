@@ -1,0 +1,176 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "LM5109B",
+  "description": "High side and low side gate driver, up to 90 V floating supply, 1 A peak",
+  "category": "driver",
+  "aliases": [
+    "LM5109BMAX/NOPB",
+    "LM5109BMA/NOPB"
+  ],
+  "package": {
+    "name": "SOIC-8 D",
+    "distributor_strings": [
+      "SOIC-8",
+      "8-SOIC (0.154\", 3.90mm Width)",
+      "D0008A"
+    ],
+    "body": {
+      "length": 4.9,
+      "width": 3.9,
+      "height": 1.75
+    },
+    "pitch": 1.27,
+    "pins": 8,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 4.9,
+    "width": 3.9,
+    "height": 1.75
+  },
+  "class": "ic.driver",
+  "characteristics": {
+    "current_out_max": 1,
+    "supply_voltage_min": 8,
+    "supply_voltage_max": 14
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_boot",
+        "role": "bootstrap capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor"
+        },
+        "pins": [
+          "HB",
+          "HS"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "supplies the high side driver",
+        "page": 3,
+        "candidates": []
+      },
+      {
+        "id": "c_vdd_hf",
+        "role": "high frequency supply capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-07
+            }
+          }
+        },
+        "pins": [
+          "VDD",
+          "VSS"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "supply bypass close to the pins",
+        "page": 15,
+        "candidates": []
+      },
+      {
+        "id": "c_vdd",
+        "role": "bias supply capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 2.2e-07
+            }
+          }
+        },
+        "pins": [
+          "VDD",
+          "VSS"
+        ],
+        "value": "220 nF to 10 uF",
+        "rating": "",
+        "why": "bias supply",
+        "page": 15,
+        "candidates": []
+      },
+      {
+        "id": "d_boot",
+        "role": "bootstrap diode",
+        "prefix": "D",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "diode"
+        },
+        "pins": [
+          "VDD",
+          "HB"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "recharges the bootstrap capacitor each cycle",
+        "page": 3,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "near",
+        "pins": [
+          "VDD",
+          "VSS"
+        ],
+        "text": "Put the supply capacitor as close to the VDD and VSS pins as possible.",
+        "page": 15
+      },
+      {
+        "kind": "near",
+        "pins": [
+          "HB",
+          "HS"
+        ],
+        "text": "Put the bootstrap capacitor as close to the device as possible.",
+        "page": 3
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/lm5109b.pdf",
+    "revision": "SNVS477C, January 2016",
+    "pages": {
+      "pinout": [
+        3
+      ],
+      "package": [
+        26,
+        27
+      ],
+      "application": [
+        3,
+        11,
+        15
+      ],
+      "characteristics": [
+        1,
+        4
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": []
+}

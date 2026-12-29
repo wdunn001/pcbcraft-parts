@@ -83,8 +83,8 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| ti | UCC27517 | SOT-23-5 | wanted |
-| ti | UCC27524 | SOIC-8 | wanted |
+| ti | UCC27517 | SOT-23-5 | done |
+| ti | UCC27524 | SOIC-8 | done |
 | microchip | TC4427A | SOIC-8 | wanted |
 | microchip | TC4420 | SOIC-8 | wanted |
 | infineon | IR2104S | SOIC-8 | wanted |
@@ -92,7 +92,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | infineon | IR2184S | SOIC-8 | wanted |
 | ti | UCC21520 | SOIC-16W | wanted |
 | ti | DRV8300 | TSSOP-20 | wanted |
-| ti | LM5109B | SOIC-8 | wanted |
+| ti | LM5109B | SOIC-8 | done |
 
 ## Motor and stepper drivers
 
@@ -107,8 +107,8 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | ti | DRV8871 | HSOP-8 EP | done |
 | ti | DRV8837 | WSON-8 EP | done |
 | ti | DRV8301 | HTSSOP-56 EP | wanted |
-| ti | DRV8313 | HTSSOP-28 EP | wanted |
-| ti | DRV8876 | HTSSOP-16 EP | wanted |
+| ti | DRV8313 | HTSSOP-28 EP | done |
+| ti | DRV8876 | HTSSOP-16 EP | done |
 | st | L298P | PowerSO-20 | wanted |
 | st | L293DD | SOIC-20W | wanted |
 | st | L6234PD | PowerSO-20 | wanted |

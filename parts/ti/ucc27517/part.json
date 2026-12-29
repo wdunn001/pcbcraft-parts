@@ -1,0 +1,103 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "UCC27517",
+  "description": "Single 4 A low side gate driver with inverting and non-inverting inputs, 4.5 V to 18 V",
+  "category": "driver",
+  "aliases": [
+    "UCC27517DBVR",
+    "UCC27517DBVT"
+  ],
+  "package": {
+    "name": "SOT-23-5 DBV",
+    "distributor_strings": [
+      "SOT-23-5",
+      "SC-74A",
+      "SOT-753",
+      "DBV0005A"
+    ],
+    "body": {
+      "length": 2.9,
+      "width": 1.6,
+      "height": 1.45
+    },
+    "pitch": 0.95,
+    "pins": 5,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "sot",
+    "length": 2.9,
+    "width": 1.6,
+    "height": 1.45
+  },
+  "class": "ic.driver",
+  "characteristics": {
+    "current_out_max": 4,
+    "supply_voltage_min": 4.5,
+    "supply_voltage_max": 18
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_vdd_hf",
+        "role": "high frequency supply capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-07
+            }
+          }
+        },
+        "pins": [
+          "VDD",
+          "GND"
+        ],
+        "value": "100 nF",
+        "rating": "low ESR ceramic",
+        "why": "supply bypass close to the pins",
+        "page": 21,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "near",
+        "pins": [
+          "VDD",
+          "GND"
+        ],
+        "text": "Locate the VDD bypass capacitors as close to the driver as possible.",
+        "page": 21
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/ucc27517.pdf",
+    "revision": "SLUSAY4D, December 2014",
+    "pages": {
+      "pinout": [
+        4
+      ],
+      "package": [
+        31,
+        32
+      ],
+      "application": [
+        21
+      ],
+      "characteristics": [
+        1
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": []
+}
