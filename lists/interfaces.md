@@ -3,7 +3,7 @@
 USB-UART bridges, USB hubs, CAN, RS-485 and RS-232, Ethernet, level shifters, I2C expanders, ESD arrays and isolators.
 Within each group the most used parts come first. The package of a `wanted` row is the intended variant and is confirmed against the datasheet when the part is derived.
 
-Total 90, done 31, blocked 1, wanted 58.
+Total 90, done 39, blocked 1, wanted 50.
 
 ## USB-UART bridges
 
@@ -113,16 +113,16 @@ Total 90, done 31, blocked 1, wanted 58.
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
 | STMicroelectronics | USBLC6-2SC6 | SOT-23-6 | wanted |
-| Texas Instruments | TPD4E05U06DQAR | USON-10 | wanted |
-| Texas Instruments | TPD2E001DRLR | SOT-5X3 | wanted |
-| Texas Instruments | TPD4E001DBVR | SOT-23-6 | wanted |
-| Texas Instruments | TPD2E2U06DCKR | SC-70-3 | wanted |
-| Texas Instruments | TPD4E1U06DBVR | SOT-23-6 | wanted |
-| Texas Instruments | TPD3E001DRLR | SOT-5X3 | wanted |
-| Texas Instruments | ESD2CAN24DBZR | SOT-23-3 | wanted |
+| Texas Instruments | TPD4E05U06DQAR | USON-10 | done |
+| Texas Instruments | TPD2E001DRLR | SOT-5X3 | done |
+| Texas Instruments | TPD4E001DBVR | SOT-23-6 | done |
+| Texas Instruments | TPD2E2U06DCKR | SC-70-3 | done |
+| Texas Instruments | TPD4E1U06DBVR | SOT-23-6 | done |
+| Texas Instruments | TPD3E001DRLR | SOT-5X3 | done |
+| Texas Instruments | ESD2CAN24DBZRQ1 | SOT-23-3 | done |
 | Nexperia | PESD2CAN | SOT-23 | wanted |
 | Nexperia | PRTR5V0U2X | SOT-143B | wanted |
-| Texas Instruments | SN65220DBVR | SOT-23-6 | wanted |
+| Texas Instruments | SN65220DBVR | SOT-23-6 | done |
 
 ## Isolators
 

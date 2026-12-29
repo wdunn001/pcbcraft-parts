@@ -1,0 +1,82 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "TPD4E05U06DQAR",
+  "description": "4 channel ESD protection array for high speed data, 0.5 pF",
+  "category": "interfaces",
+  "aliases": [],
+  "package": {
+    "name": "USON-10 2.5 x 1.0 mm",
+    "distributor_strings": [
+      "USON-10",
+      "10-UFDFN",
+      "10-USON (2.5x1)"
+    ],
+    "body": {
+      "length": 2.5,
+      "width": 1.0,
+      "height": 0.55
+    },
+    "pitch": 0.5,
+    "pins": 10,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "qfn",
+    "length": 2.5,
+    "width": 1.0,
+    "height": 0.55
+  },
+  "class": "diode",
+  "characteristics": {
+    "temperature_min": -40,
+    "temperature_max": 125,
+    "voltage_reverse_max": 5.5
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "near",
+        "pins": [
+          "D1+",
+          "D1-",
+          "D2+",
+          "D2-"
+        ],
+        "text": "Place the protection array as close to the connector as possible on the protected lines.",
+        "page": 4
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf",
+    "revision": "SLVSBO7O \u2013 DECEMBER 2012 \u2013 REVISED AUGUST 2024",
+    "pages": {
+      "pinout": [
+        4
+      ],
+      "package": [
+        28,
+        29
+      ],
+      "application": [],
+      "characteristics": [
+        7,
+        37
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing 4220328.",
+    "Body length and width are the middle of the outline drawing limits; height is the stated maximum.",
+    "The NC pads opposite the protected pads allow straight through routing and may float or be grounded.",
+    "temperature_min is -40 degC, from datasheet page 37.",
+    "temperature_max is 125 degC, from datasheet page 37.",
+    "voltage_reverse_max is 5.5, from datasheet page 7."
+  ]
+}

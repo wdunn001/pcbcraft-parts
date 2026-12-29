@@ -1,0 +1,78 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "TPD2E2U06DCKR",
+  "description": "2 channel ESD protection array for data lines",
+  "category": "interfaces",
+  "aliases": [],
+  "package": {
+    "name": "SC-70-3",
+    "distributor_strings": [
+      "SC-70-3",
+      "SOT-323"
+    ],
+    "body": {
+      "length": 2.0,
+      "width": 1.25,
+      "height": 1.1
+    },
+    "pitch": 0.65,
+    "pins": 3,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "sot",
+    "length": 2.0,
+    "width": 1.25,
+    "height": 1.1
+  },
+  "class": "diode",
+  "characteristics": {
+    "temperature_min": -40,
+    "temperature_max": 125,
+    "voltage_reverse_max": 5.5
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "near",
+        "pins": [
+          "IO1",
+          "IO2"
+        ],
+        "text": "Place the protection array as close to the connector as possible on the protected lines.",
+        "page": 3
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf",
+    "revision": "SLLSEG9C \u2013 JUNE 2013 \u2013 REVISED DECEMBER 2019",
+    "pages": {
+      "pinout": [
+        3
+      ],
+      "package": [
+        20,
+        21
+      ],
+      "application": [],
+      "characteristics": [
+        4,
+        13
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing 4220745.",
+    "Body length and width are the middle of the outline drawing limits; height is the stated maximum.",
+    "temperature_min is -40 degC, from datasheet page 13.",
+    "temperature_max is 125 degC, from datasheet page 13.",
+    "voltage_reverse_max is 5.5, from datasheet page 4."
+  ]
+}

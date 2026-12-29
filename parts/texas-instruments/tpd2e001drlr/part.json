@@ -1,0 +1,98 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "TPD2E001DRLR",
+  "description": "2 channel low capacitance ESD protection array with supply clamp",
+  "category": "interfaces",
+  "aliases": [],
+  "package": {
+    "name": "SOT-553 (DRL, 5 pin)",
+    "distributor_strings": [
+      "SOT-553",
+      "SOT-5X3"
+    ],
+    "body": {
+      "length": 1.6,
+      "width": 1.2,
+      "height": 0.6
+    },
+    "pitch": 0.5,
+    "pins": 5,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "sot",
+    "length": 1.6,
+    "width": 1.2,
+    "height": 0.6
+  },
+  "class": "diode",
+  "characteristics": {
+    "temperature_min": -40,
+    "temperature_max": 85
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_vcc",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VCC",
+          "GND"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "bypass for the clamp rail, very close to the VCC pin",
+        "page": 3,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "near",
+        "pins": [
+          "IO1",
+          "IO2"
+        ],
+        "text": "Place the protection array as close to the connector as possible on the protected lines.",
+        "page": 3
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/tpd2e001.pdf",
+    "revision": "SLLS684I \u2013 JULY 2006 \u2013 REVISED MARCH 2016",
+    "pages": {
+      "pinout": [
+        3
+      ],
+      "package": [
+        21,
+        22
+      ],
+      "application": [
+        3
+      ],
+      "characteristics": [
+        10
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing 4220753.",
+    "Body length and width are the middle of the outline drawing limits; height is the stated maximum.",
+    "temperature_min is -40 degC, from datasheet page 10.",
+    "temperature_max is 85 degC, from datasheet page 10."
+  ]
+}

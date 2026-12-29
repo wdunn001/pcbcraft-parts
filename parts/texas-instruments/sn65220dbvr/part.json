@@ -1,0 +1,78 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "SN65220DBVR",
+  "description": "USB port transient suppressor, 2 lines",
+  "category": "interfaces",
+  "aliases": [],
+  "package": {
+    "name": "SOT-23-6",
+    "distributor_strings": [
+      "SOT-23-6",
+      "SOT23-6"
+    ],
+    "body": {
+      "length": 2.9,
+      "width": 1.6,
+      "height": 1.45
+    },
+    "pitch": 0.95,
+    "pins": 6,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "sot",
+    "length": 2.9,
+    "width": 1.6,
+    "height": 1.45
+  },
+  "class": "diode",
+  "characteristics": {
+    "temperature_min": -40,
+    "temperature_max": 85,
+    "voltage_reverse_max": 6
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "near",
+        "pins": [
+          "A",
+          "B"
+        ],
+        "text": "Place the protection array as close to the connector as possible on the protected lines.",
+        "page": 3
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/sn65220.pdf",
+    "revision": "SLLS266J \u2013 FEBRUARY 1997 \u2013 REVISED AUGUST 2022",
+    "pages": {
+      "pinout": [
+        3
+      ],
+      "package": [
+        18,
+        19
+      ],
+      "application": [],
+      "characteristics": [
+        1,
+        12
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing 4214840.",
+    "Body length and width are the middle of the outline drawing limits; height is the stated maximum.",
+    "temperature_min is -40 degC, from datasheet page 12.",
+    "temperature_max is 85 degC, from datasheet page 12.",
+    "voltage_reverse_max is 6, from datasheet page 1."
+  ]
+}

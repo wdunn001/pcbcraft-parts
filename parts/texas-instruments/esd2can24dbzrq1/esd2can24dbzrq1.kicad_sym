@@ -1,0 +1,16 @@
+(kicad_symbol_lib
+  (version 20220914)
+  (generator "pcbcraft-parts")
+  (symbol "ESD2CAN24DBZRQ1" (in_bom yes) (on_board yes)
+    (property "Reference" "U" (at 0 6.35 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "ESD2CAN24DBZRQ1" (at 0 -6.35 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "sot-23-3-dbz0003a" (at 0 -8.89 0) (effects (font (size 1.27 1.27)) hide))
+    (symbol "ESD2CAN24DBZRQ1_0_1"
+      (rectangle (start -7.62 3.81) (end 7.62 -3.81) (stroke (width 0.254) (type default)) (fill (type background))))
+    (symbol "ESD2CAN24DBZRQ1_1_1"
+      (pin passive line (at -10.16 1.27 0) (length 2.54) (name "IO1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+      (pin passive line (at -10.16 -1.27 0) (length 2.54) (name "IO2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+      (pin power_in line (at 10.16 1.27 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+    )
+  )
+)

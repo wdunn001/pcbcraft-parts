@@ -1,0 +1,80 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "TPD4E1U06DBVR",
+  "description": "4 channel ESD protection array for data lines",
+  "category": "interfaces",
+  "aliases": [],
+  "package": {
+    "name": "SOT-23-6",
+    "distributor_strings": [
+      "SOT-23-6",
+      "SOT23-6"
+    ],
+    "body": {
+      "length": 2.9,
+      "width": 1.6,
+      "height": 1.45
+    },
+    "pitch": 0.95,
+    "pins": 6,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "sot",
+    "length": 2.9,
+    "width": 1.6,
+    "height": 1.45
+  },
+  "class": "diode",
+  "characteristics": {
+    "temperature_min": -40,
+    "temperature_max": 125,
+    "voltage_reverse_max": 5.5
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "near",
+        "pins": [
+          "D1+",
+          "D1-",
+          "D2+",
+          "D2-"
+        ],
+        "text": "Place the protection array as close to the connector as possible on the protected lines.",
+        "page": 3
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf",
+    "revision": "SLVSBQ9E \u2013 DECEMBER 2012 \u2013 REVISED OCTOBER 2026",
+    "pages": {
+      "pinout": [
+        3
+      ],
+      "package": [
+        18,
+        19
+      ],
+      "application": [],
+      "characteristics": [
+        5,
+        14
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing 4214840.",
+    "Body length and width are the middle of the outline drawing limits; height is the stated maximum.",
+    "temperature_min is -40 degC, from datasheet page 14.",
+    "temperature_max is 125 degC, from datasheet page 14.",
+    "voltage_reverse_max is 5.5, from datasheet page 5."
+  ]
+}

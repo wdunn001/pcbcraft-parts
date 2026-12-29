@@ -1,0 +1,18 @@
+(kicad_symbol_lib
+  (version 20220914)
+  (generator "pcbcraft-parts")
+  (symbol "TPD3E001DRLR" (in_bom yes) (on_board yes)
+    (property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "TPD3E001DRLR" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "sot-553-5-drl0005a" (at 0 -10.16 0) (effects (font (size 1.27 1.27)) hide))
+    (symbol "TPD3E001DRLR_0_1"
+      (rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))
+    (symbol "TPD3E001DRLR_1_1"
+      (pin passive line (at -10.16 2.54 0) (length 2.54) (name "IO1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+      (pin passive line (at -10.16 0 0) (length 2.54) (name "IO2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+      (pin power_in line (at -10.16 -2.54 0) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+      (pin passive line (at 10.16 0 180) (length 2.54) (name "IO3" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+      (pin power_in line (at 10.16 2.54 180) (length 2.54) (name "VCC" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+    )
+  )
+)
