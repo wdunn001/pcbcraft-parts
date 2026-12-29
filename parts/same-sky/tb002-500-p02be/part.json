@@ -1,0 +1,64 @@
+{
+ "manufacturer": "Same Sky",
+ "part_number": "TB002-500-P02BE",
+ "description": "Screw terminal block, 2 poles, 5.0 mm pitch, through hole",
+ "category": "connector",
+ "aliases": [],
+ "package": {
+  "name": "TB002-500 2P",
+  "distributor_strings": [
+   "5.00mm 2P terminal block",
+   "screw terminal 5mm"
+  ],
+  "body": {
+   "length": 7.6,
+   "width": 10.0,
+   "height": 10.0
+  },
+  "pitch": 5.0,
+  "pins": 2,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 7.6,
+  "width": 10.0,
+  "height": 10.0
+ },
+ "class": "connector",
+ "characteristics": {
+  "positions_count": 2,
+  "pitch": 5.0,
+  "current_max": 15,
+  "temperature_min": -40,
+  "temperature_max": 105
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.sameskydevices.com/product/resource/tb002-500.pdf",
+  "revision": "09/12/2024",
+  "pages": {
+   "pinout": [
+    2
+   ],
+   "package": [
+    2
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "Rated 300 V and 15 A (UL); 250 V and 17.5 A (IEC), from page 1.",
+  "The wire entry is taken to face +y, reading the views on page 2 as third angle; check before placing at an edge.",
+  "Pin numbers are not in the datasheet. The 2.6 mm copper size was chosen.",
+  "Wire range 22 to 12 AWG."
+ ]
+}

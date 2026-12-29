@@ -1,0 +1,64 @@
+{
+ "manufacturer": "Lite-On",
+ "part_number": "LTST-C150KRKT",
+ "description": "Chip LED, red, 1206, 30 mA maximum",
+ "category": "led",
+ "aliases": [],
+ "package": {
+  "name": "1206 chip LED",
+  "distributor_strings": [
+   "1206",
+   "1206 LED"
+  ],
+  "body": {
+   "length": 3.2,
+   "width": 1.6,
+   "height": 1.1
+  },
+  "pitch": null,
+  "pins": 2,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 3.2,
+  "width": 1.6,
+  "height": 1.1
+ },
+ "class": "led",
+ "characteristics": {
+  "color": "red",
+  "voltage_forward": 2.0,
+  "current_max": 0.03,
+  "temperature_min": -55,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://media.digikey.com/pdf/Data%20Sheets/Lite-On%20PDFs/LTST-C150KRKT.pdf",
+  "revision": "BNS-OD-C131/A4 form",
+  "pages": {
+   "pinout": [
+    1
+   ],
+   "package": [
+    1,
+    5
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "The datasheet gives no pin numbers; pin 1 is the cathode terminal marked on page 1.",
+  "Typical forward voltage 2.0 V at 20 mA, from page 3.",
+  "Read from a distributor-hosted copy of the maker datasheet."
+ ]
+}

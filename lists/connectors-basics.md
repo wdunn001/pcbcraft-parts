@@ -96,7 +96,7 @@ Status is `done`, `wanted` or `blocked` with the reason. Within a section the mo
 | Wurth Elektronik | 691137710002 | 5.0 mm screw, 2 pin | wanted |
 | Wurth Elektronik | 691137710003 | 5.0 mm screw, 3 pin | wanted |
 | Wurth Elektronik | 691214110002 | 3.5 mm screw, 2 pin | wanted |
-| Same Sky | TB002-500-P02BE | 5.0 mm screw, 2 pin | wanted |
+| Same Sky | TB002-500-P02BE | 5.0 mm screw, 2 pin | done |
 
 ## SD card
 
@@ -187,12 +187,12 @@ Status is `done`, `wanted` or `blocked` with the reason. Within a section the mo
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Lite-On | LTST-C190KRKT | 0603 red | wanted |
-| Lite-On | LTST-C190KGKT | 0603 green | wanted |
-| Lite-On | LTST-C190TBKT | 0603 blue | wanted |
-| Lite-On | LTST-C170KRKT | 0805 red | wanted |
-| Lite-On | LTST-C170KGKT | 0805 green | wanted |
-| Lite-On | LTST-C150KRKT | 1206 red | wanted |
+| Lite-On | LTST-C190KRKT | 0603 red | done |
+| Lite-On | LTST-C190KGKT | 0603 green | done |
+| Lite-On | LTST-C190TBKT | 0603 blue | done |
+| Lite-On | LTST-C170KRKT | 0805 red | done |
+| Lite-On | LTST-C170KGKT | 0805 green | done |
+| Lite-On | LTST-C150KRKT | 1206 red | done |
 | Wurth Elektronik | 150060RS75000 | 0603 red | wanted |
 | Wurth Elektronik | 150060VS75000 | 0603 green | wanted |
 | Wurth Elektronik | 150060BS75000 | 0603 blue | wanted |
