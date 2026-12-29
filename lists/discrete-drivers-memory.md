@@ -1,0 +1,193 @@
+# Discrete, drivers and memory
+
+Most used parts first within each group. Status is `wanted`, `done` or `blocked` with the reason.
+
+## MOSFETs
+
+| Manufacturer | Part number | Package | Status |
+|---|---|---|---|
+| alpha-omega | AO3400A | SOT-23 | wanted |
+| alpha-omega | AO3401A | SOT-23 | wanted |
+| onsemi | 2N7002 | SOT-23 | wanted |
+| onsemi | BSS138 | SOT-23 | wanted |
+| onsemi | BSS84 | SOT-23 | wanted |
+| diodes | 2N7002K | SOT-23 | wanted |
+| diodes | DMG2305UX | SOT-23 | wanted |
+| diodes | DMG3415U | SOT-23 | wanted |
+| diodes | DMN2041L | SOT-23 | wanted |
+| vishay | SI2302CDS | SOT-23 | wanted |
+| vishay | SI2301CDS | SOT-23 | wanted |
+| vishay | SI2309CDS | SOT-23 | wanted |
+| infineon | IRLML6402 | SOT-23 | wanted |
+| infineon | IRLML2502 | SOT-23 | wanted |
+| infineon | IRLML6344 | SOT-23 | wanted |
+| infineon | IRLZ44N | TO-220 | wanted |
+| infineon | IRF540N | TO-220 | wanted |
+| alpha-omega | AO4407A | SOIC-8 | wanted |
+| alpha-omega | AO3407A | SOT-23 | wanted |
+| nexperia | PMV16XN | SOT-23 | wanted |
+
+## BJTs
+
+| Manufacturer | Part number | Package | Status |
+|---|---|---|---|
+| onsemi | MMBT3904 | SOT-23 | wanted |
+| onsemi | MMBT3906 | SOT-23 | wanted |
+| onsemi | MMBT2222A | SOT-23 | wanted |
+| onsemi | BC847B | SOT-23 | wanted |
+| nexperia | BC857B | SOT-23 | wanted |
+| nexperia | BC817-40 | SOT-23 | wanted |
+| nexperia | BC807-40 | SOT-23 | wanted |
+| onsemi | PZT2222A | SOT-223 | wanted |
+| onsemi | BCP56 | SOT-223 | wanted |
+| nexperia | BCP53 | SOT-223 | wanted |
+| diodes | FZT751 | SOT-223 | wanted |
+| diodes | MMDT3904 | SOT-363 | wanted |
+
+## Diodes and Schottky
+
+| Manufacturer | Part number | Package | Status |
+|---|---|---|---|
+| diodes | 1N4148W | SOD-123 | wanted |
+| diodes | BAT54 | SOT-23 | wanted |
+| diodes | BAT54S | SOT-23 | wanted |
+| diodes | BAT54C | SOT-23 | wanted |
+| diodes | BAV99 | SOT-23 | wanted |
+| diodes | B5819W | SOD-123 | wanted |
+| diodes | 1N5819HW | SOD-123 | wanted |
+| diodes | B340A | SMA | wanted |
+| vishay | SS14 | SMA | wanted |
+| vishay | SS34 | SMC | wanted |
+| diodes | S1M | SMA | wanted |
+| onsemi | MBR0520L | SOD-123 | wanted |
+| diodes | BZT52C3V3 | SOD-123 | wanted |
+| diodes | BZT52C5V1 | SOD-123 | wanted |
+
+## TVS and ESD protection
+
+| Manufacturer | Part number | Package | Status |
+|---|---|---|---|
+| littelfuse | SMBJ5.0A | SMB | wanted |
+| littelfuse | SMBJ24A | SMB | wanted |
+| littelfuse | SMAJ5.0A | SMA | wanted |
+| littelfuse | SMAJ12A | SMA | wanted |
+| littelfuse | SMCJ24A | SMC | wanted |
+| st | USBLC6-2SC6 | SOT-23-6 | wanted |
+| ti | TPD2E001 | SOT-5X3 | wanted |
+| ti | TPD4E05U06 | USON-10 | wanted |
+| nexperia | PESD5V0S1BA | SOD-323 | wanted |
+| littelfuse | SP0503BAHT | SOT-143 | wanted |
+| semtech | SRV05-4 | SOT-23-6 | wanted |
+
+## Gate drivers
+
+| Manufacturer | Part number | Package | Status |
+|---|---|---|---|
+| ti | UCC27517 | SOT-23-5 | wanted |
+| ti | UCC27524 | SOIC-8 | wanted |
+| microchip | TC4427A | SOIC-8 | wanted |
+| microchip | TC4420 | SOIC-8 | wanted |
+| infineon | IR2104S | SOIC-8 | wanted |
+| infineon | IR2110S | SOIC-16W | wanted |
+| infineon | IR2184S | SOIC-8 | wanted |
+| ti | UCC21520 | SOIC-16W | wanted |
+| ti | DRV8300 | TSSOP-20 | wanted |
+| ti | LM5109B | SOIC-8 | wanted |
+
+## Motor and stepper drivers
+
+| Manufacturer | Part number | Package | Status |
+|---|---|---|---|
+| adi-trinamic | TMC2209-LA | QFN-28 EP | wanted |
+| adi-trinamic | TMC2130-LA | QFN-36 EP | wanted |
+| adi-trinamic | TMC5160A-TA | TQFP-48 EP | wanted |
+| allegro | A4988SETTR-T | QFN-28 EP | wanted |
+| ti | DRV8825 | HTSSOP-28 EP | wanted |
+| ti | DRV8833 | HTSSOP-16 EP | wanted |
+| ti | DRV8871 | HSOP-8 EP | wanted |
+| ti | DRV8837 | WSON-8 EP | wanted |
+| ti | DRV8301 | HTSSOP-56 EP | wanted |
+| ti | DRV8313 | HTSSOP-28 EP | wanted |
+| ti | DRV8876 | HTSSOP-16 EP | wanted |
+| st | L298P | PowerSO-20 | wanted |
+| st | L293DD | SOIC-20W | wanted |
+| st | L6234PD | PowerSO-20 | wanted |
+| toshiba | TB6612FNG | SSOP-24 | wanted |
+| allegro | A4950ELJTR-T | SOIC-8 EP | wanted |
+| ti | ULN2003A | SOIC-16 | wanted |
+| ti | ULN2803A | SOIC-18W | wanted |
+
+## Logic and level shifting
+
+| Manufacturer | Part number | Package | Status |
+|---|---|---|---|
+| ti | SN74LVC1G00 | SOT-23-5 | wanted |
+| ti | SN74LVC1G04 | SOT-23-5 | wanted |
+| ti | SN74LVC1G08 | SOT-23-5 | wanted |
+| ti | SN74LVC1G14 | SOT-23-5 | wanted |
+| ti | SN74LVC1G17 | SOT-23-5 | wanted |
+| ti | SN74LVC1G32 | SOT-23-5 | wanted |
+| ti | SN74LVC1T45 | SOT-23-6 | wanted |
+| ti | SN74LVC2T45 | VSSOP-8 | wanted |
+| ti | SN74LVC245A | TSSOP-20 | wanted |
+| ti | SN74HC595 | SOIC-16 | wanted |
+| ti | SN74HC165 | SOIC-16 | wanted |
+| ti | SN74HC14 | SOIC-14 | wanted |
+| ti | SN74HC04 | SOIC-14 | wanted |
+| ti | SN74AHCT125 | SOIC-14 | wanted |
+| ti | SN74HCT245 | SOIC-20W | wanted |
+| ti | CD4051B | SOIC-16 | wanted |
+| ti | CD74HC4067 | SOIC-24W | wanted |
+| ti | TXS0108E | TSSOP-20 | wanted |
+| ti | TXB0104 | TSSOP-14 | wanted |
+
+## SPI flash
+
+| Manufacturer | Part number | Package | Status |
+|---|---|---|---|
+| winbond | W25Q128JVSIQ | SOIC-8 208 mil | wanted |
+| winbond | W25Q64JVSSIQ | SOIC-8 208 mil | wanted |
+| winbond | W25Q32JVSSIQ | SOIC-8 208 mil | wanted |
+| winbond | W25Q16JVSSIQ | SOIC-8 208 mil | wanted |
+| winbond | W25Q80DVSSIG | SOIC-8 208 mil | wanted |
+| winbond | W25Q128JVPIQ | WSON-8 6x5 EP | wanted |
+| winbond | W25Q256JVEIQ | WSON-8 8x6 EP | wanted |
+| winbond | W25Q128JVFIQ | SOIC-16 300 mil | wanted |
+| gigadevice | GD25Q32C | SOIC-8 208 mil | wanted |
+| gigadevice | GD25Q128E | SOIC-8 208 mil | wanted |
+| macronix | MX25L12833F | SOIC-8 208 mil | wanted |
+| puya | P25Q16SH | SOIC-8 | wanted |
+| issi | IS25LP128 | SOIC-8 208 mil | wanted |
+
+## PSRAM
+
+| Manufacturer | Part number | Package | Status |
+|---|---|---|---|
+| apmemory | APS6404L-3SQR | SOIC-8 | wanted |
+| espressif | ESP-PSRAM64H | SOIC-8 | wanted |
+| issi | IS66WVS4M8BLL | SOIC-8 | wanted |
+
+## EEPROM
+
+| Manufacturer | Part number | Package | Status |
+|---|---|---|---|
+| microchip | 24LC256 | SOIC-8 | wanted |
+| microchip | 24AA02E48 | SOIC-8 | wanted |
+| microchip | 24LC02B | SOT-23-5 | wanted |
+| microchip | AT24C32E | SOIC-8 | wanted |
+| st | M24C02 | SOIC-8 | wanted |
+| st | M24C64 | SOIC-8 | wanted |
+| st | M95256 | SOIC-8 | wanted |
+| onsemi | CAT24C32 | SOIC-8 | wanted |
+| microchip | 93LC46B | SOIC-8 | wanted |
+| microchip | 25LC256 | SOIC-8 | wanted |
+
+## FRAM
+
+| Manufacturer | Part number | Package | Status |
+|---|---|---|---|
+| infineon | FM24CL64B | SOIC-8 | wanted |
+| infineon | FM24CL16B | SOIC-8 | wanted |
+| infineon | FM25V10 | SOIC-8 | wanted |
+| infineon | FM25CL64B | SOIC-8 | wanted |
+| ramxeed | MB85RC256V | SOIC-8 | wanted |
