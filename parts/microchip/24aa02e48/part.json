@@ -1,0 +1,68 @@
+{
+  "manufacturer": "Microchip",
+  "part_number": "24AA02E48",
+  "description": "2 Kbit I2C EEPROM with factory EUI-48 address, 1.7 V to 5.5 V",
+  "category": "memory",
+  "aliases": [
+    "24AA02E48-I/SN",
+    "24AA02E48T-I/SN"
+  ],
+  "package": {
+    "name": "SOIC-8",
+    "distributor_strings": [
+      "SOIC-8",
+      "8-SOIC (0.154\", 3.90mm Width)",
+      "SO-8"
+    ],
+    "body": {
+      "length": 4.9,
+      "width": 3.9,
+      "height": 1.75
+    },
+    "pitch": 1.27,
+    "pins": 8,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 4.9,
+    "width": 3.9,
+    "height": 1.75
+  },
+  "class": "ic.memory",
+  "characteristics": {
+    "capacity": 2048,
+    "interface": "I2C",
+    "supply_voltage_min": 1.7,
+    "supply_voltage_max": 5.5
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/24AA02E48-24AA025E48-24AA02E64-24AA025E64-Data-Sheet-20002124H.pdf",
+    "revision": "DS20002124H",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        18,
+        19,
+        20
+      ],
+      "characteristics": [
+        1
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "Only the SOIC package is described; the SOT-23 versions need their own footprint."
+  ]
+}

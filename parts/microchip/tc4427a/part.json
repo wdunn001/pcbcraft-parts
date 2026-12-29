@@ -1,0 +1,91 @@
+{
+  "manufacturer": "Microchip",
+  "part_number": "TC4427A",
+  "description": "Dual non-inverting 1.5 A MOSFET driver, 4.5 V to 18 V",
+  "category": "driver",
+  "aliases": [
+    "TC4427AEOA",
+    "TC4427ACOA",
+    "TC4427AVOA"
+  ],
+  "package": {
+    "name": "SOIC-8",
+    "distributor_strings": [
+      "SOIC-8",
+      "8-SOIC (0.154\", 3.90mm Width)",
+      "SO-8"
+    ],
+    "body": {
+      "length": 4.9,
+      "width": 3.9,
+      "height": 1.75
+    },
+    "pitch": 1.27,
+    "pins": 8,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 4.9,
+    "width": 3.9,
+    "height": 1.75
+  },
+  "class": "ic.driver",
+  "characteristics": {
+    "current_out_max": 1.5,
+    "supply_voltage_min": 4.5,
+    "supply_voltage_max": 18
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_vdd",
+        "role": "supply capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor"
+        },
+        "pins": [
+          "VDD",
+          "GND"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "local ceramic bypass; value depends on the capacitive load driven",
+        "page": 8,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/20001423J.pdf",
+    "revision": "DS20001423J",
+    "pages": {
+      "pinout": [
+        1,
+        8
+      ],
+      "package": [
+        19,
+        20
+      ],
+      "application": [
+        8
+      ],
+      "characteristics": [
+        1
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "Temperature range depends on the grade: C 0 to 70, E -40 to 85, V -40 to 125."
+  ]
+}

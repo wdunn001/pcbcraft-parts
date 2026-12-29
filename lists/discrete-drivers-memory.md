@@ -85,10 +85,10 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 |---|---|---|---|
 | ti | UCC27517 | SOT-23-5 | done |
 | ti | UCC27524 | SOIC-8 | done |
-| microchip | TC4427A | SOIC-8 | wanted |
+| microchip | TC4427A | SOIC-8 | done |
 | microchip | TC4420 | SOIC-8 | wanted |
-| infineon | IR2104S | SOIC-8 | wanted |
-| infineon | IR2110S | SOIC-16W | wanted |
+| infineon | IR2104S | SOIC-8 | done |
+| infineon | IR2110S | SOIC-16W | done |
 | infineon | IR2184S | SOIC-8 | wanted |
 | ti | UCC21520 | SOIC-16W | wanted |
 | ti | DRV8300 | TSSOP-20 | wanted |
@@ -113,7 +113,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | st | L293DD | SOIC-20W | wanted |
 | st | L6234PD | PowerSO-20 | wanted |
 | toshiba | TB6612FNG | SSOP-24 | wanted |
-| allegro | A4950ELJTR-T | SOIC-8 EP | wanted |
+| allegro | A4950ELJTR-T | SOIC-8 EP | done |
 | ti | ULN2003A | SOIC-16 | done |
 | ti | ULN2803A | SOIC-18W | wanted |
 
@@ -172,7 +172,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
 | microchip | 24LC256 | SOIC-8 | done |
-| microchip | 24AA02E48 | SOIC-8 | wanted |
+| microchip | 24AA02E48 | SOIC-8 | done |
 | microchip | 24LC02B | SOT-23-5 | wanted |
 | microchip | AT24C32E | SOIC-8 | wanted |
 | st | M24C02 | SOIC-8 | done |
@@ -187,7 +187,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
 | infineon | FM24CL64B | SOIC-8 | done |
-| infineon | FM24CL16B | SOIC-8 | wanted |
+| infineon | FM24CL16B | SOIC-8 | done |
 | infineon | FM25V10 | SOIC-8 | wanted |
 | infineon | FM25CL64B | SOIC-8 | wanted |
 | ramxeed | MB85RC256V | SOIC-8 | wanted |

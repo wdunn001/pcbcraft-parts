@@ -1,0 +1,130 @@
+{
+  "manufacturer": "Infineon",
+  "part_number": "IR2104S",
+  "description": "Half bridge gate driver with shutdown, 600 V, SOIC-8",
+  "category": "driver",
+  "aliases": [
+    "IR2104SPBF",
+    "IR2104STRPBF"
+  ],
+  "package": {
+    "name": "SOIC-8",
+    "distributor_strings": [
+      "SOIC-8",
+      "8-SOIC (0.154\", 3.90mm Width)",
+      "SO-8"
+    ],
+    "body": {
+      "length": 4.9,
+      "width": 3.9,
+      "height": 1.75
+    },
+    "pitch": 1.27,
+    "pins": 8,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 4.9,
+    "width": 3.9,
+    "height": 1.75
+  },
+  "class": "ic.driver",
+  "characteristics": {
+    "current_out_max": 0.27,
+    "supply_voltage_min": 10,
+    "supply_voltage_max": 20,
+    "temperature_min": -40,
+    "temperature_max": 125
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_boot",
+        "role": "bootstrap capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor"
+        },
+        "pins": [
+          "VB",
+          "VS"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "supplies the high side driver",
+        "page": 1,
+        "candidates": []
+      },
+      {
+        "id": "d_boot",
+        "role": "bootstrap diode",
+        "prefix": "D",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "diode"
+        },
+        "pins": [
+          "VCC",
+          "VB"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "recharges the bootstrap capacitor",
+        "page": 1,
+        "candidates": []
+      },
+      {
+        "id": "c_vcc",
+        "role": "supply capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor"
+        },
+        "pins": [
+          "VCC",
+          "COM"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "supply bypass",
+        "page": 1,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-ir2104-datasheet-en.pdf",
+    "revision": "PD60046-S",
+    "pages": {
+      "pinout": [
+        4
+      ],
+      "package": [
+        13
+      ],
+      "application": [
+        1
+      ],
+      "characteristics": [
+        1,
+        3
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "Output current 130 mA source and 270 mA sink; the class value is the sink current.",
+    "The datasheet typical connection gives no capacitor values."
+  ]
+}
