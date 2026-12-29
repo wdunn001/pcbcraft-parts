@@ -1,0 +1,190 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "TCAN332DR",
+  "description": "3.3 V CAN transceiver with silent mode",
+  "category": "interfaces",
+  "aliases": [
+    "TCAN332D",
+    "TCAN332GD",
+    "TCAN332GDR"
+  ],
+  "package": {
+    "name": "SOIC-8",
+    "distributor_strings": [
+      "SOIC-8",
+      "8-SOIC (0.154\", 3.90mm Width)"
+    ],
+    "body": {
+      "length": 4.9,
+      "width": 3.9,
+      "height": 1.75
+    },
+    "pitch": 1.27,
+    "pins": 8,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 4.9,
+    "width": 3.9,
+    "height": 1.75
+  },
+  "class": "ic.interface",
+  "characteristics": {
+    "protocol": "CAN",
+    "isolated": false,
+    "supply_voltage_min": 3.0,
+    "supply_voltage_max": 3.6,
+    "temperature_min": -40,
+    "temperature_max": 125
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_vcc",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VCC",
+          "GND"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "supply decoupling, ceramic, close to the supply pin",
+        "page": 29,
+        "candidates": []
+      },
+      {
+        "id": "r_term",
+        "role": "termination resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "CANH",
+          "CANL"
+        ],
+        "value": "120 ohm",
+        "rating": "",
+        "why": "bus termination, fitted only at the two ends of the cable",
+        "page": 27,
+        "candidates": []
+      },
+      {
+        "id": "r_split_h",
+        "role": "split termination resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "CANH",
+          "#split"
+        ],
+        "value": "60 ohm",
+        "rating": "",
+        "why": "split termination, one half on each bus line, end nodes only, use instead of r_term",
+        "page": 27,
+        "candidates": []
+      },
+      {
+        "id": "r_split_l",
+        "role": "split termination resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "CANL",
+          "#split"
+        ],
+        "value": "60 ohm",
+        "rating": "",
+        "why": "split termination, one half on each bus line, end nodes only, use instead of r_term",
+        "page": 27,
+        "candidates": []
+      },
+      {
+        "id": "c_split",
+        "role": "split termination capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "#split",
+          "GND"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "common mode filter at the split point; value set by the application",
+        "page": 27,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "near",
+        "pins": [
+          "VCC",
+          "GND"
+        ],
+        "text": "Place the decoupling capacitor as close as possible to the supply pins.",
+        "page": 29
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/tcan332.pdf",
+    "revision": "SLLSEQ7F \u2013 DECEMBER 2015 \u2013 REVISED MAY 2025",
+    "pages": {
+      "pinout": [
+        4
+      ],
+      "package": [
+        44,
+        45
+      ],
+      "application": [
+        27,
+        29,
+        30
+      ],
+      "characteristics": [
+        5
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing 4214825.",
+    "Body length and width are the middle of the outline drawing limits; height is the stated maximum.",
+    "supply_voltage_min is 3.0 V, from datasheet page 5.",
+    "supply_voltage_max is 3.6 V, from datasheet page 5.",
+    "temperature_min is -40 degC, from datasheet page 5.",
+    "temperature_max is 125 degC, from datasheet page 5."
+  ]
+}

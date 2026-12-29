@@ -1,0 +1,72 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "SN75176BDR",
+  "description": "5 V differential bus transceiver, RS-422 and RS-485",
+  "category": "interfaces",
+  "aliases": [],
+  "package": {
+    "name": "SOIC-8",
+    "distributor_strings": [
+      "SOIC-8",
+      "8-SOIC (0.154\", 3.90mm Width)"
+    ],
+    "body": {
+      "length": 4.9,
+      "width": 3.9,
+      "height": 1.75
+    },
+    "pitch": 1.27,
+    "pins": 8,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 4.9,
+    "width": 3.9,
+    "height": 1.75
+  },
+  "class": "ic.interface",
+  "characteristics": {
+    "protocol": "RS-485",
+    "isolated": false,
+    "supply_voltage_min": 4.75,
+    "supply_voltage_max": 5.25,
+    "temperature_min": 0,
+    "temperature_max": 70
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/sn75176b.pdf",
+    "revision": "SLLS101I \u2013 JULY 1985 \u2013 REVISED AUGUST 2025",
+    "pages": {
+      "pinout": [
+        3
+      ],
+      "package": [
+        25,
+        26
+      ],
+      "application": [],
+      "characteristics": [
+        4
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing 4214825.",
+    "Body length and width are the middle of the outline drawing limits; height is the stated maximum.",
+    "The datasheet text read gives no decoupling or termination values, so no companion positions are listed.",
+    "supply_voltage_min is 4.75 V, from datasheet page 4.",
+    "supply_voltage_max is 5.25 V, from datasheet page 4.",
+    "temperature_min is 0 degC, from datasheet page 4.",
+    "temperature_max is 70 degC, from datasheet page 4."
+  ]
+}

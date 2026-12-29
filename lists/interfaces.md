@@ -3,7 +3,7 @@
 USB-UART bridges, USB hubs, CAN, RS-485 and RS-232, Ethernet, level shifters, I2C expanders, ESD arrays and isolators.
 Within each group the most used parts come first. The package of a `wanted` row is the intended variant and is confirmed against the datasheet when the part is derived.
 
-Total 90, done 0, blocked 0, wanted 90.
+Total 90, done 12, blocked 1, wanted 77.
 
 ## USB-UART bridges
 
@@ -35,11 +35,11 @@ Total 90, done 0, blocked 0, wanted 90.
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Texas Instruments | SN65HVD230DR | SOIC-8 | wanted |
-| Texas Instruments | TCAN1042HGVDRQ1 | SOIC-8 | wanted |
-| Texas Instruments | TCAN332DR | SOIC-8 | wanted |
+| Texas Instruments | SN65HVD230DR | SOIC-8 | done |
+| Texas Instruments | TCAN1042HGVDRQ1 | SOIC-8 | done |
+| Texas Instruments | TCAN332DR | SOIC-8 | done |
 | Texas Instruments | TCAN1051VDR | SOIC-8 | wanted |
-| Texas Instruments | TCAN334DR | SOIC-8 | wanted |
+| Texas Instruments | TCAN334DR | SOIC-8 | done |
 | NXP | TJA1050T | SOIC-8 | wanted |
 | NXP | TJA1051T/3 | SOIC-8 | wanted |
 | Microchip | MCP2551-I/SN | SOIC-8 | wanted |
@@ -51,18 +51,18 @@ Total 90, done 0, blocked 0, wanted 90.
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Texas Instruments | MAX3232ECPW | TSSOP-16 | wanted |
-| Texas Instruments | MAX3232ECDR | SOIC-16 | wanted |
-| Texas Instruments | SN65HVD75DR | SOIC-8 | wanted |
-| Texas Instruments | THVD1450DR | SOIC-8 | wanted |
-| Texas Instruments | THVD1410DR | SOIC-8 | wanted |
-| Texas Instruments | SN65HVD72DR | SOIC-8 | wanted |
-| Texas Instruments | SN75176BDR | SOIC-8 | wanted |
-| Texas Instruments | SN65HVD3082EDR | SOIC-8 | wanted |
+| Texas Instruments | MAX3232ECPW | TSSOP-16 | done |
+| Texas Instruments | MAX3232ECDR | SOIC-16 | blocked: the datasheet read has no outline or land pattern drawing for the 16 pin D package |
+| Texas Instruments | SN65HVD75DR | SOIC-8 | done |
+| Texas Instruments | THVD1450DR | SOIC-8 | done |
+| Texas Instruments | THVD1410DR | SOIC-8 | done |
+| Texas Instruments | SN65HVD72DR | SOIC-8 | done |
+| Texas Instruments | SN75176BDR | SOIC-8 | done |
+| Texas Instruments | SN65HVD3082EDR | SOIC-8 | done |
 | Analog Devices | MAX485ESA+ | SOIC-8 | wanted |
 | Analog Devices | MAX3485ESA+ | SOIC-8 | wanted |
 | MaxLinear | SP3485EN-L/TR | SOIC-8 | wanted |
-| Texas Instruments | TRS3232EIPWR | TSSOP-16 | wanted |
+| Texas Instruments | TRS3232EIPWR | TSSOP-16 | done |
 
 ## Ethernet PHYs and controllers
 
