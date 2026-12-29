@@ -19,13 +19,13 @@ Package is the one wanted; the part folder states what the datasheet shows.
 | Texas Instruments | INA293 | SOT-23-5 | done |
 | Texas Instruments | INA138 | SOT-23-5 | done |
 | Texas Instruments | INA169 | SOT-23-5 | done |
-| Texas Instruments | INA219 | SOT-23-8, SOIC-8 | wanted |
-| Texas Instruments | INA226 | VSSOP-10 | wanted |
-| Texas Instruments | INA228 | VSSOP-10 | wanted |
-| Texas Instruments | INA237 | VSSOP-10 | wanted |
-| Texas Instruments | INA238 | VSSOP-10 | wanted |
-| Texas Instruments | INA260 | TSSOP-16 | wanted |
-| Texas Instruments | INA3221 | VQFN-16 | wanted |
+| Texas Instruments | INA219 | SOT-23-8, SOIC-8 | done |
+| Texas Instruments | INA226 | VSSOP-10 | done |
+| Texas Instruments | INA228 | VSSOP-10 | done |
+| Texas Instruments | INA237 | VSSOP-10 | done |
+| Texas Instruments | INA238 | VSSOP-10 | done |
+| Texas Instruments | INA260 | TSSOP-16 | done |
+| Texas Instruments | INA3221 | VQFN-16 | done |
 | Analog Devices | AD8210 | SOIC-8 | wanted |
 | Analog Devices | AD8418A | SOIC-8, MSOP-8 | wanted |
 | Analog Devices | LT6105 | MSOP-8, DFN-6 | wanted |

@@ -1,0 +1,417 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "INA3221",
+ "description": "3-channel current and bus voltage monitor with I2C, 0 to 26 V",
+ "category": "sensing-analog",
+ "aliases": [
+  "INA3221AIRGVR",
+  "INA3221AIRGVRG4"
+ ],
+ "package": {
+  "name": "VQFN-16 RGV",
+  "distributor_strings": [
+   "VQFN-16",
+   "QFN-16 4x4",
+   "RGV0016A"
+  ],
+  "body": {
+   "length": 4.0,
+   "width": 4.0,
+   "height": 1.0
+  },
+  "pitch": 0.65,
+  "pins": 17,
+  "exposed_pad": true
+ },
+ "model_3d": {
+  "type": "qfn",
+  "length": 4.0,
+  "width": 4.0,
+  "height": 1.0
+ },
+ "class": "ic.current_monitor",
+ "characteristics": {
+  "supply_voltage_min": 2.7,
+  "supply_voltage_max": 5.5,
+  "common_mode_max": 26,
+  "interface": "I2C",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "shunt1",
+    "role": "current shunt",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor.shunt"
+    },
+    "pins": [
+     "IN+1",
+     "IN-1"
+    ],
+    "value": "full scale shunt voltage / maximum load current",
+    "rating": "power above current squared times resistance",
+    "why": "the monitor measures the voltage across it",
+    "page": 39,
+    "candidates": []
+   },
+   {
+    "id": "shunt2",
+    "role": "current shunt",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor.shunt"
+    },
+    "pins": [
+     "IN+2",
+     "IN-2"
+    ],
+    "value": "full scale shunt voltage / maximum load current",
+    "rating": "power above current squared times resistance",
+    "why": "the monitor measures the voltage across it",
+    "page": 39,
+    "candidates": []
+   },
+   {
+    "id": "shunt3",
+    "role": "current shunt",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor.shunt"
+    },
+    "pins": [
+     "IN+3",
+     "IN-3"
+    ],
+    "value": "full scale shunt voltage / maximum load current",
+    "rating": "power above current squared times resistance",
+    "why": "the monitor measures the voltage across it",
+    "page": 39,
+    "candidates": []
+   },
+   {
+    "id": "cbypass",
+    "role": "supply bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VS",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "supply decoupling",
+    "page": 39,
+    "candidates": []
+   },
+   {
+    "id": "rpull",
+    "role": "I2C pull-up resistors",
+    "prefix": "R",
+    "quantity": 2,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "SDA",
+     "SCL"
+    ],
+    "value": "set by bus speed and capacitance",
+    "rating": "1 percent not needed",
+    "why": "one pair per bus; leave out if the bus already has them",
+    "page": 39,
+    "candidates": []
+   },
+   {
+    "id": "rpull_warning",
+    "role": "Warning pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "Warning"
+    ],
+    "value": "",
+    "rating": "",
+    "why": "open-drain output needs a pull-up when used",
+    "page": 39,
+    "candidates": []
+   },
+   {
+    "id": "rpull_critical",
+    "role": "Critical pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "Critical"
+    ],
+    "value": "",
+    "rating": "",
+    "why": "open-drain output needs a pull-up when used",
+    "page": 39,
+    "candidates": []
+   },
+   {
+    "id": "rpull_pv",
+    "role": "PV pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "PV"
+    ],
+    "value": "",
+    "rating": "",
+    "why": "open-drain output needs a pull-up when used",
+    "page": 39,
+    "candidates": []
+   },
+   {
+    "id": "rpull_tc",
+    "role": "TC pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "TC"
+    ],
+    "value": "",
+    "rating": "",
+    "why": "open-drain output needs a pull-up when used",
+    "page": 39,
+    "candidates": []
+   },
+   {
+    "id": "rfilter1",
+    "role": "input filter resistors",
+    "prefix": "R",
+    "quantity": 2,
+    "required": false,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "max": 10
+      }
+     }
+    },
+    "pins": [
+     "IN+1",
+     "IN-1"
+    ],
+    "value": "10 ohm or less",
+    "rating": "matched",
+    "why": "optional filter for noise near the sampling rate",
+    "page": 19,
+    "candidates": []
+   },
+   {
+    "id": "cfilter1",
+    "role": "input filter capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "IN+1",
+     "IN-1"
+    ],
+    "value": "0.1 uF to 1 uF",
+    "rating": "ceramic",
+    "why": "optional filter",
+    "page": 19,
+    "candidates": []
+   },
+   {
+    "id": "rfilter2",
+    "role": "input filter resistors",
+    "prefix": "R",
+    "quantity": 2,
+    "required": false,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "max": 10
+      }
+     }
+    },
+    "pins": [
+     "IN+2",
+     "IN-2"
+    ],
+    "value": "10 ohm or less",
+    "rating": "matched",
+    "why": "optional filter for noise near the sampling rate",
+    "page": 19,
+    "candidates": []
+   },
+   {
+    "id": "cfilter2",
+    "role": "input filter capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "IN+2",
+     "IN-2"
+    ],
+    "value": "0.1 uF to 1 uF",
+    "rating": "ceramic",
+    "why": "optional filter",
+    "page": 19,
+    "candidates": []
+   },
+   {
+    "id": "rfilter3",
+    "role": "input filter resistors",
+    "prefix": "R",
+    "quantity": 2,
+    "required": false,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "max": 10
+      }
+     }
+    },
+    "pins": [
+     "IN+3",
+     "IN-3"
+    ],
+    "value": "10 ohm or less",
+    "rating": "matched",
+    "why": "optional filter for noise near the sampling rate",
+    "page": 19,
+    "candidates": []
+   },
+   {
+    "id": "cfilter3",
+    "role": "input filter capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "IN+3",
+     "IN-3"
+    ],
+    "value": "0.1 uF to 1 uF",
+    "rating": "ceramic",
+    "why": "optional filter",
+    "page": 19,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "kelvin",
+    "pins": [
+     "IN+1",
+     "IN-1"
+    ],
+    "text": "Connect IN+1 and IN-1 to the shunt with a Kelvin (four wire) connection so only the shunt resistance is between them.",
+    "page": 39
+   },
+   {
+    "kind": "kelvin",
+    "pins": [
+     "IN+2",
+     "IN-2"
+    ],
+    "text": "Connect IN+2 and IN-2 to the shunt with a Kelvin (four wire) connection so only the shunt resistance is between them.",
+    "page": 39
+   },
+   {
+    "kind": "kelvin",
+    "pins": [
+     "IN+3",
+     "IN-3"
+    ],
+    "text": "Connect IN+3 and IN-3 to the shunt with a Kelvin (four wire) connection so only the shunt resistance is between them.",
+    "page": 39
+   },
+   {
+    "kind": "near",
+    "pins": [
+     "VS",
+     "GND"
+    ],
+    "text": "Place the 100 nF bypass capacitor as close as possible to VS and GND.",
+    "page": 39
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/ina3221.pdf",
+  "revision": "SBOS576C, revised September 2026",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    47,
+    48
+   ],
+   "application": [
+    19,
+    39
+   ],
+   "characteristics": {
+    "supply_voltage_min": 1,
+    "supply_voltage_max": 1,
+    "common_mode_max": 1,
+    "interface": 1,
+    "temperature_min": 1,
+    "temperature_max": 1
+   }
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": [
+  "The exposed pad is numbered 17 as in the land pattern; confirm its net in the datasheet before use."
+ ]
+}

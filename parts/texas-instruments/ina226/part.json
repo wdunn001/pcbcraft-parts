@@ -1,0 +1,220 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "INA226",
+ "description": "Current and power monitor with I2C and alert, bus voltage 0 to 36 V",
+ "category": "sensing-analog",
+ "aliases": [
+  "INA226AIDGSR",
+  "INA226AIDGSRG4",
+  "INA226AIDGST"
+ ],
+ "package": {
+  "name": "VSSOP-10 DGS",
+  "distributor_strings": [
+   "VSSOP-10",
+   "MSOP-10",
+   "DGS0010A"
+  ],
+  "body": {
+   "length": 3.0,
+   "width": 3.0,
+   "height": 1.1
+  },
+  "pitch": 0.5,
+  "pins": 10,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "soic",
+  "length": 3.0,
+  "width": 3.0,
+  "height": 1.1
+ },
+ "class": "ic.current_monitor",
+ "characteristics": {
+  "supply_voltage_min": 2.7,
+  "supply_voltage_max": 5.5,
+  "common_mode_max": 36,
+  "interface": "I2C",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "shunt",
+    "role": "current shunt",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor.shunt"
+    },
+    "pins": [
+     "IN+",
+     "IN-"
+    ],
+    "value": "full scale shunt voltage / maximum load current",
+    "rating": "power above current squared times resistance",
+    "why": "the monitor measures the voltage across it",
+    "page": 31,
+    "candidates": []
+   },
+   {
+    "id": "cbypass",
+    "role": "supply bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VS",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "supply decoupling",
+    "page": 31,
+    "candidates": []
+   },
+   {
+    "id": "rpull",
+    "role": "I2C pull-up resistors",
+    "prefix": "R",
+    "quantity": 2,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "SDA",
+     "SCL"
+    ],
+    "value": "set by bus speed and capacitance",
+    "rating": "1 percent not needed",
+    "why": "one pair per bus; leave out if the bus already has them",
+    "page": 31,
+    "candidates": []
+   },
+   {
+    "id": "rpull_alert",
+    "role": "ALERT pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "ALERT"
+    ],
+    "value": "",
+    "rating": "",
+    "why": "open-drain output needs a pull-up when used",
+    "page": 31,
+    "candidates": []
+   },
+   {
+    "id": "rfilter",
+    "role": "input filter resistors",
+    "prefix": "R",
+    "quantity": 2,
+    "required": false,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "max": 10
+      }
+     }
+    },
+    "pins": [
+     "IN+",
+     "IN-"
+    ],
+    "value": "10 ohm or less",
+    "rating": "matched",
+    "why": "optional filter for noise near the sampling rate",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "cfilter",
+    "role": "input filter capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "IN+",
+     "IN-"
+    ],
+    "value": "0.1 uF to 1 uF",
+    "rating": "ceramic",
+    "why": "optional filter",
+    "page": 14,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "kelvin",
+    "pins": [
+     "IN+",
+     "IN-"
+    ],
+    "text": "Connect IN+ and IN- to the shunt with a Kelvin (four wire) connection so only the shunt resistance is between them.",
+    "page": 31
+   },
+   {
+    "kind": "near",
+    "pins": [
+     "VS",
+     "GND"
+    ],
+    "text": "Place the 100 nF bypass capacitor as close as possible to VS and GND.",
+    "page": 31
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/ina226.pdf",
+  "revision": "SBOS547C, revised August 2026",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    38,
+    39
+   ],
+   "application": [
+    14,
+    31
+   ],
+   "characteristics": {
+    "supply_voltage_min": 1,
+    "supply_voltage_max": 1,
+    "common_mode_max": 1,
+    "interface": 1,
+    "temperature_min": 1,
+    "temperature_max": 1
+   }
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": []
+}
