@@ -17,20 +17,20 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Microchip | MIC5504-3.3YM5 | SOT-23-5 | done |
 | Microchip | MIC5219-3.3YM5 | SOT-23-5 | done |
 | Microchip | MCP1700T-3302E/TT | SOT-23-3 | done |
-| Microchip | MCP1703T-3302E/CB | SOT-23A | wanted |
+| Microchip | MCP1703T-3302E/CB | SOT-23A | blocked: datasheet address not found |
 | Texas Instruments | TPS7A2033PDBV | SOT-23-5 | done |
 | Texas Instruments | TPS73633DBV | SOT-23-5 | done |
-| Torex | XC6206P332MR | SOT-23 | wanted |
-| Torex | XC6220B331MR | SOT-25 | wanted |
-| Holtek | HT7333-A | SOT-89 | wanted |
-| Richtek | RT9013-33GB | SOT-23-5 | wanted |
-| Richtek | RT9080-33GJ5 | TSOT-23-5 | wanted |
+| Torex | XC6206P332MR | SOT-23 | blocked: datasheet could not be fetched from the maker site |
+| Torex | XC6220B331MR | SOT-25 | blocked: datasheet could not be fetched from the maker site |
+| Holtek | HT7333-A | SOT-89 | blocked: datasheet could not be fetched from the maker site |
+| Richtek | RT9013-33GB | SOT-23-5 | blocked: datasheet could not be fetched from the maker site |
+| Richtek | RT9080-33GJ5 | TSOT-23-5 | blocked: datasheet could not be fetched from the maker site |
 | onsemi | NCP1117ST33T3G | SOT-223 | done |
 | STMicroelectronics | LD1117S33TR | SOT-223 | done |
 | STMicroelectronics | LD39050PU33R | DFN-6 | wanted |
 | STMicroelectronics | L7805CV | TO-220 | done |
 | STMicroelectronics | L78L05ACUTR | SOT-89 | done |
-| Texas Instruments | LM337IMP | SOT-223 | wanted |
+| Texas Instruments | LM337IMP | SOT-223 | blocked: the datasheet fetched has no SOT-223 drawing |
 | Analog Devices | LT3045EDD | DFN-10 | blocked: maker site did not answer automated datasheet requests |
 | Analog Devices | LT1763CS8 | SOIC-8 | blocked: maker site did not answer automated datasheet requests |
 | Analog Devices | ADP150AUJZ-3.3 | TSOT-23-5 | blocked: maker site did not answer automated datasheet requests |
@@ -58,7 +58,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Diodes Incorporated | AP63203WU-7 | TSOT-26 | done |
 | Diodes Incorporated | AP63205WU-7 | TSOT-26 | done |
 | Diodes Incorporated | AP62300WU-7 | TSOT-26 | done |
-| Monolithic Power Systems | MP1584EN-LF-Z | SOIC-8E | wanted |
+| Monolithic Power Systems | MP1584EN-LF-Z | SOIC-8E | blocked: datasheet could not be fetched from the maker site |
 | Monolithic Power Systems | MP2307DN | SOIC-8E | wanted |
 | Monolithic Power Systems | MP2315GJ | TSOT-23-8 | wanted |
 | Silergy | SY8089AAAC | SOT-23-5 | wanted |
