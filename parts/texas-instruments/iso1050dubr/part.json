@@ -1,0 +1,170 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "ISO1050DUBR",
+  "description": "Isolated CAN transceiver",
+  "category": "interfaces",
+  "aliases": [],
+  "package": {
+    "name": "SOP-8 gull wing, 2.54 mm pitch",
+    "distributor_strings": [
+      "SOP-8",
+      "8-SOP",
+      "8-SMD, Gull Wing"
+    ],
+    "body": {
+      "length": 9.285,
+      "width": 6.62,
+      "height": 4.85
+    },
+    "pitch": 2.54,
+    "pins": 8,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 9.285,
+    "width": 6.62,
+    "height": 4.85
+  },
+  "class": "ic.interface",
+  "characteristics": {
+    "protocol": "CAN",
+    "isolated": true,
+    "supply_voltage_min": 3.0,
+    "supply_voltage_max": 5.25,
+    "temperature_min": -55,
+    "temperature_max": 105
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_vcc1",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VCC1",
+          "GND1"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "supply bypass, one on each side of the isolation barrier, close to the supply pin",
+        "page": 27,
+        "candidates": []
+      },
+      {
+        "id": "c_vcc2",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VCC2",
+          "GND2"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "supply bypass, one on each side of the isolation barrier, close to the supply pin",
+        "page": 27,
+        "candidates": []
+      },
+      {
+        "id": "r_term",
+        "role": "termination resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "CANH",
+          "CANL"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "bus termination, fitted only at the two ends of the cable",
+        "page": 0,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "near",
+        "pins": [
+          "VCC1",
+          "GND1"
+        ],
+        "text": "Place the bypass capacitor as close to the supply pin as possible.",
+        "page": 27
+      },
+      {
+        "kind": "near",
+        "pins": [
+          "VCC2",
+          "GND2"
+        ],
+        "text": "Place the bypass capacitor as close to the supply pin as possible.",
+        "page": 27
+      },
+      {
+        "kind": "keep_out",
+        "pins": [],
+        "area": [
+          -3.375,
+          -4.643,
+          3.375,
+          4.643
+        ],
+        "text": "Keep planes, traces and vias out of the area between the two pad rows under the isolator.",
+        "page": 28
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/iso1050.pdf",
+    "revision": "SLLS983L \u2013 JUNE 2009 \u2013 REVISED OCTOBER 2023",
+    "pages": {
+      "pinout": [
+        5
+      ],
+      "package": [
+        39,
+        40
+      ],
+      "application": [
+        27,
+        28
+      ],
+      "characteristics": [
+        6,
+        33
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing 4222355.",
+    "Body length and width are the middle of the outline drawing limits; height is the stated maximum.",
+    "Each side of the barrier has its own supply and ground; never connect GND1 to GND2 on an isolated design.",
+    "The logic side accepts 3 V to 5.5 V; the bus side needs 4.75 V to 5.25 V.",
+    "supply_voltage_min is 3.0 V, from datasheet page 6.",
+    "supply_voltage_max is 5.25 V, from datasheet page 6.",
+    "temperature_min is -55 degC, from datasheet page 33.",
+    "temperature_max is 105 degC, from datasheet page 33."
+  ]
+}

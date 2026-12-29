@@ -3,7 +3,7 @@
 USB-UART bridges, USB hubs, CAN, RS-485 and RS-232, Ethernet, level shifters, I2C expanders, ESD arrays and isolators.
 Within each group the most used parts come first. The package of a `wanted` row is the intended variant and is confirmed against the datasheet when the part is derived.
 
-Total 90, done 39, blocked 1, wanted 50.
+Total 90, done 47, blocked 1, wanted 42.
 
 ## USB-UART bridges
 
@@ -128,14 +128,14 @@ Total 90, done 39, blocked 1, wanted 50.
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Texas Instruments | ISO7721DR | SOIC-8 | wanted |
-| Texas Instruments | ISO7741DWR | SOIC-16 | wanted |
-| Texas Instruments | ISO1540DR | SOIC-8 | wanted |
-| Texas Instruments | ISO1050DUBR | SOP-8 | wanted |
-| Texas Instruments | ISO3082DWR | SOIC-16 | wanted |
+| Texas Instruments | ISO7721DR | SOIC-8 | done |
+| Texas Instruments | ISO7741DWR | SOIC-16 | done |
+| Texas Instruments | ISO1540DR | SOIC-8 | done |
+| Texas Instruments | ISO1050DUBR | SOP-8 | done |
+| Texas Instruments | ISO3082DWR | SOIC-16 | done |
 | Analog Devices | ADUM1201ARZ | SOIC-8 | wanted |
 | Analog Devices | ADUM3160BRWZ | SOIC-16 | wanted |
 | Vishay | 6N137 | DIP-8 | wanted |
-| Texas Instruments | ISO1410DWR | SOIC-16 | wanted |
-| Texas Instruments | ISO7720DR | SOIC-8 | wanted |
-| Texas Instruments | ISO7740DWR | SOIC-16 | wanted |
+| Texas Instruments | ISO1410DWR | SOIC-16 | done |
+| Texas Instruments | ISO7720DR | SOIC-8 | done |
+| Texas Instruments | ISO7740DWR | SOIC-16 | done |
