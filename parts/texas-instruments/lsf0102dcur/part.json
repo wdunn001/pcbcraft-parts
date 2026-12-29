@@ -1,0 +1,146 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "LSF0102DCUR",
+  "description": "2 channel bidirectional auto direction voltage translator",
+  "category": "interfaces",
+  "aliases": [],
+  "package": {
+    "name": "VSSOP-8 (DCU)",
+    "distributor_strings": [
+      "VSSOP-8",
+      "US8",
+      "8-VFSOP (0.091\", 2.30mm Width)"
+    ],
+    "body": {
+      "length": 2.0,
+      "width": 2.3,
+      "height": 0.9
+    },
+    "pitch": 0.5,
+    "pins": 8,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 2.0,
+    "width": 2.3,
+    "height": 0.9
+  },
+  "class": "ic.logic",
+  "characteristics": {
+    "function": "level translator",
+    "supply_voltage_max": 5.5,
+    "temperature_min": -40,
+    "temperature_max": 125
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "r_bias",
+        "role": "bias resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "Vref_B",
+          "#VCCB"
+        ],
+        "value": "200 k",
+        "rating": "",
+        "why": "bias resistor to the high side supply; EN ties to Vref_B",
+        "page": 13,
+        "candidates": []
+      },
+      {
+        "id": "c_vrefb",
+        "role": "filter capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "Vref_B",
+          "GND"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "high frequency noise filter on the bias node",
+        "page": 13,
+        "candidates": []
+      },
+      {
+        "id": "r_pullup",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 4,
+        "required": false,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "B1",
+          "#VCCB"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "pull-up required when the driver is open drain; value from the application conditions",
+        "page": 14,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "other",
+        "pins": [
+          "EN",
+          "Vref_B"
+        ],
+        "text": "Tie EN directly to Vref_B.",
+        "page": 10
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/lsf0102.pdf",
+    "revision": "SDLS972B \u2013 APRIL 2023 \u2013 REVISED APRIL 2024",
+    "pages": {
+      "pinout": [
+        3
+      ],
+      "package": [
+        30,
+        31
+      ],
+      "application": [
+        10,
+        13,
+        14,
+        19
+      ],
+      "characteristics": [
+        5,
+        22
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing 4225266.",
+    "Body length and width are the middle of the outline drawing limits; height is the stated maximum.",
+    "supply_voltage_max is 5.5 V, from datasheet page 5.",
+    "temperature_min is -40 degC, from datasheet page 22.",
+    "temperature_max is 125 degC, from datasheet page 22."
+  ]
+}

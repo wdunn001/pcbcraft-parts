@@ -3,7 +3,7 @@
 USB-UART bridges, USB hubs, CAN, RS-485 and RS-232, Ethernet, level shifters, I2C expanders, ESD arrays and isolators.
 Within each group the most used parts come first. The package of a `wanted` row is the intended variant and is confirmed against the datasheet when the part is derived.
 
-Total 90, done 12, blocked 1, wanted 77.
+Total 90, done 23, blocked 1, wanted 66.
 
 ## USB-UART bridges
 
@@ -80,17 +80,17 @@ Total 90, done 12, blocked 1, wanted 77.
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Texas Instruments | TXS0108EPWR | TSSOP-20 | wanted |
-| Texas Instruments | TXB0104PWR | TSSOP-14 | wanted |
-| Texas Instruments | TXS0102DCUR | VSSOP-8 | wanted |
-| Texas Instruments | SN74LVC1T45DBVR | SOT-23-6 | wanted |
-| Texas Instruments | SN74LVC8T245PWR | TSSOP-24 | wanted |
-| Texas Instruments | SN74AHCT125PWR | TSSOP-14 | wanted |
-| Texas Instruments | TXB0108PWR | TSSOP-20 | wanted |
-| Texas Instruments | LSF0102DCUR | VSSOP-8 | wanted |
-| Texas Instruments | PCA9306DCUR | VSSOP-8 | wanted |
-| Texas Instruments | TXU0104PWR | TSSOP-14 | wanted |
-| Texas Instruments | SN74LVC245APWR | TSSOP-20 | wanted |
+| Texas Instruments | TXS0108EPWR | TSSOP-20 | done |
+| Texas Instruments | TXB0104PWR | TSSOP-14 | done |
+| Texas Instruments | TXS0102DCUR | VSSOP-8 | done |
+| Texas Instruments | SN74LVC1T45DBVR | SOT-23-6 | done |
+| Texas Instruments | SN74LVC8T245PWR | TSSOP-24 | done |
+| Texas Instruments | SN74AHCT125PWR | TSSOP-14 | done |
+| Texas Instruments | TXB0108PWR | TSSOP-20 | done |
+| Texas Instruments | LSF0102DCUR | VSSOP-8 | done |
+| Texas Instruments | PCA9306DCUR | VSSOP-8 | done |
+| Texas Instruments | TXU0104PWR | TSSOP-14 | done |
+| Texas Instruments | SN74LVC245APWR | TSSOP-20 | done |
 
 ## I2C expanders, muxes and buffers
 
