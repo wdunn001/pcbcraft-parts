@@ -1,0 +1,243 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "TPS62130RGT",
+ "description": "Synchronous step-down regulator, 3 to 17 V in, 3 A, adjustable output, soft start and power good",
+ "category": "power",
+ "aliases": [
+  "TPS62130RGTR",
+  "TPS62130RGTRG4",
+  "TPS62130RGTT"
+ ],
+ "package": {
+  "name": "VQFN-16 RGT",
+  "distributor_strings": [
+   "VQFN-16",
+   "QFN-16",
+   "QFN16 3x3",
+   "RGT0016C"
+  ],
+  "body": {
+   "length": 3.0,
+   "width": 3.0,
+   "height": 1.0
+  },
+  "pitch": 0.5,
+  "pins": 17,
+  "exposed_pad": true
+ },
+ "model_3d": {
+  "type": "qfn",
+  "length": 3.0,
+  "width": 3.0,
+  "height": 1.0
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 3,
+  "supply_voltage_max": 17,
+  "current_out_max": 3,
+  "topology": "buck",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "inductor",
+    "role": "output filter inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "SW",
+     "#vout"
+    ],
+    "value": "2.2 uH, 1 uH minimum",
+    "rating": "saturation above the peak current",
+    "why": "output filter",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "PVIN",
+     "PGND"
+    ],
+    "value": "10 uF, 25 V",
+    "rating": "ceramic",
+    "why": "input decoupling",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "cin_avin",
+    "role": "analog supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "AVIN",
+     "AGND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "decouples the analog supply",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2.2e-05
+      }
+     }
+    },
+    "pins": [
+     "#vout",
+     "PGND"
+    ],
+    "value": "22 uF, 6.3 V",
+    "rating": "ceramic",
+    "why": "output filter",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "css",
+    "role": "soft start capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "SS/TR",
+     "AGND"
+    ],
+    "value": "3.3 nF",
+    "rating": "ceramic",
+    "why": "sets the output rise time",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "r_top",
+    "role": "feedback top resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "#vout",
+     "FB"
+    ],
+    "value": "set by the output voltage",
+    "rating": "1 percent",
+    "why": "sets the output",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "r_bottom",
+    "role": "feedback bottom resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "FB",
+     "AGND"
+    ],
+    "value": "set by the output voltage",
+    "rating": "1 percent",
+    "why": "lower half of the divider",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "r_pg",
+    "role": "power good pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "PG",
+     "#vout"
+    ],
+    "value": "100 k",
+    "rating": "1 percent",
+    "why": "open drain power good output",
+    "page": 13,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps62130.pdf",
+  "revision": "SLVSAG7F, revised November 2021",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    40,
+    41
+   ],
+   "application": [
+    13
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The reference design ties FSW and DEF to ground.",
+  "VOS connects to the output voltage next to the inductor.",
+  "Connect the thermal pad to ground.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 4, supply_voltage_max 4, current_out_max 1, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}

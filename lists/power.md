@@ -46,7 +46,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Texas Instruments | TPS54202DDC | SOT-23-6 | done |
 | Texas Instruments | TPS54302DDC | SOT-23-6 | done |
 | Texas Instruments | TPS5430DDA | HSOIC-8 | done |
-| Texas Instruments | TPS62130RGT | VQFN-16 | wanted |
+| Texas Instruments | TPS62130RGT | VQFN-16 | done |
 | Texas Instruments | TLV62569DBV | SOT-23-5 | done |
 | Texas Instruments | LMR33630ADDA | HSOIC-8 | done |
 | Texas Instruments | LMR14020SDDA | HSOIC-8 | done |
@@ -95,8 +95,8 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Microchip | MCP73831T-2ACI/OT | SOT-23-5 | done |
 | Microchip | MCP73871-2CCI/ML | QFN-20 | wanted |
 | NanJing Top Power | TP4056 | SOP-8 with pad | wanted |
-| Texas Instruments | BQ24074RGT | VQFN-16 | wanted |
-| Texas Instruments | BQ24075RGT | VQFN-16 | wanted |
+| Texas Instruments | BQ24074RGT | VQFN-16 | done |
+| Texas Instruments | BQ24075RGT | VQFN-16 | done |
 | Texas Instruments | BQ24195RGE | VQFN-24 | wanted |
 | Texas Instruments | BQ25895RTW | WQFN-24 | wanted |
 | Analog Devices | LTC4054ES5-4.2 | TSOT-23-5 | blocked: maker site did not answer automated datasheet requests |

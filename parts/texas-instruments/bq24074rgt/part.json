@@ -1,0 +1,300 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "BQ24074RGT",
+ "description": "Single cell Li-ion charger with power path, 1.5 A, adjustable termination current",
+ "category": "power",
+ "aliases": [
+  "BQ24074RGTR",
+  "BQ24074RGTRG4",
+  "BQ24074RGTT"
+ ],
+ "package": {
+  "name": "VQFN-16 RGT",
+  "distributor_strings": [
+   "VQFN-16",
+   "QFN-16",
+   "QFN16 3x3",
+   "RGT0016C"
+  ],
+  "body": {
+   "length": 3.0,
+   "width": 3.0,
+   "height": 1.0
+  },
+  "pitch": 0.5,
+  "pins": 17,
+  "exposed_pad": true
+ },
+ "model_3d": {
+  "type": "qfn",
+  "length": 3.0,
+  "width": 3.0,
+  "height": 1.0
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 4.35,
+  "current_out_max": 1.5,
+  "topology": "charger",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "IN",
+     "VSS"
+    ],
+    "value": "1 to 10 uF",
+    "rating": "ceramic",
+    "why": "input decoupling",
+    "page": 8,
+    "candidates": []
+   },
+   {
+    "id": "cbat",
+    "role": "battery pin capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 4.7e-06,
+       "max": 4.7e-05
+      }
+     }
+    },
+    "pins": [
+     "BAT",
+     "VSS"
+    ],
+    "value": "4.7 to 47 uF",
+    "rating": "ceramic",
+    "why": "battery pin bypass",
+    "page": 8,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 4.7e-06
+      }
+     }
+    },
+    "pins": [
+     "OUT",
+     "VSS"
+    ],
+    "value": "4.7 to 47 uF",
+    "rating": "ceramic",
+    "why": "system output bypass",
+    "page": 8,
+    "candidates": []
+   },
+   {
+    "id": "r_ilim",
+    "role": "input current limit resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 1100,
+       "max": 8000
+      }
+     }
+    },
+    "pins": [
+     "ILIM",
+     "VSS"
+    ],
+    "value": "1100 ohm to 8 k",
+    "rating": "1 percent",
+    "why": "sets the input current limit",
+    "page": 8,
+    "candidates": []
+   },
+   {
+    "id": "r_iset",
+    "role": "charge current resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 590,
+       "max": 8900
+      }
+     }
+    },
+    "pins": [
+     "ISET",
+     "VSS"
+    ],
+    "value": "590 ohm to 8.9 k",
+    "rating": "1 percent",
+    "why": "sets the fast charge current",
+    "page": 8,
+    "candidates": []
+   },
+   {
+    "id": "r_ts",
+    "role": "battery thermistor or fixed resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 10000,
+       "max": 10000
+      }
+     }
+    },
+    "pins": [
+     "TS",
+     "VSS"
+    ],
+    "value": "10 k NTC in the pack, or 10 k fixed",
+    "rating": "any",
+    "why": "keeps the temperature sense pin valid",
+    "page": 9,
+    "candidates": []
+   },
+   {
+    "id": "r_tmr",
+    "role": "safety timer resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "TMR",
+     "VSS"
+    ],
+    "value": "18 k to 72 k",
+    "rating": "any",
+    "why": "programs the safety timers; open for the default",
+    "page": 9,
+    "candidates": []
+   },
+   {
+    "id": "r_chg",
+    "role": "charge status pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "CHG",
+     "#vio"
+    ],
+    "value": "1 k to 100 k",
+    "rating": "any",
+    "why": "open drain status",
+    "page": 8,
+    "candidates": []
+   },
+   {
+    "id": "r_pg",
+    "role": "power good pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "PGOOD",
+     "#vio"
+    ],
+    "value": "1 k to 100 k",
+    "rating": "any",
+    "why": "open drain status",
+    "page": 8,
+    "candidates": []
+   },
+   {
+    "id": "r_iterm",
+    "role": "termination current resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "ITERM",
+     "VSS"
+    ],
+    "value": "0 to 15 k",
+    "rating": "any",
+    "why": "sets the termination current; open for 10 percent",
+    "page": 8,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/bq24074.pdf",
+  "revision": "SLUS810N, revised October 2021",
+  "pages": {
+   "pinout": [
+    8,
+    9
+   ],
+   "package": [
+    52,
+    53
+   ],
+   "application": [
+    38
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "CE, EN1 and EN2 must be driven or tied, as EN1 and EN2 set the input current mode.",
+  "Connect the thermal pad to ground.",
+  "The input tolerates 26 V but operation stops above the input overvoltage threshold.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 10, current_out_max 1, topology 1, temperature_min 10, temperature_max 10."
+ ]
+}
