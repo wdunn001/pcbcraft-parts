@@ -126,8 +126,8 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| STMicroelectronics | STUSB4500QTR | QFN-24 | wanted |
-| onsemi | FUSB302BMPX | WQFN-14 | wanted |
+| STMicroelectronics | STUSB4500QTR | QFN-24 | done |
+| onsemi | FUSB302BMPX | WQFN-14 | done |
 | Infineon | CYPD3177-24LQXQ | QFN-24 | wanted |
 | Hynetek | HUSB238_002DD | DFN-10 | wanted |
 | WCH | CH224K | ESSOP-10 | wanted |

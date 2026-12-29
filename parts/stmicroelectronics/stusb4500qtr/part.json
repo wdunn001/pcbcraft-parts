@@ -1,0 +1,311 @@
+{
+ "manufacturer": "STMicroelectronics",
+ "part_number": "STUSB4500QTR",
+ "description": "Stand alone USB Power Delivery sink controller, QFN-24",
+ "category": "power",
+ "aliases": [],
+ "package": {
+  "name": "QFN-24 4x4",
+  "distributor_strings": [
+   "QFN-24",
+   "QFN24",
+   "QFN-24-EP 4x4"
+  ],
+  "body": {
+   "length": 4.0,
+   "width": 4.0,
+   "height": 0.9
+  },
+  "pitch": 0.5,
+  "pins": 25,
+  "exposed_pad": true
+ },
+ "model_3d": {
+  "type": "qfn",
+  "length": 4.0,
+  "width": 4.0,
+  "height": 0.9
+ },
+ "class": "ic",
+ "characteristics": {
+  "supply_voltage_min": 4.1,
+  "supply_voltage_max": 22,
+  "temperature_min": -40,
+  "temperature_max": 105
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "c_vdd",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "VDD",
+     "GND"
+    ],
+    "value": "1 uF",
+    "rating": "rated above the highest VBUS voltage",
+    "why": "supply decoupling",
+    "page": 26,
+    "candidates": []
+   },
+   {
+    "id": "c_1v2",
+    "role": "1.2 V regulator capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "VREG_1V2",
+     "GND"
+    ],
+    "value": "1 uF",
+    "rating": "ceramic",
+    "why": "internal regulator decoupling",
+    "page": 4,
+    "candidates": []
+   },
+   {
+    "id": "c_2v7",
+    "role": "2.7 V regulator capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "VREG_2V7",
+     "GND"
+    ],
+    "value": "1 uF",
+    "rating": "ceramic",
+    "why": "internal regulator decoupling",
+    "page": 4,
+    "candidates": []
+   },
+   {
+    "id": "r_vbus",
+    "role": "VBUS sense resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 1000,
+       "max": 1000
+      }
+     }
+    },
+    "pins": [
+     "VBUS_VS_DISCH",
+     "#vbus"
+    ],
+    "value": "1 k",
+    "rating": "any",
+    "why": "VBUS monitoring and discharge path",
+    "page": 26,
+    "candidates": []
+   },
+   {
+    "id": "r_addr0",
+    "role": "address resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "ADDR0",
+     "GND"
+    ],
+    "value": "100 k",
+    "rating": "any",
+    "why": "selects the I2C address",
+    "page": 26,
+    "candidates": []
+   },
+   {
+    "id": "r_addr1",
+    "role": "address resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "ADDR1",
+     "GND"
+    ],
+    "value": "100 k",
+    "rating": "any",
+    "why": "selects the I2C address",
+    "page": 26,
+    "candidates": []
+   },
+   {
+    "id": "r_reset",
+    "role": "reset pull-down resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "RESET",
+     "GND"
+    ],
+    "value": "10 k",
+    "rating": "any",
+    "why": "keeps reset low",
+    "page": 26,
+    "candidates": []
+   },
+   {
+    "id": "sw",
+    "role": "VBUS power path switches",
+    "prefix": "Q",
+    "quantity": 2,
+    "required": false,
+    "requirement": {
+     "class": "transistor.mosfet",
+     "limits": {
+      "polarity": {
+       "values": [
+        "p"
+       ]
+      }
+     }
+    },
+    "pins": [
+     "VBUS_EN_SNK",
+     "#vbus",
+     "#vsink"
+    ],
+    "value": "STL6P3LLH6, two back to back",
+    "rating": "p channel, above 20 V",
+    "why": "switches the sink power path",
+    "page": 26,
+    "candidates": []
+   },
+   {
+    "id": "r_gate",
+    "role": "switch gate resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "VBUS_EN_SNK",
+     "#gate"
+    ],
+    "value": "22 k",
+    "rating": "any",
+    "why": "drives the switch gates",
+    "page": 26,
+    "candidates": []
+   },
+   {
+    "id": "r_gs",
+    "role": "switch gate to source resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "#gate",
+     "#source"
+    ],
+    "value": "100 k",
+    "rating": "any",
+    "why": "holds the switches off",
+    "page": 26,
+    "candidates": []
+   },
+   {
+    "id": "d_cc",
+    "role": "CC line protection",
+    "prefix": "D",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "diode"
+    },
+    "pins": [
+     "CC1",
+     "CC2",
+     "GND"
+    ],
+    "value": "ESDA25W",
+    "rating": "dual ESD array",
+    "why": "protects the CC lines",
+    "page": 26,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "other",
+    "pins": [
+     "CC1DB",
+     "CC1"
+    ],
+    "text": "Connect CC1DB to CC1 and CC2DB to CC2 for dead battery operation; otherwise connect both to ground.",
+    "page": 5
+   },
+   {
+    "kind": "other",
+    "pins": [
+     "VSYS",
+     "GND"
+    ],
+    "text": "Connect VSYS to ground when the device is powered from VBUS only.",
+    "page": 23
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.st.com/resource/en/datasheet/stusb4500.pdf",
+  "revision": "DS12499 Rev 8",
+  "pages": {
+   "pinout": [
+    4
+   ],
+   "package": [
+    32
+   ],
+   "application": [
+    25,
+    26
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "A_B_SIDE, ATTACH, ALERT, POWER_OK and GPIO are open drain and need pull-ups where used.",
+  "The datasheet states the applications section is not part of the product specification.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 1, supply_voltage_max 1, temperature_min 28, temperature_max 28."
+ ]
+}

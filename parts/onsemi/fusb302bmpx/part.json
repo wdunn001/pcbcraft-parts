@@ -1,0 +1,251 @@
+{
+ "manufacturer": "onsemi",
+ "part_number": "FUSB302BMPX",
+ "description": "Programmable USB Type-C controller with USB Power Delivery, I2C",
+ "category": "power",
+ "aliases": [],
+ "package": {
+  "name": "WQFN-14 2.5x2.5",
+  "distributor_strings": [
+   "MLP-14",
+   "WQFN-14",
+   "WQFN14",
+   "510BR"
+  ],
+  "body": {
+   "length": 2.5,
+   "width": 2.5,
+   "height": 0.75
+  },
+  "pitch": 0.5,
+  "pins": 15,
+  "exposed_pad": true
+ },
+ "model_3d": {
+  "type": "qfn",
+  "length": 2.5,
+  "width": 2.5,
+  "height": 0.75
+ },
+ "class": "ic",
+ "characteristics": {
+  "supply_voltage_min": 2.7,
+  "supply_voltage_max": 5.5,
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "c_vdd1",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "VDD",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "supply decoupling",
+    "page": 30,
+    "candidates": []
+   },
+   {
+    "id": "c_vdd2",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "VDD",
+     "GND"
+    ],
+    "value": "1 uF",
+    "rating": "ceramic",
+    "why": "supply decoupling",
+    "page": 30,
+    "candidates": []
+   },
+   {
+    "id": "c_recv",
+    "role": "CC receiver capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2e-10,
+       "max": 6e-10
+      }
+     }
+    },
+    "pins": [
+     "CC1",
+     "GND"
+    ],
+    "value": "200 to 600 pF",
+    "rating": "ceramic",
+    "why": "one of two, on each CC line",
+    "page": 30,
+    "candidates": []
+   },
+   {
+    "id": "c_recv2",
+    "role": "CC receiver capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2e-10,
+       "max": 6e-10
+      }
+     }
+    },
+    "pins": [
+     "CC2",
+     "GND"
+    ],
+    "value": "200 to 600 pF",
+    "rating": "ceramic",
+    "why": "one of two, on each CC line",
+    "page": 30,
+    "candidates": []
+   },
+   {
+    "id": "r_scl",
+    "role": "I2C pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "SCL",
+     "#vpu"
+    ],
+    "value": "4.7 k",
+    "rating": "any",
+    "why": "bus pull-up",
+    "page": 30,
+    "candidates": []
+   },
+   {
+    "id": "r_sda",
+    "role": "I2C pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "SDA",
+     "#vpu"
+    ],
+    "value": "4.7 k",
+    "rating": "any",
+    "why": "bus pull-up",
+    "page": 30,
+    "candidates": []
+   },
+   {
+    "id": "r_int",
+    "role": "interrupt pull-up resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "INT_N",
+     "#vpu"
+    ],
+    "value": "4.7 k, 1 k minimum",
+    "rating": "any",
+    "why": "open drain interrupt",
+    "page": 30,
+    "candidates": []
+   },
+   {
+    "id": "c_vconn",
+    "role": "VCONN capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "VCONN",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "VCONN decoupling when VCONN is sourced",
+    "page": 30,
+    "candidates": []
+   },
+   {
+    "id": "c_bulk",
+    "role": "VCONN source bulk capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "VCONN",
+     "GND"
+    ],
+    "value": "10 to 220 uF",
+    "rating": "any",
+    "why": "bulk supply when VCONN is sourced",
+    "page": 30,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.onsemi.com/pdf/datasheet/fusb302b-d.pdf",
+  "revision": "FUSB302B data sheet",
+  "pages": {
+   "pinout": [
+    5
+   ],
+   "package": [
+    31
+   ],
+   "application": [
+    30
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The thermal pad connects to ground.",
+  "The land pattern is described as an existing industry pattern.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 13, supply_voltage_max 13, temperature_min 13, temperature_max 13."
+ ]
+}
