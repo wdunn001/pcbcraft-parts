@@ -1,0 +1,400 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "DP83848CVV",
+  "description": "10/100 Ethernet transceiver with MII and RMII",
+  "category": "interfaces",
+  "aliases": [
+    "DP83848CVV/NOPB",
+    "DP83848CVVX/NOPB"
+  ],
+  "package": {
+    "name": "LQFP-48 7 x 7 mm",
+    "distributor_strings": [
+      "LQFP-48",
+      "48-LQFP (7x7)"
+    ],
+    "body": {
+      "length": 7.0,
+      "width": 7.0,
+      "height": 1.6
+    },
+    "pitch": 0.5,
+    "pins": 48,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "qfp",
+    "length": 7.0,
+    "width": 7.0,
+    "height": 1.6
+  },
+  "class": "ic.interface",
+  "characteristics": {
+    "protocol": "Ethernet MII RMII SNI",
+    "isolated": false,
+    "supply_voltage_min": 3.0,
+    "supply_voltage_max": 3.6,
+    "temperature_min": 0,
+    "temperature_max": 70
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "r_bias",
+        "role": "bias resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "RBIAS",
+          "AGND"
+        ],
+        "value": "4.87 k",
+        "rating": "1 percent",
+        "why": "bias resistor",
+        "page": 10,
+        "candidates": []
+      },
+      {
+        "id": "c_pfb_bulk",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "PFBOUT",
+          "AGND"
+        ],
+        "value": "10 uF",
+        "rating": "",
+        "why": "regulator output, tantalum preferred, close to the pin",
+        "page": 10,
+        "candidates": []
+      },
+      {
+        "id": "c_pfb",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "PFBOUT",
+          "AGND"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "regulator output",
+        "page": 10,
+        "candidates": []
+      },
+      {
+        "id": "c_pfbin1",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "PFBIN1",
+          "AGND"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "close to the pin",
+        "page": 10,
+        "candidates": []
+      },
+      {
+        "id": "c_pfbin2",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "PFBIN2",
+          "DGND"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "close to the pin",
+        "page": 10,
+        "candidates": []
+      },
+      {
+        "id": "r_rsv20",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "RESERVED_20",
+          "AVDD33"
+        ],
+        "value": "2.2 k",
+        "rating": "",
+        "why": "pull-up on reserved pin 20",
+        "page": 10,
+        "candidates": []
+      },
+      {
+        "id": "r_rsv21",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "RESERVED_21",
+          "AVDD33"
+        ],
+        "value": "2.2 k",
+        "rating": "",
+        "why": "pull-up on reserved pin 21",
+        "page": 10,
+        "candidates": []
+      },
+      {
+        "id": "r_mdio",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "MDIO",
+          "IOVDD33"
+        ],
+        "value": "1.5 k",
+        "rating": "",
+        "why": "management data pull-up",
+        "page": 6,
+        "candidates": []
+      },
+      {
+        "id": "r_tdp",
+        "role": "termination resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "TD+",
+          "AVDD33"
+        ],
+        "value": "49.9",
+        "rating": "1 percent",
+        "why": "line termination",
+        "page": 69,
+        "candidates": []
+      },
+      {
+        "id": "r_tdm",
+        "role": "termination resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "TD-",
+          "AVDD33"
+        ],
+        "value": "49.9",
+        "rating": "1 percent",
+        "why": "line termination",
+        "page": 69,
+        "candidates": []
+      },
+      {
+        "id": "r_rdp",
+        "role": "termination resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "RD+",
+          "AVDD33"
+        ],
+        "value": "49.9",
+        "rating": "1 percent",
+        "why": "line termination",
+        "page": 69,
+        "candidates": []
+      },
+      {
+        "id": "r_rdm",
+        "role": "termination resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "RD-",
+          "AVDD33"
+        ],
+        "value": "49.9",
+        "rating": "1 percent",
+        "why": "line termination",
+        "page": 69,
+        "candidates": []
+      },
+      {
+        "id": "y1",
+        "role": "crystal",
+        "prefix": "Y",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "crystal",
+          "limits": {
+            "frequency": {
+              "min": 25000000,
+              "max": 25000000
+            }
+          }
+        },
+        "pins": [
+          "X1",
+          "X2"
+        ],
+        "value": "25 MHz",
+        "rating": "",
+        "why": "reference crystal; a CMOS oscillator on X1 may be used instead",
+        "page": 7,
+        "candidates": []
+      },
+      {
+        "id": "c_avdd",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "AVDD33",
+          "AGND"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "analog supply decoupling; value not read",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "c_iovdd",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "IOVDD33",
+          "IOGND"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "I/O supply decoupling; value not read",
+        "page": 0,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "other",
+        "pins": [
+          "PFBOUT",
+          "PFBIN1",
+          "PFBIN2"
+        ],
+        "text": "Feed PFBIN1 and PFBIN2 only from PFBOUT.",
+        "page": 10
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/dp83848c.pdf",
+    "revision": "SNLS266E \u2013 MAY 2007 \u2013 REVISED MARCH 2015",
+    "pages": {
+      "pinout": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "package": [
+        88,
+        89
+      ],
+      "application": [
+        10,
+        69,
+        70
+      ],
+      "characteristics": [
+        4,
+        11
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing 4215159.",
+    "Body length and width are the outline drawing nominal or mid values; height is the stated maximum.",
+    "The pin table is shared with the other variants of the family; the 48 lead PT package has no centre pad.",
+    "supply_voltage_min is 3.0 V, from datasheet page 11.",
+    "supply_voltage_max is 3.6 V, from datasheet page 11.",
+    "temperature_min is 0 degC, from datasheet page 4.",
+    "temperature_max is 70 degC, from datasheet page 4."
+  ]
+}

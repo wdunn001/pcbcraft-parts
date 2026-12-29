@@ -1,0 +1,304 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "DP83825I",
+  "description": "Low power 10/100 Ethernet transceiver with RMII",
+  "category": "interfaces",
+  "aliases": [
+    "DP83825IRMQR",
+    "DP83825IRMQT"
+  ],
+  "package": {
+    "name": "WQFN-24 3 x 3 mm with exposed pad",
+    "distributor_strings": [
+      "WQFN-24",
+      "24-WFQFN Exposed Pad",
+      "24-WQFN (3x3)"
+    ],
+    "body": {
+      "length": 3.0,
+      "width": 3.0,
+      "height": 0.8
+    },
+    "pitch": 0.5,
+    "pins": 25,
+    "exposed_pad": true
+  },
+  "model_3d": {
+    "type": "qfn",
+    "length": 3.0,
+    "width": 3.0,
+    "height": 0.8
+  },
+  "class": "ic.interface",
+  "characteristics": {
+    "protocol": "Ethernet RMII",
+    "isolated": false,
+    "supply_voltage_min": 3.0,
+    "supply_voltage_max": 3.6,
+    "temperature_min": -40,
+    "temperature_max": 85
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_a_a",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VDDA3V3",
+          "GND"
+        ],
+        "value": "10 nF",
+        "rating": "",
+        "why": "supply decoupling",
+        "page": 86,
+        "candidates": []
+      },
+      {
+        "id": "c_b_a",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VDDA3V3",
+          "GND"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "supply decoupling",
+        "page": 86,
+        "candidates": []
+      },
+      {
+        "id": "c_c_a",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VDDA3V3",
+          "GND"
+        ],
+        "value": "1 uF",
+        "rating": "",
+        "why": "supply decoupling",
+        "page": 86,
+        "candidates": []
+      },
+      {
+        "id": "c_d_a",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VDDA3V3",
+          "GND"
+        ],
+        "value": "10 uF",
+        "rating": "",
+        "why": "supply bulk",
+        "page": 86,
+        "candidates": []
+      },
+      {
+        "id": "c_a_io",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VDDIO",
+          "GND"
+        ],
+        "value": "10 nF",
+        "rating": "",
+        "why": "supply decoupling",
+        "page": 86,
+        "candidates": []
+      },
+      {
+        "id": "c_b_io",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VDDIO",
+          "GND"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "supply decoupling",
+        "page": 86,
+        "candidates": []
+      },
+      {
+        "id": "c_c_io",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VDDIO",
+          "GND"
+        ],
+        "value": "1 uF",
+        "rating": "",
+        "why": "supply decoupling",
+        "page": 86,
+        "candidates": []
+      },
+      {
+        "id": "c_d_io",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VDDIO",
+          "GND"
+        ],
+        "value": "10 uF",
+        "rating": "",
+        "why": "supply bulk",
+        "page": 86,
+        "candidates": []
+      },
+      {
+        "id": "r_bias",
+        "role": "bias resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "RBIAS",
+          "GND"
+        ],
+        "value": "6.49 k",
+        "rating": "1 percent",
+        "why": "bias resistor",
+        "page": 4,
+        "candidates": []
+      },
+      {
+        "id": "y1",
+        "role": "crystal",
+        "prefix": "Y",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "crystal",
+          "limits": {
+            "frequency": {
+              "min": 25000000,
+              "max": 25000000
+            }
+          }
+        },
+        "pins": [
+          "XI/50MHzIn",
+          "XO"
+        ],
+        "value": "25 MHz",
+        "rating": "",
+        "why": "reference crystal, 50 ppm, in RMII leader mode",
+        "page": 4,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "other",
+        "pins": [
+          "GND"
+        ],
+        "text": "Connect the exposed pad and the ground pins to ground.",
+        "page": 3
+      },
+      {
+        "kind": "other",
+        "pins": [
+          "VDDA3V3",
+          "RST_N"
+        ],
+        "text": "If supply sequencing is not possible, drive an external reset on RST_N after both rails have ramped.",
+        "page": 86
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/dp83825i.pdf",
+    "revision": "SNLS638C \u2013 DECEMBER 2018 \u2013 REVISED APRIL 2026",
+    "pages": {
+      "pinout": [
+        3,
+        4
+      ],
+      "package": [
+        96,
+        97
+      ],
+      "application": [
+        86
+      ],
+      "characteristics": [
+        5
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing 4221088.",
+    "Body length and width are the outline drawing nominal or mid values; height is the stated maximum.",
+    "A ferrite bead in each supply feed is optional for emissions.",
+    "Pin 25 is the exposed die attach pad.",
+    "supply_voltage_min is 3.0 V, from datasheet page 5.",
+    "supply_voltage_max is 3.6 V, from datasheet page 5.",
+    "temperature_min is -40 degC, from datasheet page 5.",
+    "temperature_max is 85 degC, from datasheet page 5."
+  ]
+}
