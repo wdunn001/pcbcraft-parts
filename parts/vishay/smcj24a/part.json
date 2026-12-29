@@ -1,0 +1,64 @@
+{
+  "manufacturer": "Vishay",
+  "part_number": "SMCJ24A",
+  "description": "Unidirectional TVS diode, 24 V stand-off, 1500 W, SMC",
+  "category": "discrete",
+  "aliases": [],
+  "package": {
+    "name": "SMC",
+    "distributor_strings": [
+      "SMC",
+      "DO-214AB"
+    ],
+    "body": {
+      "length": 6.85,
+      "width": 5.9,
+      "height": 2.3
+    },
+    "pitch": 0,
+    "pins": 2,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "module",
+    "length": 6.85,
+    "width": 5.9,
+    "height": 2.3
+  },
+  "class": "diode",
+  "characteristics": {
+    "voltage_reverse_max": 24,
+    "temperature_min": -55,
+    "temperature_max": 150
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.vishay.com/docs/88394/smcj.pdf",
+    "revision": "09-Jan-2024, document 88394",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        5
+      ],
+      "characteristics": [
+        1,
+        2
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "Pin 1 is the cathode (banded end).",
+    "voltage_reverse_max is the stand-off voltage.",
+    "Pad length is taken from the overall width (REF) and the maximum gap of the mounting pad layout."
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "manufacturer": "Vishay",
+  "part_number": "SMBJ5.0A",
+  "description": "Unidirectional TVS diode, 5 V stand-off, 600 W, SMB",
+  "category": "discrete",
+  "aliases": [],
+  "package": {
+    "name": "SMB",
+    "distributor_strings": [
+      "SMB",
+      "DO-214AA"
+    ],
+    "body": {
+      "length": 4.32,
+      "width": 3.62,
+      "height": 2.3
+    },
+    "pitch": 0,
+    "pins": 2,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "module",
+    "length": 4.32,
+    "width": 3.62,
+    "height": 2.3
+  },
+  "class": "diode",
+  "characteristics": {
+    "voltage_reverse_max": 5,
+    "temperature_min": -55,
+    "temperature_max": 150
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.vishay.com/docs/88392/smbj.pdf",
+    "revision": "09-Jan-2024, document 88392",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        5
+      ],
+      "characteristics": [
+        1,
+        2
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "Pin 1 is the cathode (banded end).",
+    "voltage_reverse_max is the stand-off voltage.",
+    "Pad length is taken from the overall width (REF) and the maximum gap of the mounting pad layout."
+  ]
+}

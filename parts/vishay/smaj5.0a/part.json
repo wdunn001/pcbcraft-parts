@@ -1,0 +1,64 @@
+{
+  "manufacturer": "Vishay",
+  "part_number": "SMAJ5.0A",
+  "description": "Unidirectional TVS diode, 5 V stand-off, 400 W, SMA",
+  "category": "discrete",
+  "aliases": [],
+  "package": {
+    "name": "SMA",
+    "distributor_strings": [
+      "SMA",
+      "DO-214AC"
+    ],
+    "body": {
+      "length": 4.25,
+      "width": 2.65,
+      "height": 2.1
+    },
+    "pitch": 0,
+    "pins": 2,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "module",
+    "length": 4.25,
+    "width": 2.65,
+    "height": 2.1
+  },
+  "class": "diode",
+  "characteristics": {
+    "voltage_reverse_max": 5,
+    "temperature_min": -55,
+    "temperature_max": 150
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.vishay.com/docs/88390/smaj50a.pdf",
+    "revision": "09-Jan-2024, document 88390",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        5
+      ],
+      "characteristics": [
+        1,
+        2
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "Pin 1 is the cathode (banded end).",
+    "voltage_reverse_max is the stand-off voltage.",
+    "Pad length is taken from the overall width (REF) and the maximum gap of the mounting pad layout."
+  ]
+}

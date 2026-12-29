@@ -71,11 +71,16 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| littelfuse | SMBJ5.0A | SMB | wanted |
-| littelfuse | SMBJ24A | SMB | wanted |
-| littelfuse | SMAJ5.0A | SMA | wanted |
-| littelfuse | SMAJ12A | SMA | wanted |
-| littelfuse | SMCJ24A | SMC | wanted |
+| littelfuse | SMBJ5.0A | SMB | blocked: datasheet download failed; the Vishay SMBJ5.0A is listed instead |
+| vishay | SMBJ5.0A | SMB | done |
+| littelfuse | SMBJ24A | SMB | blocked: datasheet download failed; the Vishay SMBJ24A is listed instead |
+| vishay | SMBJ24A | SMB | done |
+| littelfuse | SMAJ5.0A | SMA | blocked: datasheet download failed; the Vishay SMAJ5.0A is listed instead |
+| vishay | SMAJ5.0A | SMA | done |
+| littelfuse | SMAJ12A | SMA | blocked: datasheet download failed; the Vishay SMAJ12A is listed instead |
+| vishay | SMAJ12A | SMA | done |
+| littelfuse | SMCJ24A | SMC | blocked: datasheet download failed; the Vishay SMCJ24A is listed instead |
+| vishay | SMCJ24A | SMC | done |
 | st | USBLC6-2SC6 | SOT-23-6 | done |
 | ti | TPD2E001 | SOT-5X3 | blocked: already derived under the interfaces list |
 | ti | TPD4E05U06 | USON-10 | blocked: already derived under the power and interfaces lists |
@@ -194,5 +199,5 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | infineon | FM24CL64B | SOIC-8 | done |
 | infineon | FM24CL16B | SOIC-8 | done |
 | infineon | FM25V10 | SOIC-8 | wanted |
-| infineon | FM25CL64B | SOIC-8 | wanted |
+| infineon | FM25CL64B | SOIC-8 | done |
 | ramxeed | MB85RC256V | SOIC-8 | wanted |
