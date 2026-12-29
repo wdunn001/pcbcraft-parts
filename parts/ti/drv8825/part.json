@@ -1,0 +1,293 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "DRV8825",
+  "description": "Stepper motor driver with 1/32 step indexer, 8.2 V to 45 V, 2.5 A",
+  "category": "driver",
+  "aliases": [
+    "DRV8825PWPR",
+    "DRV8825PWP"
+  ],
+  "package": {
+    "name": "HTSSOP-28 PWP",
+    "distributor_strings": [
+      "HTSSOP-28",
+      "28-HTSSOP",
+      "28-PowerTSSOP (0.173\", 4.40mm Width)",
+      "PWP0028C"
+    ],
+    "body": {
+      "length": 9.7,
+      "width": 4.4,
+      "height": 1.2
+    },
+    "pitch": 0.65,
+    "pins": 29,
+    "exposed_pad": true
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 9.7,
+    "width": 4.4,
+    "height": 1.2
+  },
+  "class": "ic.driver",
+  "characteristics": {
+    "current_out_max": 2.5,
+    "supply_voltage_min": 8.2,
+    "supply_voltage_max": 45
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_pump",
+        "role": "charge pump flying capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-08
+            }
+          }
+        },
+        "pins": [
+          "CP1",
+          "CP2"
+        ],
+        "value": "10 nF",
+        "rating": "50 V",
+        "why": "charge pump",
+        "page": 3,
+        "candidates": []
+      },
+      {
+        "id": "c_vcp",
+        "role": "gate drive storage capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-07
+            }
+          }
+        },
+        "pins": [
+          "VCP",
+          "VMA"
+        ],
+        "value": "100 nF",
+        "rating": "16 V ceramic",
+        "why": "high side gate drive",
+        "page": 3,
+        "candidates": []
+      },
+      {
+        "id": "r_vcp",
+        "role": "gate drive bleed resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {
+            "resistance": {
+              "min": 1000000.0,
+              "max": 1000000.0
+            }
+          }
+        },
+        "pins": [
+          "VCP",
+          "VMA"
+        ],
+        "value": "1 Mohm",
+        "rating": "",
+        "why": "required in parallel with the VCP capacitor",
+        "page": 3,
+        "candidates": []
+      },
+      {
+        "id": "c_vma",
+        "role": "bridge A supply capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-07
+            }
+          }
+        },
+        "pins": [
+          "VMA",
+          "GND"
+        ],
+        "value": "100 nF",
+        "rating": "rated for the motor supply",
+        "why": "motor supply decoupling",
+        "page": 3,
+        "candidates": []
+      },
+      {
+        "id": "c_vmb",
+        "role": "bridge B supply capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-07
+            }
+          }
+        },
+        "pins": [
+          "VMB",
+          "GND"
+        ],
+        "value": "100 nF",
+        "rating": "rated for the motor supply",
+        "why": "motor supply decoupling",
+        "page": 3,
+        "candidates": []
+      },
+      {
+        "id": "c_bulk",
+        "role": "bulk capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor"
+        },
+        "pins": [
+          "VMA",
+          "GND"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "the datasheet asks for appropriate bulk capacitance on the motor supply",
+        "page": 3,
+        "candidates": []
+      },
+      {
+        "id": "c_v3p3",
+        "role": "3.3 V regulator output capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 4.7e-07
+            }
+          }
+        },
+        "pins": [
+          "V3P3OUT",
+          "GND"
+        ],
+        "value": "470 nF",
+        "rating": "6.3 V ceramic",
+        "why": "regulator stability",
+        "page": 3,
+        "candidates": []
+      },
+      {
+        "id": "r_isena",
+        "role": "bridge A current sense resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor"
+        },
+        "pins": [
+          "ISENA",
+          "GND"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "sets the chopping current together with AVREF",
+        "page": 3,
+        "candidates": []
+      },
+      {
+        "id": "r_isenb",
+        "role": "bridge B current sense resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor"
+        },
+        "pins": [
+          "ISENB",
+          "GND"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "sets the chopping current together with BVREF",
+        "page": 3,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "other",
+        "pins": [
+          "GND",
+          "EP"
+        ],
+        "text": "Connect the thermal pad to ground.",
+        "page": 3
+      },
+      {
+        "kind": "other",
+        "pins": [
+          "VMA",
+          "VMB"
+        ],
+        "text": "Both motor supply pins must connect to the same supply.",
+        "page": 3
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/drv8825.pdf",
+    "revision": "SLVSA73F, July 2014",
+    "pages": {
+      "pinout": [
+        3
+      ],
+      "package": [
+        30,
+        31
+      ],
+      "application": [
+        3
+      ],
+      "characteristics": [
+        4
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "The thermal pad size is the exposed (mask opening) area of the TI board layout; the layout also shows larger copper under solder mask with vias.",
+    "GND_2 is the second ground pin (28)."
+  ]
+}

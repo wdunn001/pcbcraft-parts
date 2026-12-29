@@ -102,10 +102,10 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | adi-trinamic | TMC2130-LA | QFN-36 EP | wanted |
 | adi-trinamic | TMC5160A-TA | TQFP-48 EP | wanted |
 | allegro | A4988SETTR-T | QFN-28 EP | wanted |
-| ti | DRV8825 | HTSSOP-28 EP | wanted |
-| ti | DRV8833 | HTSSOP-16 EP | wanted |
-| ti | DRV8871 | HSOP-8 EP | wanted |
-| ti | DRV8837 | WSON-8 EP | wanted |
+| ti | DRV8825 | HTSSOP-28 EP | done |
+| ti | DRV8833 | HTSSOP-16 EP | done |
+| ti | DRV8871 | HSOP-8 EP | done |
+| ti | DRV8837 | WSON-8 EP | done |
 | ti | DRV8301 | HTSSOP-56 EP | wanted |
 | ti | DRV8313 | HTSSOP-28 EP | wanted |
 | ti | DRV8876 | HTSSOP-16 EP | wanted |

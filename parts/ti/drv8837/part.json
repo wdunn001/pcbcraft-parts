@@ -1,0 +1,128 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "DRV8837",
+  "description": "H-bridge motor driver, 0 V to 11 V motor supply, 1.8 A peak",
+  "category": "driver",
+  "aliases": [
+    "DRV8837DSGR"
+  ],
+  "package": {
+    "name": "WSON-8 2x2 DSG",
+    "distributor_strings": [
+      "WSON-8",
+      "8-WSON (2x2)",
+      "8-WFDFN Exposed Pad",
+      "DSG0008A"
+    ],
+    "body": {
+      "length": 2.0,
+      "width": 2.0,
+      "height": 0.8
+    },
+    "pitch": 0.5,
+    "pins": 9,
+    "exposed_pad": true
+  },
+  "model_3d": {
+    "type": "qfn",
+    "length": 2.0,
+    "width": 2.0,
+    "height": 0.8
+  },
+  "class": "ic.driver",
+  "characteristics": {
+    "current_out_max": 1.8,
+    "supply_voltage_min": 1.8,
+    "supply_voltage_max": 7
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_vm",
+        "role": "motor supply capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-07
+            }
+          }
+        },
+        "pins": [
+          "VM",
+          "GND"
+        ],
+        "value": "100 nF",
+        "rating": "ceramic, rated for VM",
+        "why": "motor supply bypass",
+        "page": 4,
+        "candidates": []
+      },
+      {
+        "id": "c_vcc",
+        "role": "logic supply capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-07
+            }
+          }
+        },
+        "pins": [
+          "VCC",
+          "GND"
+        ],
+        "value": "100 nF",
+        "rating": "ceramic, rated for VCC",
+        "why": "logic supply bypass",
+        "page": 4,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "other",
+        "pins": [
+          "PAD"
+        ],
+        "text": "Solder the thermal pad to the board and connect it to ground.",
+        "page": 27
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/drv8837.pdf",
+    "revision": "SLVSBA4F, April 2021",
+    "pages": {
+      "pinout": [
+        4
+      ],
+      "package": [
+        27,
+        28
+      ],
+      "application": [
+        4
+      ],
+      "characteristics": [
+        1,
+        5
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "supply_voltage_min and max are the logic supply VCC (1.8 V to 7 V); the motor supply VM range is 0 V to 11 V."
+  ]
+}
