@@ -1,0 +1,61 @@
+{
+ "manufacturer": "Abracon",
+ "part_number": "ABM3-8.000MHZ-B2-T",
+ "description": "Quartz crystal 8 MHz, 18 pF, 20 ppm, 5.0 x 3.2 mm, 2 pad",
+ "category": "crystal",
+ "aliases": [],
+ "package": {
+  "name": "ABM3 5x3.2 2 pad",
+  "distributor_strings": [
+   "5032-2P"
+  ],
+  "body": {
+   "length": 5.0,
+   "width": 3.2,
+   "height": 1.3
+  },
+  "pitch": null,
+  "pins": 2,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 5.0,
+  "width": 3.2,
+  "height": 1.3
+ },
+ "class": "crystal",
+ "characteristics": {
+  "frequency": 8000000.0,
+  "load_capacitance": 1.8e-11,
+  "temperature_min": -20,
+  "temperature_max": 70
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://abracon.com/Resonators/abm3.pdf",
+  "revision": "04-25-22",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    3
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "Option letters from the ordering chart: B is -20 to +70 C, 2 is 20 ppm; CL is the 18 pF standard.",
+  "Pad width 1.9 mm comes from the 6.0 mm outer and 2.2 mm inner dimensions.",
+  "The datasheet gives load capacitance, not capacitor values; choose the two load capacitors from it and the board stray capacitance."
+ ]
+}

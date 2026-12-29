@@ -1,0 +1,62 @@
+{
+ "manufacturer": "Abracon",
+ "part_number": "ABLS-8.000MHZ-B4-T",
+ "description": "Quartz crystal 8 MHz, 18 pF, 30 ppm, HC-49/US surface mount",
+ "category": "crystal",
+ "aliases": [],
+ "package": {
+  "name": "HC-49/US SMD",
+  "distributor_strings": [
+   "HC-49S SMD",
+   "HC49/US"
+  ],
+  "body": {
+   "length": 11.4,
+   "width": 4.7,
+   "height": 4.2
+  },
+  "pitch": null,
+  "pins": 2,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 11.4,
+  "width": 4.7,
+  "height": 4.2
+ },
+ "class": "crystal",
+ "characteristics": {
+  "frequency": 8000000.0,
+  "load_capacitance": 1.8e-11,
+  "temperature_min": -20,
+  "temperature_max": 70
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://abracon.com/Resonators/ABLS.pdf",
+  "revision": "AD, Sept. 7th, 2022",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    3
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "Option letters from page 2: B is -20 to +70 C, 4 is 30 ppm; CL is the 18 pF standard.",
+  "Length over the lead ends is 12.7 mm; the body is 11.4 mm.",
+  "The datasheet gives load capacitance, not capacitor values; choose the two load capacitors from it and the board stray capacitance."
+ ]
+}

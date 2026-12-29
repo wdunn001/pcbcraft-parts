@@ -125,17 +125,17 @@ Status is `done`, `wanted` or `blocked` with the reason. Within a section the mo
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Abracon | ABM8-8.000MHZ-B2-T | 3.2x2.5 mm, 4 pad, 8 MHz | wanted |
-| Abracon | ABM8-12.000MHZ-B2-T | 3.2x2.5 mm, 4 pad, 12 MHz | wanted |
-| Abracon | ABM8-16.000MHZ-B2-T | 3.2x2.5 mm, 4 pad, 16 MHz | wanted |
-| Abracon | ABM8-25.000MHZ-B2-T | 3.2x2.5 mm, 4 pad, 25 MHz | wanted |
-| Abracon | ABM8-272-T3 | 3.2x2.5 mm, 12 MHz | wanted |
-| Abracon | ABS07-32.768KHZ-T | 3.2x1.5 mm, 32.768 kHz | wanted |
+| Abracon | ABM8-8.000MHZ-B2-T | 3.2x2.5 mm, 4 pad, 8 MHz | done |
+| Abracon | ABM8-12.000MHZ-B2-T | 3.2x2.5 mm, 4 pad, 12 MHz | done |
+| Abracon | ABM8-16.000MHZ-B2-T | 3.2x2.5 mm, 4 pad, 16 MHz | done |
+| Abracon | ABM8-25.000MHZ-B2-T | 3.2x2.5 mm, 4 pad, 25 MHz | done |
+| Abracon | ABM8-272-T3 | 3.2x2.5 mm, 12 MHz | blocked: not covered by the ABM8 series datasheet and no own datasheet was found at the maker |
+| Abracon | ABS07-32.768KHZ-T | 3.2x1.5 mm, 32.768 kHz | done |
 | Epson | FC-135 | 3.2x1.5 mm, 32.768 kHz | wanted |
-| Abracon | ABM3B-8.000MHZ-B2-T | 5x3.2 mm, 4 pad | wanted |
-| Abracon | ABM3-8.000MHZ-B2-T | 5x3.2 mm, 2 pad | wanted |
-| Abracon | ABLS-8.000MHZ-B4-T | HC-49 SMT | wanted |
-| Abracon | ABS06-32.768KHZ-T | 2.0x1.2 mm, 32.768 kHz | wanted |
+| Abracon | ABM3B-8.000MHZ-B2-T | 5x3.2 mm, 4 pad | done |
+| Abracon | ABM3-8.000MHZ-B2-T | 5x3.2 mm, 2 pad | done |
+| Abracon | ABLS-8.000MHZ-B4-T | HC-49 SMT | done |
+| Abracon | ABS06-32.768KHZ-T | 2.0x1.2 mm, 32.768 kHz | done |
 | ECS | ECS-.327-12.5-34B-TR | 3.2x1.5 mm, 32.768 kHz | wanted |
 | ECS | ECS-160-20-33-TR | 3.2x2.5 mm | wanted |
 

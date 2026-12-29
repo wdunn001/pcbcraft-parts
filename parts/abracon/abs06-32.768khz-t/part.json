@@ -1,0 +1,60 @@
+{
+ "manufacturer": "Abracon",
+ "part_number": "ABS06-32.768KHZ-T",
+ "description": "Tuning fork crystal 32.768 kHz, 12.5 pF, 20 ppm, 2.0 x 1.2 mm",
+ "category": "crystal",
+ "aliases": [],
+ "package": {
+  "name": "ABS06 2.0x1.2",
+  "distributor_strings": [
+   "2012"
+  ],
+  "body": {
+   "length": 2.0,
+   "width": 1.2,
+   "height": 0.6
+  },
+  "pitch": null,
+  "pins": 2,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 2.0,
+  "width": 1.2,
+  "height": 0.6
+ },
+ "class": "crystal",
+ "characteristics": {
+  "frequency": 32768,
+  "load_capacitance": 1.25e-11,
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://abracon.com/Resonators/ABS06.pdf",
+  "revision": "11-23-20",
+  "pages": {
+   "pinout": [
+    2
+   ],
+   "package": [
+    2
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "The land pattern drawing is not to scale: the labelled 0.7 mm gap was used, which matches the terminals.",
+  "The datasheet gives load capacitance, not capacitor values; choose the two load capacitors from it and the board stray capacitance."
+ ]
+}

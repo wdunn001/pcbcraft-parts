@@ -1,0 +1,63 @@
+{
+ "manufacturer": "Abracon",
+ "part_number": "ABM8-8.000MHZ-B2-T",
+ "description": "Quartz crystal 8 MHz, 18 pF, 20 ppm, 3.2 x 2.5 mm",
+ "category": "crystal",
+ "aliases": [],
+ "package": {
+  "name": "ABM8 3.2x2.5 4 pad",
+  "distributor_strings": [
+   "3225",
+   "SMD3225-4P"
+  ],
+  "body": {
+   "length": 3.2,
+   "width": 2.5,
+   "height": 0.8
+  },
+  "pitch": null,
+  "pins": 4,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 3.2,
+  "width": 2.5,
+  "height": 0.8
+ },
+ "class": "crystal",
+ "characteristics": {
+  "frequency": 8000000.0,
+  "load_capacitance": 1.8e-11,
+  "temperature_min": -20,
+  "temperature_max": 70
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://abracon.com/Resonators/ABM8.pdf",
+  "revision": "07-29-20",
+  "pages": {
+   "pinout": [
+    2
+   ],
+   "package": [
+    2
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "Option letters from page 1: B is -20 to +70 C, 2 is 20 ppm tolerance, CL is the 18 pF standard.",
+  "Maximum ESR at this frequency is 400 ohm (page 1, table 1).",
+  "Pads 2 and 4 are ground.",
+  "The datasheet gives load capacitance, not capacitor values; choose the two load capacitors from it and the board stray capacitance."
+ ]
+}

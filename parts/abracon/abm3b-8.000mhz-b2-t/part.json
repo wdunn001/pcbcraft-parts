@@ -1,0 +1,62 @@
+{
+ "manufacturer": "Abracon",
+ "part_number": "ABM3B-8.000MHZ-B2-T",
+ "description": "Quartz crystal 8 MHz, 18 pF, 20 ppm, 5.0 x 3.2 mm, 4 pad",
+ "category": "crystal",
+ "aliases": [],
+ "package": {
+  "name": "ABM3B 5x3.2 4 pad",
+  "distributor_strings": [
+   "5032",
+   "SMD5032-4P"
+  ],
+  "body": {
+   "length": 5.0,
+   "width": 3.2,
+   "height": 1.1
+  },
+  "pitch": null,
+  "pins": 4,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 5.0,
+  "width": 3.2,
+  "height": 1.1
+ },
+ "class": "crystal",
+ "characteristics": {
+  "frequency": 8000000.0,
+  "load_capacitance": 1.8e-11,
+  "temperature_min": -20,
+  "temperature_max": 70
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://abracon.com/Resonators/abm3b.pdf",
+  "revision": "U, 8/27/2024",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    3
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "Option letters from the ordering chart: B is -20 to +70 C, 2 is 20 ppm; CL is the 18 pF standard.",
+  "Pads 2 and 4 are ground.",
+  "The datasheet gives load capacitance, not capacitor values; choose the two load capacitors from it and the board stray capacitance."
+ ]
+}
