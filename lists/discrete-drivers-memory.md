@@ -18,11 +18,11 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | vishay | SI2302CDS | SOT-23 | wanted |
 | vishay | SI2301CDS | SOT-23 | wanted |
 | vishay | SI2309CDS | SOT-23 | wanted |
-| infineon | IRLML6402 | SOT-23 | wanted |
-| infineon | IRLML2502 | SOT-23 | wanted |
-| infineon | IRLML6344 | SOT-23 | wanted |
-| infineon | IRLZ44N | TO-220 | wanted |
-| infineon | IRF540N | TO-220 | wanted |
+| infineon | IRLML6402 | SOT-23 | done |
+| infineon | IRLML2502 | SOT-23 | done |
+| infineon | IRLML6344 | SOT-23 | done |
+| infineon | IRLZ44N | TO-220 | done |
+| infineon | IRF540N | TO-220 | done |
 | alpha-omega | AO4407A | SOIC-8 | done |
 | alpha-omega | AO3407A | SOT-23 | done |
 | nexperia | PMV16XN | SOT-23 | wanted |
@@ -60,8 +60,8 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | vishay | SS34 | SMC | wanted |
 | diodes | S1M | SMA | done |
 | onsemi | MBR0520L | SOD-123 | done |
-| diodes | BZT52C3V3 | SOD-123 | blocked: datasheet download failed |
-| diodes | BZT52C5V1 | SOD-123 | blocked: datasheet download failed |
+| diodes | BZT52C3V3 | SOD-123 | done |
+| diodes | BZT52C5V1 | SOD-123 | done |
 
 ## TVS and ESD protection
 

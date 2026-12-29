@@ -1,0 +1,72 @@
+{
+  "manufacturer": "Infineon",
+  "part_number": "IRLZ44N",
+  "description": "N-channel MOSFET, 55 V, 47 A, TO-220",
+  "category": "discrete",
+  "aliases": [
+    "IRLZ44NPbF"
+  ],
+  "package": {
+    "name": "TO-220",
+    "distributor_strings": [
+      "TO-220",
+      "TO-220-3",
+      "TO-220AB",
+      "PG-TO220-3"
+    ],
+    "body": {
+      "length": 10.16,
+      "width": 4.2,
+      "height": 15.4
+    },
+    "pitch": 2.54,
+    "pins": 3,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "module",
+    "length": 10.16,
+    "width": 4.2,
+    "height": 15.4
+  },
+  "class": "transistor.mosfet",
+  "characteristics": {
+    "polarity": "n",
+    "voltage_max": 55,
+    "current_max": 47,
+    "resistance_on": 0.022,
+    "gate_charge": 4.8e-08,
+    "temperature_min": -55,
+    "temperature_max": 175
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-irlz44n-datasheet-en.pdf",
+    "revision": "Rev. 2.1, August 12, 2026",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        8
+      ],
+      "characteristics": [
+        1,
+        2
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "Logic level part; gate charge is the maximum at 5 V gate, on resistance the maximum at 10 V gate.",
+    "The datasheet has no drill recommendation: 1.2 mm drill is calculated from the largest lead section (1.01 x 0.61). The tab is connected to the drain.",
+    "The body is drawn centred on the lead row; the real body is offset toward the tab side."
+  ]
+}

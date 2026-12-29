@@ -1,0 +1,62 @@
+{
+  "manufacturer": "Diodes Incorporated",
+  "part_number": "BZT52C3V3",
+  "description": "Zener diode, 3.3 V, 500 mW, SOD-123",
+  "category": "discrete",
+  "aliases": [
+    "BZT52C3V3-7-F"
+  ],
+  "package": {
+    "name": "SOD-123",
+    "distributor_strings": [
+      "SOD-123",
+      "SOD123"
+    ],
+    "body": {
+      "length": 2.65,
+      "width": 1.55,
+      "height": 1.05
+    },
+    "pitch": 0,
+    "pins": 2,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "module",
+    "length": 2.65,
+    "width": 1.55,
+    "height": 1.05
+  },
+  "class": "diode",
+  "characteristics": {
+    "temperature_min": -65,
+    "temperature_max": 150
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.diodes.com/assets/Datasheets/ds18004.pdf",
+    "revision": "DS18004 Rev. 38-2",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        4
+      ],
+      "characteristics": [
+        2
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "Pin 1 is the cathode (banded end). The zener voltage is nominal; no class characteristic holds it."
+  ]
+}

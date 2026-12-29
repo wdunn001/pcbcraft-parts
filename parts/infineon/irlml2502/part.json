@@ -1,0 +1,71 @@
+{
+  "manufacturer": "Infineon",
+  "part_number": "IRLML2502",
+  "description": "N-channel MOSFET, 20 V, 4.2 A, SOT-23",
+  "category": "discrete",
+  "aliases": [
+    "IRLML2502TRPbF"
+  ],
+  "package": {
+    "name": "SOT-23 Micro3",
+    "distributor_strings": [
+      "SOT-23",
+      "SOT-23-3",
+      "Micro3/SOT-23",
+      "TO-236-3",
+      "TO-236AB"
+    ],
+    "body": {
+      "length": 2.92,
+      "width": 1.3,
+      "height": 1.01
+    },
+    "pitch": 0.95,
+    "pins": 3,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "sot",
+    "length": 2.92,
+    "width": 1.3,
+    "height": 1.01
+  },
+  "class": "transistor.mosfet",
+  "characteristics": {
+    "polarity": "n",
+    "voltage_max": 20,
+    "current_max": 4.2,
+    "resistance_on": 0.045,
+    "gate_charge": 8e-09,
+    "temperature_min": -55,
+    "temperature_max": 150
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-irlml2502-datasheet-en.pdf",
+    "revision": "April 24, 2014",
+    "pages": {
+      "pinout": [
+        1
+      ],
+      "package": [
+        7
+      ],
+      "characteristics": [
+        1,
+        2
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "On resistance is the maximum at 4.5 V gate; gate charge is typical."
+  ]
+}
