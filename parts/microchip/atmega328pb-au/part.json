@@ -1,0 +1,73 @@
+{
+ "manufacturer": "Microchip",
+ "part_number": "ATMEGA328PB-AU",
+ "description": "8-bit AVR microcontroller, 32 KB flash, TQFP-32",
+ "category": "mcu-wireless",
+ "aliases": [
+  "ATMEGA328PB-AUR"
+ ],
+ "package": {
+  "name": "TQFP-32 7x7 mm",
+  "distributor_strings": [
+   "TQFP-32",
+   "32-TQFP",
+   "TQFP32",
+   "32-TQFP (7x7)"
+  ],
+  "body": {
+   "length": 7,
+   "width": 7,
+   "height": 1.2
+  },
+  "pitch": 0.8,
+  "pins": 32,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "qfp",
+  "length": 7,
+  "width": 7,
+  "height": 1.2
+ },
+ "class": "ic.microcontroller",
+ "characteristics": {
+  "flash": 32768,
+  "ram": 2048,
+  "clock_max": 20000000.0,
+  "supply_voltage_min": 1.8,
+  "supply_voltage_max": 5.5
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/40001906A.pdf",
+  "revision": "DS40001906A",
+  "pages": {
+   "pinout": [
+    14
+   ],
+   "package": [
+    397
+   ],
+   "application": []
+  },
+  "characteristic_pages": {
+   "flash": 1,
+   "ram": 1,
+   "clock_max": 1,
+   "supply_voltage_min": 1,
+   "supply_voltage_max": 1
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The datasheet read for this part gives no supply decoupling value, so no supply capacitor position is listed.",
+  "The datasheet has no land pattern; the pads are calculated from the package table."
+ ]
+}

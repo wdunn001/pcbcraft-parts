@@ -62,7 +62,7 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | STMicroelectronics | STM32L031K6T6 | LQFP-32 | done |
 | STMicroelectronics | STM32L432KCU6 | UFQFPN-32 | done |
 | STMicroelectronics | STM32H743VIT6 | LQFP-100 | wanted |
-| Microchip | ATMEGA328PB-AU | TQFP-32 | wanted |
+| Microchip | ATMEGA328PB-AU | TQFP-32 | done |
 | Microchip | ATMEGA328P-MU | QFN/MLF-32 | done |
 | Microchip | ATMEGA2560-16AU | TQFP-100 | done |
 | Microchip | ATMEGA1284P-AU | TQFP-44 | done |
@@ -82,7 +82,7 @@ Most used first. The package column of a `wanted` row is a label for finding the
 | HopeRF | RFM69HCW | SMD module | wanted |
 | Ai-Thinker | Ra-02 | SMD module, 16 pads | wanted |
 | Ebyte | E22-900M22S | SMD module | wanted |
-| Nordic Semiconductor | NRF24L01P | QFN-20 | wanted |
+| Nordic Semiconductor | NRF24L01P | QFN-20 | done |
 | Seeed | XIAO ESP32C3 | castellated board | wanted |
 | Seeed | XIAO RP2040 | castellated board | wanted |
 | Seeed | Wio-E5 | SMD module | wanted |

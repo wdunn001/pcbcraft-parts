@@ -209,3 +209,14 @@ chip("ATMEGA2560-16AU", 262144, 8192, 16e6, 4.5, 5.5, (1, 1, 410, 410),
      url="https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-2549-8-bit-AVR-Microcontroller-ATmega640-1280-1281-2560-2561_datasheet.pdf",
      revision="2549Q-AVR-02/2014", pages={"pinout": [2], "package": [412], "application": []},
      notes=nodecouple("The datasheet has no land pattern. Pads are calculated from the package table: 0.3 mm past the widest lead span (16.25 mm), 0.1 mm inside the smallest heel span (14.25 mm), 0.3 mm wide."))
+
+# ATmega328PB
+chip("ATMEGA328PB-AU", 32768, 2048, 20e6, 1.8, 5.5, (1, 1, 1, 1),
+     description="8-bit AVR microcontroller, 32 KB flash, TQFP-32", aliases=["ATMEGA328PB-AUR"],
+     package_name="TQFP-32 7x7 mm", distributor_strings=["TQFP-32", "32-TQFP", "TQFP32", "32-TQFP (7x7)"],
+     footprint="tqfp-32-7x7-p0.8", body={"length": 7, "width": 7, "height": 1.2}, pitch=0.8, model="qfp",
+     expect_pins=32, pads=quad(8, 0.8, 4.25, 1.6, 0.55),
+     pins=pins("1 PD3 B; 2 PD4 B; 3 PE0 B; 4 VCC P; 5,21 GND P; 6 PE1 B; 7 PB6 B; 8 PB7 B; 9 PD5 B; 10 PD6 B; 11 PD7 B; 12 PB0 B; 13 PB1 B; 14 PB2 B; 15 PB3 B; 16 PB4 B; 17 PB5 B; 18 AVCC P; 19 PE2 B; 20 AREF P; 22 PE3 B; 23 PC0 B; 24 PC1 B; 25 PC2 B; 26 PC3 B; 27 PC4 B; 28 PC5 B; 29 PC6/RESET B; 30 PD0 B; 31 PD1 B; 32 PD2 B"),
+     url="https://ww1.microchip.com/downloads/en/DeviceDoc/40001906A.pdf",
+     revision="DS40001906A", pages={"pinout": [14], "package": [397], "application": []},
+     notes=nodecouple("The datasheet has no land pattern; the pads are calculated from the package table."))

@@ -1,0 +1,435 @@
+{
+ "manufacturer": "Nordic Semiconductor",
+ "part_number": "NRF24L01P",
+ "description": "2.4 GHz radio transceiver with SPI interface, QFN-20",
+ "category": "mcu-wireless",
+ "aliases": [
+  "nRF24L01+",
+  "NRF24L01P-R",
+  "NRF24L01P-R7"
+ ],
+ "package": {
+  "name": "QFN-20 4x4 mm",
+  "distributor_strings": [
+   "QFN-20",
+   "QFN-20 (4x4)",
+   "20-VFQFN Exposed Pad"
+  ],
+  "body": {
+   "length": 4,
+   "width": 4,
+   "height": 0.95
+  },
+  "pitch": 0.5,
+  "pins": 21,
+  "exposed_pad": true
+ },
+ "model_3d": {
+  "type": "qfn",
+  "length": 4,
+  "width": 4,
+  "height": 0.95
+ },
+ "class": "ic",
+ "characteristics": {
+  "supply_voltage_min": 1.9,
+  "supply_voltage_max": 3.6
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "y1",
+    "role": "crystal",
+    "prefix": "Y",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "crystal",
+     "limits": {
+      "frequency": {
+       "min": 16000000.0,
+       "max": 16000000.0
+      }
+     }
+    },
+    "pins": [
+     "XC1",
+     "XC2"
+    ],
+    "value": "16 MHz, 12 pF load, 60 ppm",
+    "rating": "",
+    "why": "part of the application example",
+    "page": 66,
+    "candidates": []
+   },
+   {
+    "id": "c1",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2.2e-11,
+       "max": 2.2e-11
+      }
+     }
+    },
+    "pins": [
+     "XC1",
+     "VSS"
+    ],
+    "value": "22pF",
+    "rating": "",
+    "why": "part of the application example",
+    "page": 66,
+    "candidates": []
+   },
+   {
+    "id": "c2",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2.2e-11,
+       "max": 2.2e-11
+      }
+     }
+    },
+    "pins": [
+     "XC2",
+     "VSS"
+    ],
+    "value": "22pF",
+    "rating": "",
+    "why": "part of the application example",
+    "page": 66,
+    "candidates": []
+   },
+   {
+    "id": "c3",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2.2e-09,
+       "max": 2.2e-09
+      }
+     }
+    },
+    "pins": [
+     "VDD_PA",
+     "VSS"
+    ],
+    "value": "2.2nF",
+    "rating": "",
+    "why": "part of the application example",
+    "page": 66,
+    "candidates": []
+   },
+   {
+    "id": "c4",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 4.7e-12,
+       "max": 4.7e-12
+      }
+     }
+    },
+    "pins": [
+     "VDD_PA",
+     "VSS"
+    ],
+    "value": "4.7pF",
+    "rating": "",
+    "why": "part of the application example",
+    "page": 66,
+    "candidates": []
+   },
+   {
+    "id": "c5",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1.5e-12,
+       "max": 1.5e-12
+      }
+     }
+    },
+    "pins": [
+     "#rf_a",
+     "#antenna"
+    ],
+    "value": "1.5pF",
+    "rating": "",
+    "why": "part of the application example",
+    "page": 66,
+    "candidates": []
+   },
+   {
+    "id": "c6",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-12,
+       "max": 1e-12
+      }
+     }
+    },
+    "pins": [
+     "#antenna",
+     "VSS"
+    ],
+    "value": "1.0pF",
+    "rating": "",
+    "why": "part of the application example",
+    "page": 66,
+    "candidates": []
+   },
+   {
+    "id": "c7",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 3.3e-08,
+       "max": 3.3e-08
+      }
+     }
+    },
+    "pins": [
+     "DVDD",
+     "VSS"
+    ],
+    "value": "33nF",
+    "rating": "",
+    "why": "part of the application example",
+    "page": 66,
+    "candidates": []
+   },
+   {
+    "id": "c8",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-09,
+       "max": 1e-09
+      }
+     }
+    },
+    "pins": [
+     "VDD",
+     "VSS"
+    ],
+    "value": "1nF",
+    "rating": "",
+    "why": "part of the application example",
+    "page": 66,
+    "candidates": []
+   },
+   {
+    "id": "c9",
+    "role": "capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-08,
+       "max": 1e-08
+      }
+     }
+    },
+    "pins": [
+     "VDD",
+     "VSS"
+    ],
+    "value": "10nF",
+    "rating": "",
+    "why": "part of the application example",
+    "page": 66,
+    "candidates": []
+   },
+   {
+    "id": "l1",
+    "role": "RF inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 8.2e-09,
+       "max": 8.2e-09
+      }
+     }
+    },
+    "pins": [
+     "ANT1",
+     "ANT2"
+    ],
+    "value": "8.2nH",
+    "rating": "",
+    "why": "part of the application example",
+    "page": 66,
+    "candidates": []
+   },
+   {
+    "id": "l2",
+    "role": "RF inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 2.7e-09,
+       "max": 2.7e-09
+      }
+     }
+    },
+    "pins": [
+     "ANT1",
+     "VDD_PA"
+    ],
+    "value": "2.7nH",
+    "rating": "",
+    "why": "part of the application example",
+    "page": 66,
+    "candidates": []
+   },
+   {
+    "id": "l3",
+    "role": "RF inductor",
+    "prefix": "L",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "inductor",
+     "limits": {
+      "inductance": {
+       "min": 3.9e-09,
+       "max": 3.9e-09
+      }
+     }
+    },
+    "pins": [
+     "ANT2",
+     "#rf_a"
+    ],
+    "value": "3.9nH",
+    "rating": "",
+    "why": "part of the application example",
+    "page": 66,
+    "candidates": []
+   },
+   {
+    "id": "r2",
+    "role": "bias resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 22000,
+       "max": 22000
+      }
+     }
+    },
+    "pins": [
+     "IREF",
+     "VSS"
+    ],
+    "value": "22k 1%",
+    "rating": "",
+    "why": "part of the application example",
+    "page": 66,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "VDD",
+     "DVDD",
+     "VDD_PA"
+    ],
+    "text": "Keep supply capacitors and the matching parts as close to the chip as possible.",
+    "page": 65
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://cdn.sparkfun.com/assets/3/d/8/5/1/nRF24L01P_Product_Specification_1_0.pdf",
+  "revision": "1.0",
+  "pages": {
+   "pinout": [
+    10
+   ],
+   "package": [
+    72
+   ],
+   "application": [
+    65,
+    66,
+    67
+   ]
+  },
+  "characteristic_pages": {
+   "supply_voltage_min": 1,
+   "supply_voltage_max": 1
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The copy read is the manufacturer's product specification as hosted by a distributor.",
+  "Pad 21 is the die attach pad; the specification recommends keeping it unconnected.",
+  "The datasheet prints no land pattern. Pads are calculated from the package table."
+ ]
+}
