@@ -54,3 +54,13 @@ A pin is a pin name of the symbol; an end that is not on the chip is `#name`. `s
 ## Assemblies
 
 A circuit that no single part owns (for example a USB-C power input) is `assemblies/<name>/assembly.json`, with `name`, `description`, `ports` (the nets it exposes), `positions` as above, `rules`, `source` and `state`. An assembly may fill a position of another assembly.
+
+## Open standards
+
+| What | Standard | State |
+|---|---|---|
+| Part record for exchange (electrical, package, thermal, assembly, supply) | JEDEC JEP30 PartModel | Target. Not generated yet |
+| 3D models | STEP (ISO 10303) | For shapes that simple parameters cannot describe |
+| Symbol and footprint | `.kicad_sym`, `.kicad_mod` open text formats | In use |
+
+`part.json` is the working record. Companion circuits, positions and layout rules are this library's own additions.
