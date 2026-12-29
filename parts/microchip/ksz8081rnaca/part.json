@@ -1,0 +1,251 @@
+{
+  "manufacturer": "Microchip",
+  "part_number": "KSZ8081RNACA",
+  "description": "10/100 Ethernet transceiver with RMII",
+  "category": "interfaces",
+  "aliases": [],
+  "package": {
+    "name": "QFN-24 4 x 4 mm with exposed pad",
+    "distributor_strings": [
+      "QFN-24",
+      "24-QFN (4x4)",
+      "24-VFQFN Exposed Pad"
+    ],
+    "body": {
+      "length": 4.0,
+      "width": 4.0,
+      "height": 0.9
+    },
+    "pitch": 0.5,
+    "pins": 25,
+    "exposed_pad": true
+  },
+  "model_3d": {
+    "type": "qfn",
+    "length": 4.0,
+    "width": 4.0,
+    "height": 0.9
+  },
+  "class": "ic.interface",
+  "characteristics": {
+    "protocol": "Ethernet RMII",
+    "isolated": false,
+    "supply_voltage_min": 3.135,
+    "supply_voltage_max": 3.465,
+    "temperature_min": 0,
+    "temperature_max": 70
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_core",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VDD_1.2",
+          "GND"
+        ],
+        "value": "2.2 uF",
+        "rating": "",
+        "why": "1.2 V core rail decoupling",
+        "page": 6,
+        "candidates": []
+      },
+      {
+        "id": "c_core_hf",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VDD_1.2",
+          "GND"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "1.2 V core rail decoupling",
+        "page": 6,
+        "candidates": []
+      },
+      {
+        "id": "r_ext",
+        "role": "bias resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "REXT",
+          "GND"
+        ],
+        "value": "6.49 k",
+        "rating": "1 percent",
+        "why": "sets the transmit output current",
+        "page": 6,
+        "candidates": []
+      },
+      {
+        "id": "r_mdio",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "MDIO",
+          "#VDDIO"
+        ],
+        "value": "1 k",
+        "rating": "",
+        "why": "open drain management data pull-up",
+        "page": 6,
+        "candidates": []
+      },
+      {
+        "id": "r_intrp",
+        "role": "pull-up resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "INTRP",
+          "#VDDIO"
+        ],
+        "value": "1 k",
+        "rating": "",
+        "why": "open drain interrupt pull-up",
+        "page": 7,
+        "candidates": []
+      },
+      {
+        "id": "y1",
+        "role": "crystal",
+        "prefix": "Y",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "crystal",
+          "limits": {
+            "frequency": {
+              "min": 25000000,
+              "max": 25000000
+            }
+          }
+        },
+        "pins": [
+          "XI",
+          "XO"
+        ],
+        "value": "25 MHz",
+        "rating": "",
+        "why": "reference crystal, 50 ppm; an external clock on XI may be used instead",
+        "page": 6,
+        "candidates": []
+      },
+      {
+        "id": "c_vdda",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VDDA_3.3",
+          "GND"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "analog supply decoupling; value not read",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "c_vddio",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VDDIO",
+          "GND"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "I/O supply decoupling; value not read",
+        "page": 0,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "other",
+        "pins": [
+          "GND"
+        ],
+        "text": "Connect the exposed paddle to ground with thermal vias of 0.30 to 0.35 mm.",
+        "page": 47
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00002199A.pdf",
+    "revision": "DS00002199A",
+    "pages": {
+      "pinout": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "package": [
+        47
+      ],
+      "application": [],
+      "characteristics": [
+        35
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing QFN44-24LD-PL-1.",
+    "Body length and width are the outline drawing nominal or mid values; height is the stated maximum.",
+    "Pad centres are from the land pattern: outer extent 4.20 mm less the 0.48 mm pad length, halved.",
+    "VDDIO accepts 3.3 V, 2.5 V or 1.8 V.",
+    "supply_voltage_min is 3.135 V, from datasheet page 35.",
+    "supply_voltage_max is 3.465 V, from datasheet page 35.",
+    "temperature_min is 0 degC, from datasheet page 35.",
+    "temperature_max is 70 degC, from datasheet page 35."
+  ]
+}

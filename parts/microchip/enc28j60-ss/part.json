@@ -1,0 +1,313 @@
+{
+  "manufacturer": "Microchip",
+  "part_number": "ENC28J60/SS",
+  "description": "Stand alone 10BASE-T Ethernet controller with SPI interface",
+  "category": "interfaces",
+  "aliases": [],
+  "package": {
+    "name": "SSOP-28",
+    "distributor_strings": [
+      "SSOP-28",
+      "28-SSOP (0.209\", 5.30mm Width)"
+    ],
+    "body": {
+      "length": 10.2,
+      "width": 5.3,
+      "height": 2.0
+    },
+    "pitch": 0.65,
+    "pins": 28,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 10.2,
+    "width": 5.3,
+    "height": 2.0
+  },
+  "class": "ic.interface",
+  "characteristics": {
+    "protocol": "Ethernet SPI",
+    "isolated": false,
+    "supply_voltage_min": 3.1,
+    "supply_voltage_max": 3.6,
+    "temperature_min": 0,
+    "temperature_max": 70
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_vcap",
+        "role": "regulator capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VCAP",
+          "VSS"
+        ],
+        "value": "10 uF",
+        "rating": "low ESR",
+        "why": "internal 2.5 V regulator output, low ESR, at least 1 uF",
+        "page": 4,
+        "candidates": []
+      },
+      {
+        "id": "r_bias",
+        "role": "bias resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "RBIAS",
+          "VSS"
+        ],
+        "value": "2.32 k",
+        "rating": "1 percent",
+        "why": "PHY bias current",
+        "page": 7,
+        "candidates": []
+      },
+      {
+        "id": "y1",
+        "role": "crystal",
+        "prefix": "Y",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "crystal",
+          "limits": {
+            "frequency": {
+              "min": 25000000,
+              "max": 25000000
+            }
+          }
+        },
+        "pins": [
+          "OSC1",
+          "OSC2"
+        ],
+        "value": "25 MHz",
+        "rating": "",
+        "why": "parallel resonant crystal; an external clock may be used instead",
+        "page": 5,
+        "candidates": []
+      },
+      {
+        "id": "c_osc1",
+        "role": "load capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "OSC1",
+          "VSSOSC"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "crystal load capacitor; value from the crystal chosen",
+        "page": 5,
+        "candidates": []
+      },
+      {
+        "id": "c_osc2",
+        "role": "load capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "OSC2",
+          "VSSOSC"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "crystal load capacitor; value from the crystal chosen",
+        "page": 5,
+        "candidates": []
+      },
+      {
+        "id": "r_outp",
+        "role": "termination resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "TPOUT+",
+          "#VDD_TX_F"
+        ],
+        "value": "49.9",
+        "rating": "1 percent",
+        "why": "line termination",
+        "page": 7,
+        "candidates": []
+      },
+      {
+        "id": "r_outn",
+        "role": "termination resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "TPOUT-",
+          "#VDD_TX_F"
+        ],
+        "value": "49.9",
+        "rating": "1 percent",
+        "why": "line termination",
+        "page": 7,
+        "candidates": []
+      },
+      {
+        "id": "r_inp",
+        "role": "termination resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "TPIN+",
+          "#RX_CT"
+        ],
+        "value": "49.9",
+        "rating": "1 percent",
+        "why": "line termination",
+        "page": 7,
+        "candidates": []
+      },
+      {
+        "id": "r_inn",
+        "role": "termination resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "TPIN-",
+          "#RX_CT"
+        ],
+        "value": "49.9",
+        "rating": "1 percent",
+        "why": "line termination",
+        "page": 7,
+        "candidates": []
+      },
+      {
+        "id": "fb1",
+        "role": "ferrite bead",
+        "prefix": "FB",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "inductor",
+          "limits": {}
+        },
+        "pins": [
+          "VDD",
+          "#VDD_TX_F"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "feeds the transmit side of the line circuit from the 3.3 V rail",
+        "page": 7,
+        "candidates": []
+      },
+      {
+        "id": "t1",
+        "role": "Ethernet transformer",
+        "prefix": "T",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "part",
+          "limits": {}
+        },
+        "pins": [
+          "TPOUT+",
+          "TPOUT-",
+          "TPIN+",
+          "TPIN-"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "isolation transformer to the connector",
+        "page": 7,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "other",
+        "pins": [
+          "NC"
+        ],
+        "text": "Always leave the NC pin unconnected.",
+        "page": 4
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/39662e.pdf",
+    "revision": "DS39662E",
+    "pages": {
+      "pinout": [
+        4
+      ],
+      "package": [
+        88,
+        89
+      ],
+      "application": [
+        5,
+        7
+      ],
+      "characteristics": [
+        1
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing C04-2073.",
+    "Body length and width are the outline drawing nominal or mid values; height is the stated maximum.",
+    "The SSOP package without the I suffix is the commercial grade, 0 to 70 degC.",
+    "Supply decoupling capacitors and the centre tap capacitor are shown in the application figure; check figure 2-4 on page 7 before layout.",
+    "supply_voltage_min is 3.1 V, from datasheet page 1.",
+    "supply_voltage_max is 3.6 V, from datasheet page 1.",
+    "temperature_min is 0 degC, from datasheet page 1.",
+    "temperature_max is 70 degC, from datasheet page 1."
+  ]
+}

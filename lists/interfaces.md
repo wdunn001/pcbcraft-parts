@@ -3,7 +3,7 @@
 USB-UART bridges, USB hubs, CAN, RS-485 and RS-232, Ethernet, level shifters, I2C expanders, ESD arrays and isolators.
 Within each group the most used parts come first. The package of a `wanted` row is the intended variant and is confirmed against the datasheet when the part is derived.
 
-Total 90, done 59, blocked 1, wanted 30.
+Total 90, done 61, blocked 1, wanted 28.
 
 ## USB-UART bridges
 
@@ -69,8 +69,8 @@ Total 90, done 59, blocked 1, wanted 30.
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
 | Microchip | LAN8720A-CP | QFN-24 | done |
-| Microchip | KSZ8081RNACA | QFN-24 | wanted |
-| Microchip | ENC28J60/SS | SSOP-28 | wanted |
+| Microchip | KSZ8081RNACA | QFN-24 | done |
+| Microchip | ENC28J60/SS | SSOP-28 | done |
 | WIZnet | W5500 | LQFP-48 | done |
 | Texas Instruments | DP83848CVV | LQFP-48 | wanted |
 | Texas Instruments | DP83825I | WQFN-24 | wanted |
