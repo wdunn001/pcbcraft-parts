@@ -1,0 +1,136 @@
+{
+ "manufacturer": "Microchip",
+ "part_number": "MIC5219-3.3YM5",
+ "description": "LDO regulator, 3.3 V, 500 mA peak output, enable and reference bypass",
+ "category": "power",
+ "aliases": [],
+ "package": {
+  "name": "SOT-23-5 M5",
+  "distributor_strings": [
+   "SOT-23-5",
+   "SOT23-5",
+   "SOT-25"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 1.6,
+   "height": 1.45
+  },
+  "pitch": 0.95,
+  "pins": 5,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.9,
+  "width": 1.6,
+  "height": 1.45
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 2.5,
+  "supply_voltage_max": 12,
+  "voltage_out": 3.3,
+  "current_out_max": 0.5,
+  "topology": "linear",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "IN",
+     "GND"
+    ],
+    "value": "1 uF",
+    "rating": "ceramic",
+    "why": "needed with long input wiring or battery supply",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "OUT",
+     "GND"
+    ],
+    "value": "2.2 uF with a bypass capacitor, 1 uF without",
+    "rating": "ESR about 1 ohm or less; very low ESR may oscillate",
+    "why": "output stability",
+    "page": 13,
+    "candidates": []
+   },
+   {
+    "id": "cbyp",
+    "role": "reference bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "BYP",
+     "GND"
+    ],
+    "value": "470 pF",
+    "rating": "ceramic",
+    "why": "reduces output noise; BYP may be left open",
+    "page": 13,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/MIC5219-500mA-Peak-Output-LDO-Regulator-DS20006021A.pdf",
+  "revision": "DS20006021A, 2018",
+  "pages": {
+   "pinout": [
+    12
+   ],
+   "package": [
+    20
+   ],
+   "application": [
+    13
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The 500 mA figure is a short peak; continuous current depends on package heat (about 200 mA).",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 5, supply_voltage_max 5, voltage_out 1, current_out_max 1, topology 1, temperature_min 5, temperature_max 5."
+ ]
+}

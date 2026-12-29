@@ -14,9 +14,9 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Texas Instruments | TLV75533PDBV | SOT-23-5 | done |
 | Texas Instruments | TLV70233DBV | SOT-23-5 | done |
 | Texas Instruments | LP5907MFX-3.3 | SOT-23-5 | done |
-| Microchip | MIC5504-3.3YM5 | SOT-23-5 | wanted |
-| Microchip | MIC5219-3.3YM5 | SOT-23-5 | wanted |
-| Microchip | MCP1700T-3302E/TT | SOT-23-3 | wanted |
+| Microchip | MIC5504-3.3YM5 | SOT-23-5 | done |
+| Microchip | MIC5219-3.3YM5 | SOT-23-5 | done |
+| Microchip | MCP1700T-3302E/TT | SOT-23-3 | done |
 | Microchip | MCP1703T-3302E/CB | SOT-23A | wanted |
 | Texas Instruments | TPS7A2033PDBV | SOT-23-5 | wanted |
 | Texas Instruments | TPS73633DBV | SOT-23-5 | wanted |
@@ -92,7 +92,7 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Microchip | MCP73831T-2ACI/OT | SOT-23-5 | wanted |
+| Microchip | MCP73831T-2ACI/OT | SOT-23-5 | done |
 | Microchip | MCP73871-2CCI/ML | QFN-20 | wanted |
 | NanJing Top Power | TP4056 | SOP-8 with pad | wanted |
 | Texas Instruments | BQ24074RGT | VQFN-16 | wanted |

@@ -1,0 +1,182 @@
+{
+ "manufacturer": "Microchip",
+ "part_number": "MCP73831T-2ACI/OT",
+ "description": "Single cell Li-ion and Li-polymer linear charger, 4.20 V, up to 500 mA",
+ "category": "power",
+ "aliases": [],
+ "package": {
+  "name": "SOT-23-5 OT",
+  "distributor_strings": [
+   "SOT-23-5",
+   "SOT23-5",
+   "SOT-25"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 1.6,
+   "height": 1.45
+  },
+  "pitch": 0.95,
+  "pins": 5,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.9,
+  "width": 1.6,
+  "height": 1.45
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 3.75,
+  "supply_voltage_max": 6,
+  "current_out_max": 0.5,
+  "voltage_out": 4.2,
+  "topology": "charger",
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 4.7e-06
+      }
+     }
+    },
+    "pins": [
+     "VDD",
+     "VSS"
+    ],
+    "value": "4.7 uF",
+    "rating": "ceramic",
+    "why": "input decoupling",
+    "page": 1,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 4.7e-06
+      }
+     }
+    },
+    "pins": [
+     "VBAT",
+     "VSS"
+    ],
+    "value": "4.7 uF",
+    "rating": "ceramic",
+    "why": "charger output stability, at the battery",
+    "page": 1,
+    "candidates": []
+   },
+   {
+    "id": "r_prog",
+    "role": "charge current resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 2000,
+       "max": 67000
+      }
+     }
+    },
+    "pins": [
+     "PROG",
+     "VSS"
+    ],
+    "value": "2 k for about 500 mA, 10 k for about 100 mA",
+    "rating": "1 percent",
+    "why": "sets the fast charge current",
+    "page": 3,
+    "candidates": []
+   },
+   {
+    "id": "d_stat",
+    "role": "charge status LED",
+    "prefix": "D",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "led"
+    },
+    "pins": [
+     "STAT",
+     "#led"
+    ],
+    "value": "any",
+    "rating": "current limited by its resistor",
+    "why": "shows charge status",
+    "page": 1,
+    "candidates": []
+   },
+   {
+    "id": "r_stat",
+    "role": "status LED resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "#led",
+     "VDD"
+    ],
+    "value": "set by the LED current",
+    "rating": "any",
+    "why": "limits the status LED current",
+    "page": 1,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/MCP73831-Family-Data-Sheet-DS20001984H.pdf",
+  "revision": "DS20001984H, 2020",
+  "pages": {
+   "pinout": [
+    11
+   ],
+   "package": [
+    22,
+    23,
+    24
+   ],
+   "application": [
+    1
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The status LED and its resistor form one series branch between VDD and STAT.",
+  "Temperature limits are ambient temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 3, supply_voltage_max 3, current_out_max 1, voltage_out 1, topology 1, temperature_min 1, temperature_max 1."
+ ]
+}

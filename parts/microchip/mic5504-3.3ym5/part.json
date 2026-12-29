@@ -1,0 +1,118 @@
+{
+ "manufacturer": "Microchip",
+ "part_number": "MIC5504-3.3YM5",
+ "description": "LDO regulator, 3.3 V, 300 mA, enable with pull-down and output discharge",
+ "category": "power",
+ "aliases": [
+  "MIC5504-3.3YM5-TR"
+ ],
+ "package": {
+  "name": "SOT-23-5 M5",
+  "distributor_strings": [
+   "SOT-23-5",
+   "SOT23-5",
+   "SOT-25"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 1.6,
+   "height": 1.45
+  },
+  "pitch": 0.95,
+  "pins": 5,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.9,
+  "width": 1.6,
+  "height": 1.45
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_min": 2.5,
+  "supply_voltage_max": 5.5,
+  "voltage_out": 3.3,
+  "current_out_max": 0.3,
+  "topology": "linear",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "1 uF",
+    "rating": "ceramic",
+    "why": "input decoupling",
+    "page": 1,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "VOUT",
+     "GND"
+    ],
+    "value": "1 uF",
+    "rating": "ceramic",
+    "why": "output stability",
+    "page": 1,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/MIC550X.pdf",
+  "revision": "Revision 2.3, April 2015",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    14
+   ],
+   "application": [
+    1
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_min 1, supply_voltage_max 1, voltage_out 1, current_out_max 1, topology 1, temperature_min 1, temperature_max 1."
+ ]
+}
