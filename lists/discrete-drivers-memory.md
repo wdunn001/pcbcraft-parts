@@ -16,7 +16,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | diodes | DMG3415U | SOT-23 | done |
 | diodes | DMN2041L | SOT-23 | done |
 | vishay | SI2302CDS | SOT-23 | done |
-| vishay | SI2301CDS | SOT-23 | wanted |
+| vishay | SI2301CDS | SOT-23 | blocked: datasheet download failed |
 | vishay | SI2309CDS | SOT-23 | done |
 | infineon | IRLML6402 | SOT-23 | done |
 | infineon | IRLML2502 | SOT-23 | done |
@@ -25,7 +25,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | infineon | IRF540N | TO-220 | done |
 | alpha-omega | AO4407A | SOIC-8 | done |
 | alpha-omega | AO3407A | SOT-23 | done |
-| nexperia | PMV16XN | SOT-23 | wanted |
+| nexperia | PMV16XN | SOT-23 | blocked: datasheet download failed |
 
 ## BJTs
 
@@ -81,12 +81,12 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | vishay | SMAJ12A | SMA | done |
 | littelfuse | SMCJ24A | SMC | blocked: datasheet download failed; the Vishay SMCJ24A is listed instead |
 | vishay | SMCJ24A | SMC | done |
-| st | USBLC6-2SC6 | SOT-23-6 | done |
+| st | USBLC6-2SC6 | SOT-23-6 | blocked: already derived in parts/stmicroelectronics/usblc6-2sc6 |
 | ti | TPD2E001 | SOT-5X3 | blocked: already derived under the interfaces list |
 | ti | TPD4E05U06 | USON-10 | blocked: already derived under the power and interfaces lists |
-| nexperia | PESD5V0S1BA | SOD-323 | wanted |
-| littelfuse | SP0503BAHT | SOT-143 | wanted |
-| semtech | SRV05-4 | SOT-23-6 | wanted |
+| nexperia | PESD5V0S1BA | SOD-323 | blocked: datasheet download failed |
+| littelfuse | SP0503BAHT | SOT-143 | blocked: datasheet download failed |
+| semtech | SRV05-4 | SOT-23-6 | blocked: datasheet download failed |
 
 ## Gate drivers
 
@@ -98,7 +98,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | microchip | TC4420 | SOIC-8 | done |
 | infineon | IR2104S | SOIC-8 | done |
 | infineon | IR2110S | SOIC-16W | done |
-| infineon | IR2184S | SOIC-8 | wanted |
+| infineon | IR2184S | SOIC-8 | blocked: datasheet download failed |
 | ti | UCC21520 | SOIC-16W | done |
 | ti | DRV8300DRGER | VQFN-24 | done |
 | ti | LM5109B | SOIC-8 | done |
@@ -107,7 +107,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| adi-trinamic | TMC2209-LA | QFN-28 EP | wanted |
+| adi-trinamic | TMC2209-LA | QFN-28 EP | blocked: datasheet download failed |
 | adi-trinamic | TMC2130-LA | QFN-36 EP | wanted |
 | adi-trinamic | TMC5160A-TA | TQFP-48 EP | wanted |
 | allegro | A4988SETTR-T | QFN-28 EP | done |
@@ -121,7 +121,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | st | L298P | PowerSO-20 | wanted |
 | st | L293DD | SOIC-20W | done |
 | st | L6234PD | PowerSO-20 | wanted |
-| toshiba | TB6612FNG | SSOP-24 | wanted |
+| toshiba | TB6612FNG | SSOP-24 | blocked: datasheet download failed |
 | allegro | A4950ELJTR-T | SOIC-8 EP | done |
 | ti | ULN2003A | SOIC-16 | done |
 | ti | ULN2803A | SOIC-18W | blocked: datasheet download failed; ULN2803C is listed instead |
@@ -137,9 +137,9 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | ti | SN74LVC1G14 | SOT-23-5 | done |
 | ti | SN74LVC1G17 | SOT-23-5 | done |
 | ti | SN74LVC1G32 | SOT-23-5 | done |
-| ti | SN74LVC1T45 | SOT-23-6 | done |
+| ti | SN74LVC1T45 | SOT-23-6 | blocked: already derived in parts/texas-instruments/sn74lvc1t45dbvr |
 | ti | SN74LVC2T45 | VSSOP-8 | done |
-| ti | SN74LVC245A | TSSOP-20 | done |
+| ti | SN74LVC245A | TSSOP-20 | blocked: already derived in parts/texas-instruments/sn74lvc245apwr |
 | ti | SN74HC595 | SOIC-16 | done |
 | ti | SN74HC165 | SOIC-16 | done |
 | ti | SN74HC14 | SOIC-14 | done |
@@ -148,8 +148,8 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | ti | SN74HCT245 | SOIC-20W | done |
 | ti | CD4051B | SOIC-16 | done |
 | ti | CD74HC4067M96 | SOIC-24W | done |
-| ti | TXS0108E | TSSOP-20 | done |
-| ti | TXB0104 | TSSOP-14 | done |
+| ti | TXS0108E | TSSOP-20 | blocked: already derived in parts/texas-instruments/txs0108epwr |
+| ti | TXB0104 | TSSOP-14 | blocked: already derived in parts/texas-instruments/txb0104pwr |
 
 ## SPI flash
 
@@ -163,9 +163,9 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | winbond | W25Q128JVPIQ | WSON-8 6x5 EP | done |
 | winbond | W25Q256JVEIQ | WSON-8 8x6 EP | blocked: datasheet download failed |
 | winbond | W25Q128JVFIQ | SOIC-16 300 mil | done |
-| gigadevice | GD25Q32C | SOIC-8 208 mil | wanted |
-| gigadevice | GD25Q128E | SOIC-8 208 mil | wanted |
-| macronix | MX25L12833F | SOIC-8 208 mil | wanted |
+| gigadevice | GD25Q32C | SOIC-8 208 mil | blocked: datasheet download failed |
+| gigadevice | GD25Q128E | SOIC-8 208 mil | blocked: datasheet download failed |
+| macronix | MX25L12833F | SOIC-8 208 mil | blocked: datasheet download failed |
 | puya | P25Q16SH | SOIC-8 | wanted |
 | issi | IS25LP128 | SOIC-8 208 mil | wanted |
 
@@ -173,8 +173,8 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| apmemory | APS6404L-3SQR | SOIC-8 | wanted |
-| espressif | ESP-PSRAM64H | SOIC-8 | wanted |
+| apmemory | APS6404L-3SQR | SOIC-8 | blocked: datasheet download failed |
+| espressif | ESP-PSRAM64H | SOIC-8 | blocked: datasheet download failed |
 | issi | IS66WVS4M8BLL | SOIC-8 | wanted |
 
 ## EEPROM
@@ -184,13 +184,13 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | microchip | 24LC256 | SOIC-8 | done |
 | microchip | 24AA02E48 | SOIC-8 | done |
 | microchip | 24LC02B | SOT-23-5 | done |
-| microchip | AT24C32E | SOIC-8 | wanted |
+| microchip | AT24C32E | SOIC-8 | blocked: datasheet download failed |
 | st | M24C02 | SOIC-8 | done |
 | st | M24C64 | SOIC-8 | done |
 | st | M95256 | SOIC-8 | done |
 | onsemi | CAT24C32 | SOIC-8 | done |
 | microchip | 93LC46B | SOIC-8 | done |
-| microchip | 25LC256 | SOIC-8 | wanted |
+| microchip | 25LC256 | SOIC-8 | blocked: datasheet download failed |
 
 ## FRAM
 
@@ -198,6 +198,6 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 |---|---|---|---|
 | infineon | FM24CL64B | SOIC-8 | done |
 | infineon | FM24CL16B | SOIC-8 | done |
-| infineon | FM25V10 | SOIC-8 | wanted |
+| infineon | FM25V10 | SOIC-8 | blocked: datasheet download failed |
 | infineon | FM25CL64B | SOIC-8 | done |
-| ramxeed | MB85RC256V | SOIC-8 | wanted |
+| ramxeed | MB85RC256V | SOIC-8 | blocked: datasheet download failed |
