@@ -47,7 +47,7 @@ Package is the one wanted; the part folder states what the datasheet shows.
 | Bourns | CSS2H-2512 | 2512 | done |
 | Bourns | CSS4J-4026 | 4026 four terminal | blocked: sense terminal pad shape not fully dimensioned in the datasheet drawing |
 | Bourns | CRF2512 | 2512 | done |
-| Stackpole | CSS2725 | 2725 | wanted |
+| Stackpole | CSS2725 | 2725 | done |
 | Yageo | PA2512 | 2512 | wanted |
 | Susumu | KRL3216 | 1206 four terminal | wanted |
 

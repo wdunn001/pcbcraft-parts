@@ -1,0 +1,94 @@
+{
+ "manufacturer": "Stackpole",
+ "part_number": "CSS2725FT1L00",
+ "description": "Metal alloy current sense chip resistor, 1 mohm, 1 percent, 4 W, 2725",
+ "category": "sensing-analog",
+ "aliases": [],
+ "package": {
+  "name": "2725",
+  "distributor_strings": [
+   "2725"
+  ],
+  "body": {
+   "length": 6.45,
+   "width": 6.81,
+   "height": 0.99
+  },
+  "pitch": 4.5,
+  "pins": 2,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 6.45,
+  "width": 6.81,
+  "height": 0.99
+ },
+ "class": "resistor.shunt",
+ "characteristics": {
+  "resistance": 0.001,
+  "tolerance": 1,
+  "power_max": 4,
+  "terminals": 2,
+  "temperature_min": -55,
+  "temperature_max": 225,
+  "temperature_coefficient": 50
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "kelvin",
+    "pins": [
+     "1",
+     "2"
+    ],
+    "text": "Take the two voltage sense traces from the inner edges of pads 1 and 2, as separate traces that carry no load current.",
+    "page": 10
+   },
+   {
+    "kind": "other",
+    "pins": [
+     "1",
+     "2"
+    ],
+    "text": "Join the load current to the pads with wide copper from the outer ends; size the copper for the current in the design.",
+    "page": 10
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.seielect.com/catalog/SEI-CSS_CSSH.pdf",
+  "revision": "Rev Date 11/30/2026",
+  "pages": {
+   "pinout": [
+    10
+   ],
+   "package": [
+    5,
+    10
+   ],
+   "application": [
+    10
+   ],
+   "characteristics": {
+    "resistance": 1,
+    "tolerance": 1,
+    "power_max": 1,
+    "terminals": 1,
+    "temperature_min": 1,
+    "temperature_max": 1,
+    "temperature_coefficient": 1
+   }
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": [
+  "Part number built from the ordering table on page 15; confirm the value is stocked.",
+  "Body height and terminal length differ by value; the common table row is used."
+ ]
+}
