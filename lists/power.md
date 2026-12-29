@@ -8,8 +8,8 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
 | Advanced Monolithic Systems | AMS1117-3.3 | SOT-223 | wanted |
-| Texas Instruments | LM1117MPX-3.3 | SOT-223 | wanted |
-| Texas Instruments | LM317DCY | SOT-223 | wanted |
+| Texas Instruments | LM1117MPX-3.3 | SOT-223 | done |
+| Texas Instruments | LM317DCY | SOT-223 | done |
 | Diodes Incorporated | AP2112K-3.3 | SOT-25 | wanted |
 | Texas Instruments | TLV75533PDBV | SOT-23-5 | done |
 | Texas Instruments | TLV70233DBV | SOT-23-5 | done |
@@ -137,10 +137,10 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Texas Instruments | TL431AIDBZ | SOT-23-3 | wanted |
+| Texas Instruments | TL431AIDBZ | SOT-23-3 | done |
 | Texas Instruments | TLV431AIDBV | SOT-23-5 | wanted |
-| Texas Instruments | REF3030AIDBZ | SOT-23-3 | wanted |
-| Texas Instruments | REF3033AIDBZ | SOT-23-3 | wanted |
+| Texas Instruments | REF3030AIDBZ | SOT-23-3 | done |
+| Texas Instruments | REF3033AIDBZ | SOT-23-3 | done |
 | Texas Instruments | REF5025AID | SOIC-8 | wanted |
 | Texas Instruments | LM4040AIM3-2.5 | SOT-23-3 | wanted |
 | Texas Instruments | LM385D-2-5 | SOIC-8 | wanted |

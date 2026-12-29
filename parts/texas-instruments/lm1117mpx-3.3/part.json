@@ -1,0 +1,143 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "LM1117MPX-3.3",
+ "description": "Linear regulator, 3.3 V, 800 mA, SOT-223",
+ "category": "power",
+ "aliases": [
+  "LM1117MPX-3.3/NOPB"
+ ],
+ "package": {
+  "name": "SOT-223 DCY",
+  "distributor_strings": [
+   "SOT-223",
+   "SOT223",
+   "SOT-223-4",
+   "TO-261",
+   "DCY0004A"
+  ],
+  "body": {
+   "length": 6.5,
+   "width": 3.5,
+   "height": 1.8
+  },
+  "pitch": 2.3,
+  "pins": 4,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 6.5,
+  "width": 3.5,
+  "height": 1.8
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_max": 15,
+  "voltage_out": 3.3,
+  "current_out_max": 0.8,
+  "topology": "linear",
+  "temperature_min": 0,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "IN",
+     "GND"
+    ],
+    "value": "10 uF",
+    "rating": "tantalum in the datasheet, above the input voltage",
+    "why": "input decoupling",
+    "page": 14,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "OUT",
+     "GND"
+    ],
+    "value": "10 uF minimum",
+    "rating": "ESR 0.3 to 22 ohm",
+    "why": "output stability",
+    "page": 15,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "track_width",
+    "pins": [
+     "IN",
+     "OUT"
+    ],
+    "text": "Keep the traces that carry load current wide.",
+    "page": 17
+   },
+   {
+    "kind": "near",
+    "pins": [
+     "IN",
+     "OUT",
+     "GND"
+    ],
+    "text": "Place the capacitors close to the device pins.",
+    "page": 17
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/lm1117.pdf",
+  "revision": "SNOS412Q, revised January 2023",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    44,
+    45
+   ],
+   "application": [
+    14,
+    15
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The tab is pad 4 and is the output, not ground.",
+  "The output capacitor has a minimum ESR requirement, so check ceramic capacitors before use.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_max 4, voltage_out 1, current_out_max 1, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}

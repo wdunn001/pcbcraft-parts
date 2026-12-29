@@ -1,0 +1,217 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "LM317DCY",
+ "description": "Adjustable linear regulator, 1.25 to 37 V, 1.5 A, SOT-223",
+ "category": "power",
+ "aliases": [
+  "LM317DCYG3",
+  "LM317DCYR",
+  "LM317DCYRG3"
+ ],
+ "package": {
+  "name": "SOT-223 DCY",
+  "distributor_strings": [
+   "SOT-223",
+   "SOT223",
+   "SOT-223-4",
+   "TO-261",
+   "DCY0004A"
+  ],
+  "body": {
+   "length": 6.5,
+   "width": 3.5,
+   "height": 1.8
+  },
+  "pitch": 2.3,
+  "pins": 4,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 6.5,
+  "width": 3.5,
+  "height": 1.8
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "current_out_max": 1.5,
+  "topology": "linear",
+  "temperature_min": 0,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "IN",
+     "#gnd"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic or tantalum, above the input voltage",
+    "why": "input decoupling",
+    "page": 15,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "OUT",
+     "#gnd"
+    ],
+    "value": "1 uF",
+    "rating": "any",
+    "why": "improves transient response; not needed for stability",
+    "page": 15,
+    "candidates": []
+   },
+   {
+    "id": "r1",
+    "role": "output set resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "OUT",
+     "ADJ"
+    ],
+    "value": "240 ohm",
+    "rating": "1 percent",
+    "why": "sets the divider current, 1.25 V across it",
+    "page": 15,
+    "candidates": []
+   },
+   {
+    "id": "r2",
+    "role": "adjust resistor",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor"
+    },
+    "pins": [
+     "ADJ",
+     "#gnd"
+    ],
+    "value": "set by the required output",
+    "rating": "1 percent",
+    "why": "sets the output voltage",
+    "page": 15,
+    "candidates": []
+   },
+   {
+    "id": "cadj",
+    "role": "adjust bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "ADJ",
+     "#gnd"
+    ],
+    "value": "10 uF",
+    "rating": "any",
+    "why": "improves ripple rejection",
+    "page": 15,
+    "candidates": []
+   },
+   {
+    "id": "d1",
+    "role": "input protection diode",
+    "prefix": "D",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "diode"
+    },
+    "pins": [
+     "OUT",
+     "IN"
+    ],
+    "value": "1N4002",
+    "rating": "as named",
+    "why": "discharges the output capacitor if the input collapses",
+    "page": 15,
+    "candidates": []
+   },
+   {
+    "id": "d2",
+    "role": "adjust protection diode",
+    "prefix": "D",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "diode"
+    },
+    "pins": [
+     "ADJ",
+     "OUT"
+    ],
+    "value": "1N4002",
+    "rating": "as named",
+    "why": "discharges the adjust capacitor",
+    "page": 15,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/lm317.pdf",
+  "revision": "SLVS044Z, revised April 2025",
+  "pages": {
+   "pinout": [
+    5
+   ],
+   "package": [
+    35,
+    36
+   ],
+   "application": [
+    15
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The tab is pad 4 and is the output.",
+  "Output range is 1.25 to 37 V with 3 to 40 V input to output difference.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: current_out_max 1, topology 1, temperature_min 6, temperature_max 6."
+ ]
+}

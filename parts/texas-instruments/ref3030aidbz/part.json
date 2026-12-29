@@ -1,0 +1,108 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "REF3030AIDBZ",
+ "description": "Series voltage reference, 3.0 V",
+ "category": "power",
+ "aliases": [
+  "REF3030AIDBZR",
+  "REF3030AIDBZT"
+ ],
+ "package": {
+  "name": "SOT-23-3 DBZ",
+  "distributor_strings": [
+   "SOT-23",
+   "SOT-23-3",
+   "SOT23-3",
+   "TO-236",
+   "DBZ0003A"
+  ],
+  "body": {
+   "length": 2.92,
+   "width": 1.3,
+   "height": 1.12
+  },
+  "pitch": 0.95,
+  "pins": 3,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.92,
+  "width": 1.3,
+  "height": 1.12
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_max": 5.5,
+  "voltage_out": 3.0,
+  "current_out_max": 0.025,
+  "topology": "reference",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "IN",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "low ESR ceramic",
+    "why": "input decoupling",
+    "page": 25,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "near",
+    "pins": [
+     "IN",
+     "GND"
+    ],
+    "text": "Place the external components as close to the device as possible and use a solid ground plane.",
+    "page": 25
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/gpn/REF30",
+  "revision": "SBVS032K, revised December 2025",
+  "pages": {
+   "pinout": [
+    3
+   ],
+   "package": [
+    34,
+    35
+   ],
+   "application": [
+    25
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "No load capacitor is required for stability.",
+  "The 25 mA load figure and 5.5 V input apply to the original die; the enhanced variant has other limits.",
+  "Datasheet pages for characteristics: supply_voltage_max 4, voltage_out 3, current_out_max 4, topology 1, temperature_min 4, temperature_max 4."
+ ]
+}
