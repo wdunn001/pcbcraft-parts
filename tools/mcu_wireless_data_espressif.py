@@ -183,3 +183,32 @@ module("ESP32-H2-MINI-1", "esp32-h2-mini-1_mini-1u_datasheet_en.pdf", "v1.6", 16
        5.4, {"pinout": [9, 10], "package": [35, 38], "application": [34], "supply": 10}, "10uF", ["IO8"],
        aliases=["ESP32-H2-MINI-1-H2S", "ESP32-H2-MINI-1-H4S"],
        notes=[EPAD_NOTE, "VBAT is connected to the module 3V3 supply by default."])
+
+seq = lambda first, last, name: "".join(f"; {n} IO{name + n - first} B" for n in range(first, last + 1))
+
+S2M_PINS = ("1,2,30,42,43,46-65 GND P; 3 3V3 P" + seq(4, 25, 0)
+            + "; 26 IO26 B; 27 NC N; 28 IO33 B; 29 IO34 B" + seq(31, 38, 35)
+            + "; 39 TXD0 B; 40 RXD0 B; 41 IO45 B; 44 IO46 I; 45 EN I")
+module("ESP32-S2-MINI-1", "esp32-s2-mini-1_esp32-s2-mini-1u_datasheet_en.pdf", "v1.6", 20, 15.4, 2.4, 0.85,
+       "ESP32-S2", "Wi-Fi 802.11 b/g/n", S2M_PINS, 65,
+       lga(15.4, 20, 0.4, 15, 15, 7.0, 0.8, 0.85, 7.0, 7.0, 2.3,
+           [(62, "TL"), (63, "BL"), (64, "BR"), (65, "TR")]) + grid(61, 0, 2.3, 3, 3, 1.65, 1.65, 1.2),
+       4.5, {"pinout": [10, 11, 12], "package": [24, 25], "application": [23], "supply": 2}, "22uF",
+       notes=[EPAD_NOTE, "Not recommended for new designs."])
+
+S2W_PINS = ("1,26,42,43 GND P; 2 3V3 P" + seq(3, 24, 0) + "; 25 IO26 B" + seq(27, 36, 33)
+            + "; 37 TXD0 B; 38 RXD0 B; 39 IO45 B; 40 IO46 I; 41 EN I")
+module("ESP32-S2-WROOM", "esp32-s2-wroom_esp32-s2-wroom-i_datasheet_en.pdf", "v1.5", 31, 18, 3.3, 1.5,
+       "ESP32-S2", "Wi-Fi 802.11 b/g/n", S2W_PINS, 43,
+       castellated(18, 31, 7.5, 16, 10, 16, 1.5, 2.25) + grid(43, -1.19, 0.05, 3, 3, 1.5, 1.5, 1.0),
+       6.22, {"pinout": [9, 10, 11], "package": [23, 25], "application": [22], "supply": 2}, "22uF",
+       notes=["End of life."])
+
+PICO_PINS = """1,2,11,14,36-53 GND P; 3 3V3 P; 4 I36 I; 5 I37 I; 6 I38 I; 7 I39 I; 8 EN I; 9 I34 I; 10 I35 I
+12 IO32 B; 13 IO33 B; 15 IO25 B; 16 IO26 B; 17 IO27 B; 18 IO14 B; 19 IO12 B; 20 IO13 B; 21 IO15 B; 22 IO2 B
+23 IO0 B; 24 IO4 B; 25,32 NC N; 26 IO20 B; 27 IO7 B; 28 IO8 B; 29 IO5 B; 30 RXD0 B; 31 TXD0 B; 33 IO19 B
+34 IO22 B; 35 IO21 B"""
+module("ESP32-PICO-MINI-02", "esp32-pico-mini-02_datasheet_en.pdf", "v1.8", 16.6, 13.2, 2.4, 0.8,
+       "ESP32-PICO-V3-02", "Wi-Fi 802.11 b/g/n, Bluetooth and Bluetooth LE", PICO_PINS, 53, lga_c_full(),
+       5.4, {"pinout": [10, 11, 12], "package": [42, 45], "application": [41], "supply": 2}, "22uF",
+       notes=[EPAD_NOTE, "Not recommended for new designs.", "IO12 should be kept low while the module powers on."])

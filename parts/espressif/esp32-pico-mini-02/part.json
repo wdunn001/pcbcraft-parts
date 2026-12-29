@@ -1,0 +1,211 @@
+{
+ "manufacturer": "Espressif",
+ "part_number": "ESP32-PICO-MINI-02",
+ "description": "Wi-Fi 802.11 b/g/n, Bluetooth and Bluetooth LE module with ESP32-PICO-V3-02",
+ "category": "mcu-wireless",
+ "aliases": [],
+ "package": {
+  "name": "ESP32-PICO-MINI-02 module",
+  "distributor_strings": [
+   "Module",
+   "SMD Module",
+   "SMD,13.2x16.6mm"
+  ],
+  "body": {
+   "length": 16.6,
+   "width": 13.2,
+   "height": 2.4
+  },
+  "pitch": 0.8,
+  "pins": 53,
+  "exposed_pad": true
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 16.6,
+  "width": 13.2,
+  "height": 2.4
+ },
+ "class": "module.wireless",
+ "characteristics": {
+  "supply_voltage_min": 3.0,
+  "supply_voltage_max": 3.6,
+  "protocols": "Wi-Fi 802.11 b/g/n, Bluetooth and Bluetooth LE"
+ },
+ "structure": {
+  "integral": [
+   {
+    "role": "system on chip",
+    "class": "ic.microcontroller",
+    "quantity": 1
+   },
+   {
+    "role": "flash",
+    "class": "ic.memory",
+    "quantity": 1
+   },
+   {
+    "role": "crystal",
+    "class": "crystal",
+    "quantity": 1
+   }
+  ],
+  "positions": [
+   {
+    "id": "c-bulk",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 2.2e-05,
+       "max": 2.2e-05
+      }
+     }
+    },
+    "pins": [
+     "3V3",
+     "GND"
+    ],
+    "value": "22uF",
+    "rating": "",
+    "why": "supply decoupling",
+    "page": 41,
+    "candidates": []
+   },
+   {
+    "id": "c-hf",
+    "role": "supply capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07,
+       "max": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "3V3",
+     "GND"
+    ],
+    "value": "0.1uF",
+    "rating": "",
+    "why": "supply decoupling",
+    "page": 41,
+    "candidates": []
+   },
+   {
+    "id": "r-en",
+    "role": "enable pull-up",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "min": 10000,
+       "max": 10000
+      }
+     }
+    },
+    "pins": [
+     "EN",
+     "3V3"
+    ],
+    "value": "10k",
+    "rating": "",
+    "why": "RC delay so the supply is stable before the chip starts",
+    "page": 41,
+    "candidates": []
+   },
+   {
+    "id": "c-en",
+    "role": "enable delay capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-06,
+       "max": 1e-06
+      }
+     }
+    },
+    "pins": [
+     "EN",
+     "GND"
+    ],
+    "value": "1uF",
+    "rating": "",
+    "why": "RC delay so the supply is stable before the chip starts",
+    "page": 41,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "keep_out",
+    "pins": [],
+    "text": "Keep copper and parts out of the antenna area of the module.",
+    "page": 45,
+    "area": [
+     -6.6,
+     -8.3,
+     6.6,
+     -2.9
+    ]
+   },
+   {
+    "kind": "near",
+    "pins": [
+     "3V3"
+    ],
+    "text": "Place the supply capacitors next to the 3V3 pin.",
+    "page": 41
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.espressif.com/sites/default/files/documentation/esp32-pico-mini-02_datasheet_en.pdf",
+  "revision": "v1.8",
+  "pages": {
+   "pinout": [
+    10,
+    11,
+    12
+   ],
+   "package": [
+    42,
+    45
+   ],
+   "application": [
+    41
+   ]
+  },
+  "characteristic_pages": {
+   "supply_voltage_min": 2,
+   "supply_voltage_max": 2,
+   "protocols": 1
+  },
+  "generator": "tools/mcu_wireless_gen.py, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The enable resistor and capacitor values are the usual values given in the text; the datasheet says to tune them to the supply.",
+  "The corner chamfer of one exposed pad square is not drawn.",
+  "Not recommended for new designs.",
+  "IO12 should be kept low while the module powers on."
+ ]
+}
