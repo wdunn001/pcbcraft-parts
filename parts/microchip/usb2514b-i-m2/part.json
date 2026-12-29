@@ -1,0 +1,220 @@
+{
+  "manufacturer": "Microchip",
+  "part_number": "USB2514B-I/M2",
+  "description": "4 port USB 2.0 high speed hub controller",
+  "category": "interfaces",
+  "aliases": [
+    "USB2514BT-I/M2"
+  ],
+  "package": {
+    "name": "SQFN-36 6 x 6 mm with exposed pad",
+    "distributor_strings": [
+      "QFN-36",
+      "36-SQFN (6x6)",
+      "36-VFQFN Exposed Pad"
+    ],
+    "body": {
+      "length": 6.0,
+      "width": 6.0,
+      "height": 1.0
+    },
+    "pitch": 0.5,
+    "pins": 37,
+    "exposed_pad": true
+  },
+  "model_3d": {
+    "type": "qfn",
+    "length": 6.0,
+    "width": 6.0,
+    "height": 1.0
+  },
+  "class": "ic.interface",
+  "characteristics": {
+    "protocol": "USB 2.0 high speed hub",
+    "isolated": false,
+    "supply_voltage_min": 3.0,
+    "supply_voltage_max": 3.6,
+    "temperature_min": -40,
+    "temperature_max": 85
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "r_bias",
+        "role": "bias resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor",
+          "limits": {}
+        },
+        "pins": [
+          "RBIAS",
+          "VSS"
+        ],
+        "value": "12.0 k",
+        "rating": "1 percent",
+        "why": "USB transceiver bias",
+        "page": 12,
+        "candidates": []
+      },
+      {
+        "id": "c_crfilt",
+        "role": "filter capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "CRFILT",
+          "VSS"
+        ],
+        "value": "100 nF",
+        "rating": "low ESR",
+        "why": "core regulator filter, up to 0.1 uF low ESR; may be left unconnected",
+        "page": 14,
+        "candidates": []
+      },
+      {
+        "id": "c_pllfilt",
+        "role": "filter capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "PLLFILT",
+          "VSS"
+        ],
+        "value": "100 nF",
+        "rating": "low ESR",
+        "why": "PLL regulator filter, up to 0.1 uF low ESR; may be left unconnected",
+        "page": 14,
+        "candidates": []
+      },
+      {
+        "id": "y1",
+        "role": "crystal",
+        "prefix": "Y",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "crystal",
+          "limits": {
+            "frequency": {
+              "min": 24000000,
+              "max": 24000000
+            }
+          }
+        },
+        "pins": [
+          "XTALIN/CLKIN",
+          "XTALOUT"
+        ],
+        "value": "24 MHz",
+        "rating": "",
+        "why": "hub clock; an external 24 MHz clock may be used instead",
+        "page": 1,
+        "candidates": []
+      },
+      {
+        "id": "c_vdd33",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VDD33",
+          "VSS"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "digital supply decoupling; value not read",
+        "page": 0,
+        "candidates": []
+      },
+      {
+        "id": "c_vdda33",
+        "role": "decoupling capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {}
+        },
+        "pins": [
+          "VDDA33",
+          "VSS"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "analog supply decoupling; value not read",
+        "page": 0,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "other",
+        "pins": [
+          "VSS"
+        ],
+        "text": "The exposed pad is the only ground connection; tie it to ground with multiple vias.",
+        "page": 14
+      },
+      {
+        "kind": "other",
+        "pins": [
+          "TEST"
+        ],
+        "text": "Treat TEST as no connect or tie it to ground.",
+        "page": 14
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00001692C.pdf",
+    "revision": "DS00001692C",
+    "pages": {
+      "pinout": [
+        9,
+        10,
+        11
+      ],
+      "package": [
+        48
+      ],
+      "application": [],
+      "characteristics": [
+        39
+      ]
+    },
+    "generator": "pcbcraft-parts interface generator, values read from the datasheet"
+  },
+  "state": "generated",
+  "notes": [
+    "Land pattern follows the manufacturer example board layout, drawing 36SQFN-3706-6x6B.",
+    "Body length and width are the outline drawing nominal or mid values; height is the stated maximum.",
+    "Pad centres are from the land pattern: inner gap 4.65 mm (middle of 4.60 to 4.70) plus half the 0.90 mm pad length.",
+    "The micro sign is lost in the text layer for the filter capacitor values; they are read as 0.1 uF.",
+    "supply_voltage_min is 3.0 V, from datasheet page 39.",
+    "supply_voltage_max is 3.6 V, from datasheet page 39.",
+    "temperature_min is -40 degC, from datasheet page 39.",
+    "temperature_max is 85 degC, from datasheet page 39."
+  ]
+}
