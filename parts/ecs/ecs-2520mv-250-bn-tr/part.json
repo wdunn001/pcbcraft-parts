@@ -1,0 +1,59 @@
+{
+ "manufacturer": "ECS",
+ "part_number": "ECS-2520MV-250-BN-TR",
+ "description": "CMOS crystal oscillator 25 MHz, 1.6 to 3.6 V, 50 ppm, 2.5 x 2.0 mm",
+ "category": "oscillator",
+ "aliases": [],
+ "package": {
+  "name": "2.5x2.0 XO",
+  "distributor_strings": [
+   "2520 XO"
+  ],
+  "body": {
+   "length": 2.5,
+   "width": 2.0,
+   "height": 0.8
+  },
+  "pitch": null,
+  "pins": 4,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 2.5,
+  "width": 2.0,
+  "height": 0.8
+ },
+ "class": "ic",
+ "characteristics": {
+  "supply_voltage_min": 1.6,
+  "supply_voltage_max": 3.6,
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": []
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://ecsxtal.com/store/pdf/ECS-2520MV.pdf",
+  "revision": "Rev. 2026",
+  "pages": {
+   "pinout": [
+    1
+   ],
+   "package": [
+    1
+   ],
+   "application": []
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "Pin 1 is the tri-state control; high or open enables the output."
+ ]
+}

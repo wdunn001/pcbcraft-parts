@@ -1,0 +1,82 @@
+{
+ "manufacturer": "Abracon",
+ "part_number": "ASE-8.000MHZ-LC-T",
+ "description": "CMOS crystal oscillator 8 MHz, 3.3 V, 50 ppm, 3.2 x 2.5 mm",
+ "category": "oscillator",
+ "aliases": [],
+ "package": {
+  "name": "ASE 3.2x2.5",
+  "distributor_strings": [
+   "3225 XO"
+  ],
+  "body": {
+   "length": 3.2,
+   "width": 2.5,
+   "height": 1.2
+  },
+  "pitch": null,
+  "pins": 4,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "module",
+  "length": 3.2,
+  "width": 2.5,
+  "height": 1.2
+ },
+ "class": "ic",
+ "characteristics": {
+  "supply_voltage_min": 3.135,
+  "supply_voltage_max": 3.465,
+  "temperature_min": -40,
+  "temperature_max": 85
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "bypass",
+    "role": "bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "VDD",
+     "GND"
+    ],
+    "value": "10 nF",
+    "rating": "",
+    "why": "recommended between pin 2 and pin 4",
+    "page": 5,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://abracon.com/Oscillators/ASEseries.pdf",
+  "revision": "02-18-22",
+  "pages": {
+   "pinout": [
+    5
+   ],
+   "package": [
+    5
+   ],
+   "application": [
+    5
+   ]
+  },
+  "generator": "connectors batch script, values transcribed from the manufacturer drawing"
+ },
+ "state": "generated",
+ "notes": [
+  "Option letters from page 3: L is -40 to +85 C, C is 50 ppm.",
+  "Pin 1 is the tri-state (standby) input."
+ ]
+}
