@@ -6,10 +6,10 @@ Package is the one wanted; the part folder states what the datasheet shows.
 
 | Manufacturer | Part number | Package | Status |
 |---|---|---|---|
-| Texas Instruments | INA180 | SOT-23-6, SC70-6 | wanted |
-| Texas Instruments | INA181 | SOT-23-6 | wanted |
-| Texas Instruments | INA2181 | VSSOP-10 | wanted |
-| Texas Instruments | INA4181 | TSSOP-20 | wanted |
+| Texas Instruments | INA180 | SOT-23-6, SC70-6 | done |
+| Texas Instruments | INA181 | SOT-23-6 | done |
+| Texas Instruments | INA2181 | VSSOP-10 | done |
+| Texas Instruments | INA4181 | TSSOP-20 | done |
 | Texas Instruments | INA185 | SOT-563 | wanted |
 | Texas Instruments | INA186 | SC70-6 | wanted |
 | Texas Instruments | INA190 | SC70-6 | wanted |

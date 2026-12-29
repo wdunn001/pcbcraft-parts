@@ -1,0 +1,197 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "INA181A2-DCK",
+ "description": "Bidirectional current-sense amplifier with reference input, gain 50 V/V, SC70-6",
+ "category": "sensing-analog",
+ "aliases": [
+  "INA181A2IDCKR",
+  "INA181A2IDCKR.B"
+ ],
+ "package": {
+  "name": "SC70-6 DCK",
+  "distributor_strings": [
+   "SC70-6",
+   "SC-70-6",
+   "SOT-363",
+   "DCK0006A"
+  ],
+  "body": {
+   "length": 2.0,
+   "width": 1.25,
+   "height": 1.1
+  },
+  "pitch": 0.65,
+  "pins": 6,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.0,
+  "width": 1.25,
+  "height": 1.1
+ },
+ "class": "ic.current_monitor",
+ "characteristics": {
+  "supply_voltage_min": 2.7,
+  "supply_voltage_max": 5.5,
+  "common_mode_max": 26,
+  "gain": 50,
+  "interface": "analog",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "shunt",
+    "role": "current shunt",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor.shunt"
+    },
+    "pins": [
+     "IN+",
+     "IN-"
+    ],
+    "value": "Vsense full scale / maximum load current",
+    "rating": "power above current squared times resistance",
+    "why": "the amplifier measures the voltage across it",
+    "page": 33,
+    "candidates": []
+   },
+   {
+    "id": "cbypass",
+    "role": "supply bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VS",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic, above the supply voltage",
+    "why": "supply decoupling, placed at VS and GND",
+    "page": 33,
+    "candidates": []
+   },
+   {
+    "id": "rfilter",
+    "role": "input filter resistors",
+    "prefix": "R",
+    "quantity": 2,
+    "required": false,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "max": 10
+      }
+     }
+    },
+    "pins": [
+     "IN+",
+     "IN-"
+    ],
+    "value": "10 ohm or less, matched",
+    "rating": "1 percent or better",
+    "why": "optional differential input filter; larger values add gain error",
+    "page": 25,
+    "candidates": []
+   },
+   {
+    "id": "cfilter",
+    "role": "input filter capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "IN+",
+     "IN-"
+    ],
+    "value": "sets the corner f = 1 / (2 pi x 2 RF x CF)",
+    "rating": "ceramic",
+    "why": "optional differential input filter",
+    "page": 25,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "kelvin",
+    "pins": [
+     "IN+",
+     "IN-"
+    ],
+    "text": "Route IN+ and IN- from the inner sides of the shunt pads as a Kelvin (four wire) connection so no load current copper is between them.",
+    "page": 33
+   },
+   {
+    "kind": "matched",
+    "pins": [
+     "IN+",
+     "IN-"
+    ],
+    "text": "Keep the IN+ and IN- traces the same length to limit impedance mismatch.",
+    "page": 33
+   },
+   {
+    "kind": "near",
+    "pins": [
+     "VS",
+     "GND"
+    ],
+    "text": "Place the 100 nF bypass capacitor as close as possible to VS and GND.",
+    "page": 33
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/ina181.pdf",
+  "revision": "SBOS793H, revised November 2023",
+  "pages": {
+   "pinout": [
+    4
+   ],
+   "package": [
+    56,
+    57
+   ],
+   "application": [
+    25,
+    31,
+    33
+   ],
+   "characteristics": {
+    "supply_voltage_min": 1,
+    "supply_voltage_max": 1,
+    "common_mode_max": 1,
+    "gain": 1,
+    "interface": 1,
+    "temperature_min": 1,
+    "temperature_max": 1
+   }
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": [
+  "Folder name adds -DCK to separate the SC70 pinout; orderable numbers are in aliases."
+ ]
+}

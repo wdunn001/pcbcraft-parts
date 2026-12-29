@@ -1,0 +1,198 @@
+{
+ "manufacturer": "Texas Instruments",
+ "part_number": "INA180A2",
+ "description": "Current-sense amplifier, gain 50 V/V, voltage output, common mode -0.2 to 26 V, pinout A",
+ "category": "sensing-analog",
+ "aliases": [
+  "INA180A2IDBVR",
+  "INA180A2IDBVR.B",
+  "INA180A2IDBVT",
+  "INA180A2IDBVT.B"
+ ],
+ "package": {
+  "name": "SOT-23-5 DBV",
+  "distributor_strings": [
+   "SOT-23-5",
+   "SOT23-5",
+   "SOT-25",
+   "DBV0005A"
+  ],
+  "body": {
+   "length": 2.9,
+   "width": 1.6,
+   "height": 1.45
+  },
+  "pitch": 0.95,
+  "pins": 5,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 2.9,
+  "width": 1.6,
+  "height": 1.45
+ },
+ "class": "ic.current_monitor",
+ "characteristics": {
+  "supply_voltage_min": 2.7,
+  "supply_voltage_max": 5.5,
+  "common_mode_max": 26,
+  "gain": 50,
+  "interface": "analog",
+  "temperature_min": -40,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "shunt",
+    "role": "current shunt",
+    "prefix": "R",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "resistor.shunt"
+    },
+    "pins": [
+     "IN+",
+     "IN-"
+    ],
+    "value": "Vsense full scale / maximum load current",
+    "rating": "power above current squared times resistance",
+    "why": "the amplifier measures the voltage across it",
+    "page": 27,
+    "candidates": []
+   },
+   {
+    "id": "cbypass",
+    "role": "supply bypass capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VS",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic, above the supply voltage",
+    "why": "supply decoupling, placed at VS and GND",
+    "page": 27,
+    "candidates": []
+   },
+   {
+    "id": "rfilter",
+    "role": "input filter resistors",
+    "prefix": "R",
+    "quantity": 2,
+    "required": false,
+    "requirement": {
+     "class": "resistor",
+     "limits": {
+      "resistance": {
+       "max": 10
+      }
+     }
+    },
+    "pins": [
+     "IN+",
+     "IN-"
+    ],
+    "value": "10 ohm or less, matched",
+    "rating": "1 percent or better",
+    "why": "optional differential input filter; larger values add gain error",
+    "page": 23,
+    "candidates": []
+   },
+   {
+    "id": "cfilter",
+    "role": "input filter capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": false,
+    "requirement": {
+     "class": "capacitor"
+    },
+    "pins": [
+     "IN+",
+     "IN-"
+    ],
+    "value": "sets the corner f = 1 / (2 pi x 2 RF x CF)",
+    "rating": "ceramic",
+    "why": "optional differential input filter",
+    "page": 23,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": [
+   {
+    "kind": "kelvin",
+    "pins": [
+     "IN+",
+     "IN-"
+    ],
+    "text": "Route IN+ and IN- from the inner sides of the shunt pads as a Kelvin (four wire) connection so no load current copper is between them.",
+    "page": 27
+   },
+   {
+    "kind": "matched",
+    "pins": [
+     "IN+",
+     "IN-"
+    ],
+    "text": "Keep the IN+ and IN- traces the same length to limit impedance mismatch.",
+    "page": 27
+   },
+   {
+    "kind": "near",
+    "pins": [
+     "VS",
+     "GND"
+    ],
+    "text": "Place the 100 nF bypass capacitor as close as possible to VS and GND.",
+    "page": 27
+   }
+  ]
+ },
+ "source": {
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/ina180.pdf",
+  "revision": "SBOS741H, revised July 2022",
+  "pages": {
+   "pinout": [
+    4,
+    5
+   ],
+   "package": [
+    40,
+    41
+   ],
+   "application": [
+    23,
+    26,
+    27
+   ],
+   "characteristics": {
+    "supply_voltage_min": 1,
+    "supply_voltage_max": 1,
+    "common_mode_max": 1,
+    "gain": 1,
+    "interface": 1,
+    "temperature_min": 1,
+    "temperature_max": 1
+   }
+  },
+  "generator": "pcbcraft-parts sensing-analog generator"
+ },
+ "state": "generated",
+ "notes": []
+}
