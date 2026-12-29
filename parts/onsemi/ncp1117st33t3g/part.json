@@ -1,0 +1,120 @@
+{
+ "manufacturer": "onsemi",
+ "part_number": "NCP1117ST33T3G",
+ "description": "Low dropout linear regulator, 3.3 V, 1 A, SOT-223",
+ "category": "power",
+ "aliases": [],
+ "package": {
+  "name": "SOT-223 318H",
+  "distributor_strings": [
+   "SOT-223",
+   "SOT223",
+   "SOT-223-3",
+   "TO-261",
+   "CASE 318H"
+  ],
+  "body": {
+   "length": 6.5,
+   "width": 3.5,
+   "height": 1.8
+  },
+  "pitch": 2.3,
+  "pins": 4,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 6.5,
+  "width": 3.5,
+  "height": 1.8
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_max": 20,
+  "voltage_out": 3.3,
+  "current_out_max": 1,
+  "topology": "linear",
+  "temperature_min": 0,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "10 uF",
+    "rating": "ceramic",
+    "why": "value used to specify the device",
+    "page": 3,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "VOUT",
+     "GND"
+    ],
+    "value": "10 uF",
+    "rating": "ceramic",
+    "why": "value used to specify the device; check the stability region chart for ESR",
+    "page": 3,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.onsemi.com/pdf/datasheet/ncp1117-d.pdf",
+  "revision": "Rev. 31, August 2021",
+  "pages": {
+   "pinout": [
+    1
+   ],
+   "package": [
+    17
+   ],
+   "application": [
+    3
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The tab is connected to pin 2, the output.",
+  "The 20 V input figure is an absolute maximum.",
+  "The NCP1117I variant has a wider temperature range and a different order code.",
+  "Temperature limits are ambient temperature.",
+  "Datasheet pages for characteristics: supply_voltage_max 2, voltage_out 12, current_out_max 1, topology 1, temperature_min 12, temperature_max 12."
+ ]
+}

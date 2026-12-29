@@ -25,8 +25,8 @@ Regulators, controllers, chargers, protection, load switches, USB power delivery
 | Holtek | HT7333-A | SOT-89 | wanted |
 | Richtek | RT9013-33GB | SOT-23-5 | wanted |
 | Richtek | RT9080-33GJ5 | TSOT-23-5 | wanted |
-| onsemi | NCP1117ST33T3G | SOT-223 | wanted |
-| STMicroelectronics | LD1117S33TR | SOT-223 | wanted |
+| onsemi | NCP1117ST33T3G | SOT-223 | done |
+| STMicroelectronics | LD1117S33TR | SOT-223 | done |
 | STMicroelectronics | LD39050PU33R | DFN-6 | wanted |
 | STMicroelectronics | L7805CV | TO-220 | wanted |
 | STMicroelectronics | L78L05ACUTR | SOT-89 | wanted |

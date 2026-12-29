@@ -1,0 +1,118 @@
+{
+ "manufacturer": "STMicroelectronics",
+ "part_number": "LD1117S33TR",
+ "description": "Low dropout linear regulator, 3.3 V, 800 mA, SOT-223",
+ "category": "power",
+ "aliases": [],
+ "package": {
+  "name": "SOT-223",
+  "distributor_strings": [
+   "SOT-223",
+   "SOT223",
+   "SOT-223-3",
+   "TO-261"
+  ],
+  "body": {
+   "length": 6.5,
+   "width": 3.5,
+   "height": 1.8
+  },
+  "pitch": 2.3,
+  "pins": 4,
+  "exposed_pad": false
+ },
+ "model_3d": {
+  "type": "sot",
+  "length": 6.5,
+  "width": 3.5,
+  "height": 1.8
+ },
+ "class": "ic.regulator",
+ "characteristics": {
+  "supply_voltage_max": 15,
+  "voltage_out": 3.3,
+  "current_out_max": 0.8,
+  "topology": "linear",
+  "temperature_min": 0,
+  "temperature_max": 125
+ },
+ "structure": {
+  "integral": [],
+  "positions": [
+   {
+    "id": "cin",
+    "role": "input capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-07
+      }
+     }
+    },
+    "pins": [
+     "VIN",
+     "GND"
+    ],
+    "value": "100 nF",
+    "rating": "ceramic",
+    "why": "input decoupling",
+    "page": 8,
+    "candidates": []
+   },
+   {
+    "id": "cout",
+    "role": "output capacitor",
+    "prefix": "C",
+    "quantity": 1,
+    "required": true,
+    "requirement": {
+     "class": "capacitor",
+     "limits": {
+      "capacitance": {
+       "min": 1e-05
+      }
+     }
+    },
+    "pins": [
+     "VOUT",
+     "GND"
+    ],
+    "value": "10 uF",
+    "rating": "ceramic",
+    "why": "minimum needed for stability",
+    "page": 8,
+    "candidates": []
+   }
+  ]
+ },
+ "design": {
+  "rules": []
+ },
+ "source": {
+  "datasheet_url": "https://www.st.com/resource/en/datasheet/ld1117.pdf",
+  "revision": "DocID2572 Rev 38",
+  "pages": {
+   "pinout": [
+    6
+   ],
+   "package": [
+    29
+   ],
+   "application": [
+    8
+   ]
+  },
+  "generator": "power batch script, values transcribed from the datasheet"
+ },
+ "state": "generated",
+ "notes": [
+  "The datasheet has no SOT-223 land pattern. Pads were calculated from the outline: 2.0 x 1.0 mm lead pads and a 2.0 x 3.5 mm tab pad, centres 6.3 mm apart, so the outer pad edges reach past the largest lead span of 7.3 mm.",
+  "The tab is connected to the output.",
+  "Temperature limits are junction temperature.",
+  "Datasheet pages for characteristics: supply_voltage_max 7, voltage_out 45, current_out_max 1, topology 1, temperature_min 7, temperature_max 7."
+ ]
+}
