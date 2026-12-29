@@ -1,0 +1,181 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "DRV8300DRGER",
+  "description": "Three phase gate driver with bootstrap diodes, 100 V, VQFN-24",
+  "category": "driver",
+  "aliases": [
+    "DRV8300D"
+  ],
+  "package": {
+    "name": "VQFN-24 RGE",
+    "distributor_strings": [
+      "VQFN-24",
+      "24-VFQFN Exposed Pad",
+      "QFN-24-EP(4x4)",
+      "RGE0024B"
+    ],
+    "body": {
+      "length": 4.0,
+      "width": 4.0,
+      "height": 1.0
+    },
+    "pitch": 0.5,
+    "pins": 25,
+    "exposed_pad": true
+  },
+  "model_3d": {
+    "type": "qfn",
+    "length": 4.0,
+    "width": 4.0,
+    "height": 1.0
+  },
+  "class": "ic.driver",
+  "characteristics": {
+    "current_out_max": 1.5,
+    "supply_voltage_min": 5,
+    "supply_voltage_max": 20,
+    "temperature_min": -40,
+    "temperature_max": 125
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_gvdd",
+        "role": "gate supply capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-05
+            }
+          }
+        },
+        "pins": [
+          "GVDD",
+          "GND"
+        ],
+        "value": "10 uF",
+        "rating": "X5R or X7R rated for GVDD",
+        "why": "local gate supply capacitance",
+        "page": 4,
+        "candidates": []
+      },
+      {
+        "id": "c_bsta",
+        "role": "bootstrap capacitor A",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor"
+        },
+        "pins": [
+          "BSTA",
+          "SHA"
+        ],
+        "value": "1 uF",
+        "rating": "",
+        "why": "high side supply, typical value",
+        "page": 6,
+        "candidates": []
+      },
+      {
+        "id": "c_bstb",
+        "role": "bootstrap capacitor B",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor"
+        },
+        "pins": [
+          "BSTB",
+          "SHB"
+        ],
+        "value": "1 uF",
+        "rating": "",
+        "why": "high side supply, typical value",
+        "page": 6,
+        "candidates": []
+      },
+      {
+        "id": "c_bstc",
+        "role": "bootstrap capacitor C",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor"
+        },
+        "pins": [
+          "BSTC",
+          "SHC"
+        ],
+        "value": "1 uF",
+        "rating": "",
+        "why": "high side supply, typical value",
+        "page": 6,
+        "candidates": []
+      },
+      {
+        "id": "r_dt",
+        "role": "dead time resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor"
+        },
+        "pins": [
+          "DT",
+          "GND"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "sets a variable dead time; leave DT open for the fixed one",
+        "page": 4,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "other",
+        "pins": [
+          "PAD"
+        ],
+        "text": "Solder the thermal pad to the board.",
+        "page": 32
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/drv8300.pdf",
+    "revision": "SLVSFG5D, March 2022",
+    "pages": {
+      "pinout": [
+        4
+      ],
+      "package": [
+        32,
+        33
+      ],
+      "characteristics": [
+        1,
+        6
+      ],
+      "application": [
+        4,
+        6
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": []
+}

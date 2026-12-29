@@ -73,8 +73,8 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | littelfuse | SMAJ12A | SMA | wanted |
 | littelfuse | SMCJ24A | SMC | wanted |
 | st | USBLC6-2SC6 | SOT-23-6 | done |
-| ti | TPD2E001 | SOT-5X3 | wanted |
-| ti | TPD4E05U06 | USON-10 | wanted |
+| ti | TPD2E001 | SOT-5X3 | blocked: already derived under the interfaces list |
+| ti | TPD4E05U06 | USON-10 | blocked: already derived under the power and interfaces lists |
 | nexperia | PESD5V0S1BA | SOD-323 | wanted |
 | littelfuse | SP0503BAHT | SOT-143 | wanted |
 | semtech | SRV05-4 | SOT-23-6 | wanted |
@@ -90,8 +90,8 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | infineon | IR2104S | SOIC-8 | done |
 | infineon | IR2110S | SOIC-16W | done |
 | infineon | IR2184S | SOIC-8 | wanted |
-| ti | UCC21520 | SOIC-16W | wanted |
-| ti | DRV8300 | TSSOP-20 | wanted |
+| ti | UCC21520 | SOIC-16W | done |
+| ti | DRV8300DRGER | VQFN-24 | done |
 | ti | LM5109B | SOIC-8 | done |
 
 ## Motor and stepper drivers
@@ -106,7 +106,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | ti | DRV8833 | HTSSOP-16 EP | done |
 | ti | DRV8871 | HSOP-8 EP | done |
 | ti | DRV8837 | WSON-8 EP | done |
-| ti | DRV8301 | HTSSOP-56 EP | wanted |
+| ti | DRV8301 | HTSSOP-56 EP | done |
 | ti | DRV8313 | HTSSOP-28 EP | done |
 | ti | DRV8876 | HTSSOP-16 EP | done |
 | st | L298P | PowerSO-20 | wanted |
@@ -115,7 +115,8 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | toshiba | TB6612FNG | SSOP-24 | wanted |
 | allegro | A4950ELJTR-T | SOIC-8 EP | done |
 | ti | ULN2003A | SOIC-16 | done |
-| ti | ULN2803A | SOIC-18W | wanted |
+| ti | ULN2803A | SOIC-18W | blocked: datasheet download failed; ULN2803C is listed instead |
+| ti | ULN2803C | SOIC-20W | done |
 
 ## Logic and level shifting
 
@@ -137,7 +138,7 @@ Most used parts first within each group. Status is `wanted`, `done` or `blocked`
 | ti | SN74AHCT125 | SOIC-14 | done |
 | ti | SN74HCT245 | SOIC-20W | done |
 | ti | CD4051B | SOIC-16 | done |
-| ti | CD74HC4067 | SOIC-24W | wanted |
+| ti | CD74HC4067M96 | SOIC-24W | done |
 | ti | TXS0108E | TSSOP-20 | done |
 | ti | TXB0104 | TSSOP-14 | done |
 

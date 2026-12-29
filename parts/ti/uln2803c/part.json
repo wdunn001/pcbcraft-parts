@@ -1,0 +1,70 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "ULN2803C",
+  "description": "8 channel Darlington transistor array, 50 V, 500 mA, wide SOIC-20",
+  "category": "driver",
+  "aliases": [
+    "ULN2803CDWR"
+  ],
+  "package": {
+    "name": "SOIC-20 wide DW",
+    "distributor_strings": [
+      "SOIC-20W",
+      "20-SOIC (0.295\", 7.50mm Width)",
+      "DW0020A"
+    ],
+    "body": {
+      "length": 12.8,
+      "width": 7.5,
+      "height": 2.65
+    },
+    "pitch": 1.27,
+    "pins": 20,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 12.8,
+    "width": 7.5,
+    "height": 2.65
+  },
+  "class": "ic.driver",
+  "characteristics": {
+    "current_out_max": 0.5
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "other",
+        "pins": [
+          "COM"
+        ],
+        "text": "Connect COM to the load supply when driving inductive loads so the clamp diodes work.",
+        "page": 3
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/uln2803c.pdf",
+    "revision": "SLRS076B, September 2024",
+    "pages": {
+      "pinout": [
+        3
+      ],
+      "package": [
+        18,
+        19
+      ],
+      "characteristics": [
+        1
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": []
+}

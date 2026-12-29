@@ -1,0 +1,68 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "CD74HC4067M96",
+  "description": "16 channel analog multiplexer and demultiplexer, 2 V to 6 V, wide SOIC-24",
+  "category": "logic",
+  "aliases": [
+    "CD74HC4067M",
+    "CD74HC4067"
+  ],
+  "package": {
+    "name": "SOIC-24 wide DW",
+    "distributor_strings": [
+      "SOIC-24W",
+      "24-SOIC (0.295\", 7.50mm Width)",
+      "DW0024"
+    ],
+    "body": {
+      "length": 15.4,
+      "width": 7.5,
+      "height": 2.65
+    },
+    "pitch": 1.27,
+    "pins": 24,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 15.4,
+    "width": 7.5,
+    "height": 2.65
+  },
+  "class": "ic.logic",
+  "characteristics": {
+    "function": "16:1 analog multiplexer",
+    "supply_voltage_min": 2,
+    "supply_voltage_max": 6,
+    "temperature_min": -55,
+    "temperature_max": 125
+  },
+  "structure": {
+    "integral": [],
+    "positions": []
+  },
+  "design": {
+    "rules": []
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/cd74hc4067.pdf",
+    "revision": "SCHS209D, December 2024",
+    "pages": {
+      "pinout": [
+        4
+      ],
+      "package": [
+        26
+      ],
+      "characteristics": [
+        1,
+        6
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "The datasheet has no land pattern for this package. Pads 2.0 x 0.6 mm with rows 9.3 mm apart, as in the TI wide SOIC board layout, against a lead span of 10.0 to 10.65 mm."
+  ]
+}

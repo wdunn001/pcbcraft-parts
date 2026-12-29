@@ -1,0 +1,219 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "UCC21520",
+  "description": "Isolated dual channel gate driver, 4 A source and 6 A sink, wide SOIC-16",
+  "category": "driver",
+  "aliases": [
+    "UCC21520DWR",
+    "UCC21520DW"
+  ],
+  "package": {
+    "name": "SOIC-16 wide DW",
+    "distributor_strings": [
+      "SOIC-16W",
+      "16-SOIC (0.295\", 7.50mm Width)",
+      "DW0016B"
+    ],
+    "body": {
+      "length": 10.3,
+      "width": 7.5,
+      "height": 2.65
+    },
+    "pitch": 1.27,
+    "pins": 16,
+    "exposed_pad": false
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 10.3,
+    "width": 7.5,
+    "height": 2.65
+  },
+  "class": "ic.driver",
+  "characteristics": {
+    "current_out_max": 6,
+    "supply_voltage_min": 3,
+    "supply_voltage_max": 18,
+    "temperature_min": -40,
+    "temperature_max": 125
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_vcci",
+        "role": "input side supply capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-07
+            }
+          }
+        },
+        "pins": [
+          "VCCI",
+          "GND"
+        ],
+        "value": "100 nF",
+        "rating": "",
+        "why": "input supply decoupling",
+        "page": 31,
+        "candidates": []
+      },
+      {
+        "id": "c_vdda",
+        "role": "channel A supply capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-06
+            }
+          }
+        },
+        "pins": [
+          "VDDA",
+          "VSSA"
+        ],
+        "value": "1 uF",
+        "rating": "",
+        "why": "output side decoupling",
+        "page": 8,
+        "candidates": []
+      },
+      {
+        "id": "c_vddb",
+        "role": "channel B supply capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-06
+            }
+          }
+        },
+        "pins": [
+          "VDDB",
+          "VSSB"
+        ],
+        "value": "1 uF",
+        "rating": "",
+        "why": "output side decoupling",
+        "page": 8,
+        "candidates": []
+      },
+      {
+        "id": "r_dt",
+        "role": "dead time resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": false,
+        "requirement": {
+          "class": "resistor"
+        },
+        "pins": [
+          "DT",
+          "GND"
+        ],
+        "value": "",
+        "rating": "",
+        "why": "programs the dead time (ns = 10 x kohm)",
+        "page": 4,
+        "candidates": []
+      },
+      {
+        "id": "c_dis",
+        "role": "disable pin capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-09
+            }
+          }
+        },
+        "pins": [
+          "DISABLE",
+          "GND"
+        ],
+        "value": "1 nF",
+        "rating": "",
+        "why": "noise immunity on the disable input",
+        "page": 4,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "near",
+        "pins": [
+          "VCCI",
+          "GND"
+        ],
+        "text": "Put the input supply capacitor close to the device.",
+        "page": 4
+      },
+      {
+        "kind": "near",
+        "pins": [
+          "VDDA",
+          "VSSA",
+          "VDDB",
+          "VSSB"
+        ],
+        "text": "Put each output supply capacitor close to its VDD and VSS pins.",
+        "page": 33
+      },
+      {
+        "kind": "keep_out",
+        "pins": [
+          "GND",
+          "VSSA"
+        ],
+        "text": "Keep copper out from under the package between the input side and the output side to preserve isolation.",
+        "page": 1
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/ucc21520.pdf",
+    "revision": "SLUSCJ9F, November 2025",
+    "pages": {
+      "pinout": [
+        4
+      ],
+      "package": [
+        50,
+        51
+      ],
+      "characteristics": [
+        1,
+        6
+      ],
+      "application": [
+        31,
+        33
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "The supply range is VCCI; VDDA and VDDB have their own range and undervoltage lockout variant. The pads are the IPC nominal option of the board layout."
+  ]
+}

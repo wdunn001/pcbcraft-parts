@@ -1,0 +1,317 @@
+{
+  "manufacturer": "Texas Instruments",
+  "part_number": "DRV8301",
+  "description": "Three phase gate driver with two current shunt amplifiers and a buck regulator, 6 V to 60 V, HTSSOP-56",
+  "category": "driver",
+  "aliases": [
+    "DRV8301DCAR",
+    "DRV8301DCA"
+  ],
+  "package": {
+    "name": "HTSSOP-56 DCA",
+    "distributor_strings": [
+      "HTSSOP-56",
+      "56-TFSOP (0.240\", 6.10mm Width) Exposed Pad",
+      "DCA56"
+    ],
+    "body": {
+      "length": 14.0,
+      "width": 6.1,
+      "height": 1.2
+    },
+    "pitch": 0.5,
+    "pins": 57,
+    "exposed_pad": true
+  },
+  "model_3d": {
+    "type": "soic",
+    "length": 14.0,
+    "width": 6.1,
+    "height": 1.2
+  },
+  "class": "ic.driver",
+  "characteristics": {
+    "current_out_max": 2.3,
+    "supply_voltage_min": 6,
+    "supply_voltage_max": 60
+  },
+  "structure": {
+    "integral": [],
+    "positions": [
+      {
+        "id": "c_gvdd",
+        "role": "gate regulator capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 2.2e-06
+            }
+          }
+        },
+        "pins": [
+          "GVDD",
+          "PAD"
+        ],
+        "value": "2.2 uF",
+        "rating": "20 percent ceramic, 16 V or more",
+        "why": "gate supply",
+        "page": 15,
+        "candidates": []
+      },
+      {
+        "id": "c_cp",
+        "role": "charge pump capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 2.2e-08
+            }
+          }
+        },
+        "pins": [
+          "CP1",
+          "CP2"
+        ],
+        "value": "22 nF",
+        "rating": "ceramic rated for PVDD1",
+        "why": "charge pump",
+        "page": 15,
+        "candidates": []
+      },
+      {
+        "id": "c_dvdd",
+        "role": "digital regulator capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-06
+            }
+          }
+        },
+        "pins": [
+          "DVDD",
+          "AGND"
+        ],
+        "value": "1 uF",
+        "rating": "6.3 V or more",
+        "why": "internal 3.3 V regulator",
+        "page": 15,
+        "candidates": []
+      },
+      {
+        "id": "c_avdd",
+        "role": "analog regulator capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-06
+            }
+          }
+        },
+        "pins": [
+          "AVDD",
+          "AGND"
+        ],
+        "value": "1 uF",
+        "rating": "10 V or more",
+        "why": "internal analog regulator",
+        "page": 15,
+        "candidates": []
+      },
+      {
+        "id": "c_pvdd1",
+        "role": "motor supply capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 4.7e-06
+            }
+          }
+        },
+        "pins": [
+          "PVDD1",
+          "PAD"
+        ],
+        "value": "4.7 uF",
+        "rating": "ceramic rated for PVDD1",
+        "why": "gate driver supply",
+        "page": 15,
+        "candidates": []
+      },
+      {
+        "id": "c_bsta",
+        "role": "bootstrap capacitor A",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-07
+            }
+          }
+        },
+        "pins": [
+          "BST_A",
+          "SH_A"
+        ],
+        "value": "100 nF",
+        "rating": "16 V or more",
+        "why": "high side supply",
+        "page": 15,
+        "candidates": []
+      },
+      {
+        "id": "c_bstb",
+        "role": "bootstrap capacitor B",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-07
+            }
+          }
+        },
+        "pins": [
+          "BST_B",
+          "SH_B"
+        ],
+        "value": "100 nF",
+        "rating": "16 V or more",
+        "why": "high side supply",
+        "page": 15,
+        "candidates": []
+      },
+      {
+        "id": "c_bstc",
+        "role": "bootstrap capacitor C",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 1e-07
+            }
+          }
+        },
+        "pins": [
+          "BST_C",
+          "SH_C"
+        ],
+        "value": "100 nF",
+        "rating": "16 V or more",
+        "why": "high side supply",
+        "page": 15,
+        "candidates": []
+      },
+      {
+        "id": "r_dtc",
+        "role": "dead time resistor",
+        "prefix": "R",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "resistor"
+        },
+        "pins": [
+          "DTC",
+          "PAD"
+        ],
+        "value": "0 to 150 kohm",
+        "rating": "",
+        "why": "sets the dead time, 50 to 500 ns",
+        "page": 15,
+        "candidates": []
+      },
+      {
+        "id": "c_pvdd2",
+        "role": "buck supply capacitor",
+        "prefix": "C",
+        "quantity": 1,
+        "required": true,
+        "requirement": {
+          "class": "capacitor",
+          "limits": {
+            "capacitance": {
+              "min": 4.7e-06
+            }
+          }
+        },
+        "pins": [
+          "PVDD2",
+          "PAD"
+        ],
+        "value": "4.7 uF",
+        "rating": "ceramic rated for PVDD2",
+        "why": "buck input",
+        "page": 17,
+        "candidates": []
+      }
+    ]
+  },
+  "design": {
+    "rules": [
+      {
+        "kind": "other",
+        "pins": [
+          "PAD"
+        ],
+        "text": "The thermal pad is the device ground (GND pin 57); solder it to the ground plane.",
+        "page": 3
+      }
+    ]
+  },
+  "source": {
+    "datasheet_url": "https://www.ti.com/lit/ds/symlink/drv8301.pdf",
+    "revision": "SLOS719F, January 2016",
+    "pages": {
+      "pinout": [
+        3,
+        4
+      ],
+      "package": [
+        38,
+        39,
+        40
+      ],
+      "characteristics": [
+        1
+      ],
+      "application": [
+        15,
+        17
+      ]
+    },
+    "generator": "pcbcraft-parts-gen"
+  },
+  "state": "generated",
+  "notes": [
+    "The thermal pad is the maximum exposed pad size of the drawing. Buck converter feedback, inductor and timing parts depend on the chosen output voltage and are not listed."
+  ]
+}
