@@ -1,0 +1,23 @@
+{
+ "class": "ic.current_monitor",
+ "parent": "ic",
+ "characteristics": [
+  {
+   "key": "common_mode_max",
+   "type": "number",
+   "label": "Highest common mode voltage",
+   "unit": "V"
+  },
+  {
+   "key": "gain",
+   "type": "number",
+   "label": "Gain",
+   "unit": "V/V"
+  },
+  {
+   "key": "interface",
+   "type": "string",
+   "label": "Interface"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "class": "resistor",
+ "parent": "part",
+ "characteristics": [
+  {
+   "key": "resistance",
+   "type": "number",
+   "label": "Resistance",
+   "unit": "ohm"
+  },
+  {
+   "key": "tolerance",
+   "type": "number",
+   "label": "Tolerance",
+   "unit": "percent"
+  },
+  {
+   "key": "power_max",
+   "type": "number",
+   "label": "Rated power",
+   "unit": "W"
+  }
+ ]
+}

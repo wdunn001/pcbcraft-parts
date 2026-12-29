@@ -1,0 +1,16 @@
+{
+ "class": "ic.interface",
+ "parent": "ic",
+ "characteristics": [
+  {
+   "key": "protocol",
+   "type": "string",
+   "label": "Protocol"
+  },
+  {
+   "key": "isolated",
+   "type": "boolean",
+   "label": "Isolated"
+  }
+ ]
+}

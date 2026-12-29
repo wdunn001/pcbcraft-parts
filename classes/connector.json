@@ -1,0 +1,23 @@
+{
+ "class": "connector",
+ "parent": "part",
+ "characteristics": [
+  {
+   "key": "positions_count",
+   "type": "integer",
+   "label": "Contacts"
+  },
+  {
+   "key": "pitch",
+   "type": "number",
+   "label": "Pitch",
+   "unit": "mm"
+  },
+  {
+   "key": "current_max",
+   "type": "number",
+   "label": "Current per contact",
+   "unit": "A"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "class": "inductor",
+ "parent": "part",
+ "characteristics": [
+  {
+   "key": "inductance",
+   "type": "number",
+   "label": "Inductance",
+   "unit": "H"
+  },
+  {
+   "key": "current_saturation",
+   "type": "number",
+   "label": "Saturation current",
+   "unit": "A"
+  },
+  {
+   "key": "resistance_dc",
+   "type": "number",
+   "label": "DC resistance",
+   "unit": "ohm"
+  }
+ ]
+}

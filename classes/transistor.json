@@ -1,0 +1,29 @@
+{
+ "class": "transistor",
+ "parent": "part",
+ "characteristics": [
+  {
+   "key": "polarity",
+   "type": "enum",
+   "label": "Polarity",
+   "values": [
+    "n",
+    "p",
+    "npn",
+    "pnp"
+   ]
+  },
+  {
+   "key": "voltage_max",
+   "type": "number",
+   "label": "Rated voltage",
+   "unit": "V"
+  },
+  {
+   "key": "current_max",
+   "type": "number",
+   "label": "Rated current",
+   "unit": "A"
+  }
+ ]
+}

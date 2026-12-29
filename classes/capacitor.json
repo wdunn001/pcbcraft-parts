@@ -1,0 +1,23 @@
+{
+ "class": "capacitor",
+ "parent": "part",
+ "characteristics": [
+  {
+   "key": "capacitance",
+   "type": "number",
+   "label": "Capacitance",
+   "unit": "F"
+  },
+  {
+   "key": "voltage_max",
+   "type": "number",
+   "label": "Rated voltage",
+   "unit": "V"
+  },
+  {
+   "key": "dielectric",
+   "type": "string",
+   "label": "Dielectric"
+  }
+ ]
+}

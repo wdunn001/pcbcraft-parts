@@ -1,0 +1,24 @@
+{
+ "class": "ic.microcontroller",
+ "parent": "ic",
+ "characteristics": [
+  {
+   "key": "flash",
+   "type": "number",
+   "label": "Flash",
+   "unit": "byte"
+  },
+  {
+   "key": "ram",
+   "type": "number",
+   "label": "RAM",
+   "unit": "byte"
+  },
+  {
+   "key": "clock_max",
+   "type": "number",
+   "label": "Highest clock",
+   "unit": "Hz"
+  }
+ ]
+}

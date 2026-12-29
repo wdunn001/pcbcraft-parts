@@ -1,0 +1,18 @@
+{
+ "class": "ic.amplifier",
+ "parent": "ic",
+ "characteristics": [
+  {
+   "key": "bandwidth",
+   "type": "number",
+   "label": "Bandwidth",
+   "unit": "Hz"
+  },
+  {
+   "key": "offset_max",
+   "type": "number",
+   "label": "Offset voltage",
+   "unit": "V"
+  }
+ ]
+}

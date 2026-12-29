@@ -1,0 +1,12 @@
+{
+ "class": "switch",
+ "parent": "part",
+ "characteristics": [
+  {
+   "key": "current_max",
+   "type": "number",
+   "label": "Rated current",
+   "unit": "A"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "class": "led",
+ "parent": "part",
+ "characteristics": [
+  {
+   "key": "color",
+   "type": "string",
+   "label": "Color"
+  },
+  {
+   "key": "voltage_forward",
+   "type": "number",
+   "label": "Forward voltage",
+   "unit": "V"
+  },
+  {
+   "key": "current_max",
+   "type": "number",
+   "label": "Rated current",
+   "unit": "A"
+  }
+ ]
+}

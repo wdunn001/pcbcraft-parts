@@ -1,0 +1,18 @@
+{
+ "class": "transistor.mosfet",
+ "parent": "transistor",
+ "characteristics": [
+  {
+   "key": "resistance_on",
+   "type": "number",
+   "label": "On resistance",
+   "unit": "ohm"
+  },
+  {
+   "key": "gate_charge",
+   "type": "number",
+   "label": "Gate charge",
+   "unit": "C"
+  }
+ ]
+}

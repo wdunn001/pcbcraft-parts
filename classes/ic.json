@@ -1,0 +1,18 @@
+{
+ "class": "ic",
+ "parent": "part",
+ "characteristics": [
+  {
+   "key": "supply_voltage_min",
+   "type": "number",
+   "label": "Lowest supply",
+   "unit": "V"
+  },
+  {
+   "key": "supply_voltage_max",
+   "type": "number",
+   "label": "Highest supply",
+   "unit": "V"
+  }
+ ]
+}

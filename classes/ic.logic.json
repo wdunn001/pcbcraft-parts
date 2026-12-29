@@ -1,0 +1,11 @@
+{
+ "class": "ic.logic",
+ "parent": "ic",
+ "characteristics": [
+  {
+   "key": "function",
+   "type": "string",
+   "label": "Function"
+  }
+ ]
+}

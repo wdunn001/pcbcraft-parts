@@ -1,0 +1,16 @@
+{
+ "class": "ic.sensor",
+ "parent": "ic",
+ "characteristics": [
+  {
+   "key": "quantity_measured",
+   "type": "string",
+   "label": "Measures"
+  },
+  {
+   "key": "interface",
+   "type": "string",
+   "label": "Interface"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "class": "resistor.shunt",
+ "parent": "resistor",
+ "characteristics": [
+  {
+   "key": "terminals",
+   "type": "integer",
+   "label": "Terminals"
+  },
+  {
+   "key": "temperature_coefficient",
+   "type": "number",
+   "label": "Temperature coefficient",
+   "unit": "ppm/K"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "class": "module.wireless",
+ "parent": "module",
+ "characteristics": [
+  {
+   "key": "protocols",
+   "type": "string",
+   "label": "Radio protocols"
+  },
+  {
+   "key": "flash",
+   "type": "number",
+   "label": "Flash",
+   "unit": "byte"
+  }
+ ]
+}

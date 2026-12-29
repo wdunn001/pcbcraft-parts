@@ -1,0 +1,18 @@
+{
+ "class": "diode",
+ "parent": "part",
+ "characteristics": [
+  {
+   "key": "voltage_reverse_max",
+   "type": "number",
+   "label": "Reverse voltage",
+   "unit": "V"
+  },
+  {
+   "key": "current_forward_max",
+   "type": "number",
+   "label": "Forward current",
+   "unit": "A"
+  }
+ ]
+}

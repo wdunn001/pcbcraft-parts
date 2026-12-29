@@ -1,0 +1,32 @@
+{
+ "class": "ic.regulator",
+ "parent": "ic",
+ "characteristics": [
+  {
+   "key": "voltage_out",
+   "type": "number",
+   "label": "Output voltage",
+   "unit": "V"
+  },
+  {
+   "key": "current_out_max",
+   "type": "number",
+   "label": "Output current",
+   "unit": "A"
+  },
+  {
+   "key": "topology",
+   "type": "enum",
+   "label": "Topology",
+   "values": [
+    "linear",
+    "buck",
+    "boost",
+    "buck_boost",
+    "charger",
+    "switch",
+    "reference"
+   ]
+  }
+ ]
+}

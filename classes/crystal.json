@@ -1,0 +1,18 @@
+{
+ "class": "crystal",
+ "parent": "part",
+ "characteristics": [
+  {
+   "key": "frequency",
+   "type": "number",
+   "label": "Frequency",
+   "unit": "Hz"
+  },
+  {
+   "key": "load_capacitance",
+   "type": "number",
+   "label": "Load capacitance",
+   "unit": "F"
+  }
+ ]
+}

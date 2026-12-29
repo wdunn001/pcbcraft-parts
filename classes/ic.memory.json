@@ -1,0 +1,17 @@
+{
+ "class": "ic.memory",
+ "parent": "ic",
+ "characteristics": [
+  {
+   "key": "capacity",
+   "type": "number",
+   "label": "Capacity",
+   "unit": "bit"
+  },
+  {
+   "key": "interface",
+   "type": "string",
+   "label": "Interface"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "class": "part",
+ "characteristics": [
+  {
+   "key": "temperature_min",
+   "type": "number",
+   "label": "Lowest operating temperature",
+   "unit": "degC"
+  },
+  {
+   "key": "temperature_max",
+   "type": "number",
+   "label": "Highest operating temperature",
+   "unit": "degC"
+  }
+ ]
+}
